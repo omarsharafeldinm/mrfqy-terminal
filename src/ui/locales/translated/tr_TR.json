@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "{{total}} adımın {{current}}. adımı",
-    "stageLabel": "Termix kurulumu",
+    "stageLabel": "Mrfqy Terminal kurulumu",
     "setupHeading": "Çalışma alanınızı kurun",
     "partialHeading": "Kurulması gereken birkaç yeni şey",
     "signOut": "Oturumu kapat",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Açık",
     "pluginsChoice_disabled": "Kapalı",
     "pluginsChoice_remove": "Kaldır",
-    "pluginsConsentTitle": "Termix'i geliştirmeye yardımcı olun",
+    "pluginsConsentTitle": "Mrfqy Terminal'i geliştirmeye yardımcı olun",
     "pluginsConsentNote": "Bunu istediğiniz zaman Eklentiler sekmesinden kapatabilirsiniz.",
     "pluginsApplying": "Seçimleriniz uygulanıyor",
     "pluginsSomeFailed": "Bazı eklentiler değiştirilemedi. Bunları daha sonra Eklentiler sekmesinden düzeltebilirsiniz. Devam etmek için İleri'ye basın.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Düzeninizi Ayarlar > Görünüm bölümünden istediğiniz zaman değiştirebilirsiniz. Daha fazla düzen daha sonra Eklentiler sekmesinden yüklenebilir."
   },
   "desktopTray": {
-    "noticeTitle": "Termix hala çalışıyor",
-    "noticeBody": "Pencereyi kapatmak, Termix'in tepside çalışmaya devam etmesini sağlar. Çıkmak için tepsideki simge menüsünü açın ve Çıkış'ı seçin. Bu özelliği Ayarlar'dan kapatabilirsiniz."
+    "noticeTitle": "Mrfqy Terminal hala çalışıyor",
+    "noticeBody": "Pencereyi kapatmak, Mrfqy Terminal'in tepside çalışmaya devam etmesini sağlar. Çıkmak için tepsideki simge menüsünü açın ve Çıkış'ı seçin. Bu özelliği Ayarlar'dan kapatabilirsiniz."
   },
   "desktopUpdates": {
     "modeAutomatic": "Otomatik",
@@ -244,15 +244,15 @@
     "neverBody": "Güncelleme kontrolü yapma. Ayarlar'dan manuel olarak kontrol edebilirsiniz.",
     "onboardingTitle": "Uygulama güncellemeleri",
     "onboardingBody": "Masaüstü uygulaması artık kendini güncelleyebilir. Yeni sürümlerin nasıl geleceğini seçin. Bunu daha sonra Ayarlar > Güncellemeler bölümünden değiştirebilirsiniz.",
-    "onboardingManual": "Bu uygulama kopyası kendini güncelleyemeyecek şekilde kurulmuş, bu yüzden Termix yeni bir sürüm çıktığında size indirme bağlantısıyla birlikte bildirimde bulunacaktır.",
+    "onboardingManual": "Bu uygulama kopyası kendini güncelleyemeyecek şekilde kurulmuş, bu yüzden Mrfqy Terminal yeni bir sürüm çıktığında size indirme bağlantısıyla birlikte bildirimde bulunacaktır.",
     "download": "İndir",
     "restart": "Şimdi yeniden başlat",
     "later": "Daha sonra",
-    "available": "Termix {{version}} mevcut",
+    "available": "Mrfqy Terminal {{version}} mevcut",
     "manualHint": "Sürüm sayfasından indirin ve bunun üzerine yükleyin.",
-    "ready": "Termix {{version}} yüklenmeye hazır",
-    "readyHint": "Termix yeniden başladığında yüklenir.",
-    "downloading": "Termix {{version}} indiriliyor",
+    "ready": "Mrfqy Terminal {{version}} yüklenmeye hazır",
+    "readyHint": "Mrfqy Terminal yeniden başladığında yüklenir.",
+    "downloading": "Mrfqy Terminal {{version}} indiriliyor",
     "downloadProgress": "İndirme ilerlemesi",
     "downloadedOf": "{{done}} / {{total}}",
     "speed": "{{speed}}/s",
@@ -411,7 +411,7 @@
     "sshPort": "SSH Portu",
     "authMethod": "Kimlik Doğrulama Yöntemi",
     "authenticationMethod": "Kimlik Doğrulama Yöntemi",
-    "authenticationMethodDesc": "Termix'in bu SSH bağlantısını doğrulamak için kullanacağı tek yöntemi seçin. Diğer yöntemler otomatik olarak denenmez.",
+    "authenticationMethodDesc": "Mrfqy Terminal'in bu SSH bağlantısını doğrulamak için kullanacağı tek yöntemi seçin. Diğer yöntemler otomatik olarak denenmez.",
     "storedCredential": "Kayıtlı Kimlik Bilgisi",
     "selectACredential": "Bir kimlik bilgisi seçin...",
     "keyTypeLabel": "Anahtar Türü",
@@ -427,7 +427,7 @@
     "replaceKey": "Anahtarı değiştir",
     "docsLink": "Dokümanları görüntüle",
     "agentLabel": "SSH Aracısı",
-    "agentDesc": "Termix sunucusunda çalışan bir SSH aracısı kullanarak kimlik doğrulaması yapın (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Aracı, Termix'in barındırıldığı makinede çalışmalıdır.",
+    "agentDesc": "Mrfqy Terminal sunucusunda çalışan bir SSH aracısı kullanarak kimlik doğrulaması yapın (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Aracı, Mrfqy Terminal'in barındırıldığı makinede çalışmalıdır.",
     "agentAuthenticationDesc": "Bu bağlantıyı doğrulamak için bir SSH aracısındaki anahtarları kullanın. SSH_AUTH_SOCK kullanmak için soket yolunu boş bırakın.",
     "agentSocketPathLabel": "Aracı Soket Yolu",
     "agentSocketPathPlaceholder": "SSH_AUTH_SOCK kullanmak için boş bırakın",
@@ -830,8 +830,8 @@
     "arrangeUnlockedSwitchedToManual": "Sıralamanızın kalıcı olması için manuel sıralamaya geçildi",
     "dragToRearrange": "Yeniden düzenlemek için sürükleyin",
     "arrangeUnlocked": "Yeniden düzenlemek için sürüklemeyi kilidinden çıkar",
-    "webUiBindHostUnreachable": "Tarayıcınız, Termix'in çalıştığı makinedeki 127.0.0.1 adresine ulaşamadığından bu uç nokta yüklenmeyecek. 0.0.0.0 gibi makinenin yanıt verdiği bir adres kullanın.",
-    "webUiBindHostSharesSessionCookie": "Bu tarayıcıdan, yönlendirme Termix'in sunulduğu aynı ana bilgisayar adında erişileceğinden, tünel servis Termix oturumunuzu alacaktır. Çerezler portu görmezden gelir. Bu uç nokta burada açılmayı reddedecektir; Termix masaüstü uygulamasından veya Termix localhost'ta açıldığında çalışır.",
+    "webUiBindHostUnreachable": "Tarayıcınız, Mrfqy Terminal'in çalıştığı makinedeki 127.0.0.1 adresine ulaşamadığından bu uç nokta yüklenmeyecek. 0.0.0.0 gibi makinenin yanıt verdiği bir adres kullanın.",
+    "webUiBindHostSharesSessionCookie": "Bu tarayıcıdan, yönlendirme Mrfqy Terminal'in sunulduğu aynı ana bilgisayar adında erişileceğinden, tünel servis Mrfqy Terminal oturumunuzu alacaktır. Çerezler portu görmezden gelir. Bu uç nokta burada açılmayı reddedecektir; Mrfqy Terminal masaüstü uygulamasından veya Mrfqy Terminal localhost'ta açıldığında çalışır.",
     "webUiErrorLabelRequired": "{{row}} numaralı uç nokta için bir etiket gerekli.",
     "webUiErrorLabelDuplicate": "Her uç nokta farklı bir isim gerektirir.",
     "webUiErrorPortRange": "{{row}} numaralı uç nokta için 1 ile 65535 arasında bir port gerekli.",
@@ -857,7 +857,7 @@
     "speedSearchList": "Ana bilgisayar listesi. Aramak için yazın veya / tuşuna basın.",
     "openFromLink": {
       "title": "{{name}} açsın mı?",
-      "description": "Bir bağlantı, Termix'in bu sunucuya bağlanmasını istedi.",
+      "description": "Bir bağlantı, Mrfqy Terminal'in bu sunucuya bağlanmasını istedi.",
       "confirm": "Bağlan"
     }
   },
@@ -1000,8 +1000,8 @@
     "retrySecondFactorUI": "Doğrulama yöntemlerini yeniden yükle",
     "localDesktopSignedOut": "Yerel masaüstü oturumu kapatıldı",
     "localDesktopUnavailable": "Yerel masaüstü oturumu kullanılamıyor",
-    "localDesktopSignedOutDesc": "Yerel masaüstü oturumundan çıkış yaptınız. Bu cihazın yerleşik Termix sunucusunu tekrar kullanmak için yerel olarak devam edin.",
-    "localDesktopUnavailableDesc": "Termix yerel bir masaüstü oturumu başlatamadı. Yeni bir hesap kaydetmek yerine yeniden deneyin.",
+    "localDesktopSignedOutDesc": "Yerel masaüstü oturumundan çıkış yaptınız. Bu cihazın yerleşik Mrfqy Terminal sunucusunu tekrar kullanmak için yerel olarak devam edin.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal yerel bir masaüstü oturumu başlatamadı. Yeni bir hesap kaydetmek yerine yeniden deneyin.",
     "continueLocalDesktop": "Yerel masaüstü ile devam et",
     "retryLocalDesktop": "Yerel masaüstü oturumunu tekrar dene"
   },
@@ -1020,8 +1020,8 @@
     "acceptNewKey": "Yeni Anahtarı Kabul Et & Devam Et"
   },
   "errors": {
-    "databaseConnection": "Termix sunucusu yanıt vermiyor",
-    "embeddedServerFailed": "Termix'in yerel sunucusu başlatılamadı",
+    "databaseConnection": "Mrfqy Terminal sunucusu yanıt vermiyor",
+    "embeddedServerFailed": "Mrfqy Terminal'in yerel sunucusu başlatılamadı",
     "unknownError": "Bilinmeyen hata",
     "syncedHostMissing": "Senkronize edilen sunucu, bağlantılı sunucuda mevcut değil",
     "linkedServerUnreachable": "Bağlantılı sunucuya ulaşılamıyor",
@@ -1045,14 +1045,14 @@
     "sessionExpiredLogin": "Oturum süresi doldu. Lütfen tekrar giriş yapın."
   },
   "messages": {
-    "registrationDisabled": "Henüz bir Termix hesabınız yok. Bir yöneticiden Dış hesapları otomatik oluştur özelliğini açmasını isteyin.",
+    "registrationDisabled": "Henüz bir Mrfqy Terminal hesabınız yok. Bir yöneticiden Dış hesapları otomatik oluştur özelliğini açmasını isteyin.",
     "userNotAllowed": "Hesabınızın kayıt olma yetkisi yok. Lütfen bir yöneticiyle iletişime geçin.",
     "databaseConnectionFailed": "Sunucu hala başlatılıyor veya durmuş olabilir. Bu sayfa sunucu tekrar bağlanana kadar bağlantıyı yeniden denemeye devam eder.",
-    "embeddedServerPortInUse": "{{port}} numaralı bağlantı noktası başka bir program tarafından kullanılıyor. Bu genellikle bir Termix Docker kapsayıcısı veya önceki bir oturumdan kalan bir Termix işlemidir. Kapatın ve ardından Termix'i yeniden başlatın.",
-    "embeddedServerPortInUseUnknownPort": "Termix'in ihtiyaç duyduğu bağlantı noktalarından biri başka bir program tarafından kullanılıyor. Kullanan programı kapatın ve ardından Termix'i yeniden başlatın.",
-    "embeddedServerOldDatabase": "Yerel verileriniz Termix 2.8 veya daha eski bir sürümden kalmadır ve önce 2.9 sürümünden geçmelidir. Termix 2.9.1'i yükleyin, verilerinizi taşıyabilmesi için bir kez açın, ardından tekrar bu sürüme güncelleyin.",
-    "embeddedServerCrashed": "Yerel sunucu beklenmedik şekilde durdu. Termix'i yeniden başlatın. Sorun devam ederse, aşağıdaki satırlar ve günlük klasörü nedenini gösterir.",
-    "embeddedServerNativeModule": "Termix'in bir bölümü bu uygulama sürümüyle eşleşmiyor. Bu durum, eski bir taşınabilir uygulamanın üzerine yeni bir taşınabilir uygulama açıldığında oluşur. Termix'i yeniden yükleyin veya taşınabilir uygulamayı boş bir klasöre açın.",
+    "embeddedServerPortInUse": "{{port}} numaralı bağlantı noktası başka bir program tarafından kullanılıyor. Bu genellikle bir Mrfqy Terminal Docker kapsayıcısı veya önceki bir oturumdan kalan bir Mrfqy Terminal işlemidir. Kapatın ve ardından Mrfqy Terminal'i yeniden başlatın.",
+    "embeddedServerPortInUseUnknownPort": "Mrfqy Terminal'in ihtiyaç duyduğu bağlantı noktalarından biri başka bir program tarafından kullanılıyor. Kullanan programı kapatın ve ardından Mrfqy Terminal'i yeniden başlatın.",
+    "embeddedServerOldDatabase": "Yerel verileriniz Mrfqy Terminal 2.8 veya daha eski bir sürümden kalmadır ve önce 2.9 sürümünden geçmelidir. Mrfqy Terminal 2.9.1'i yükleyin, verilerinizi taşıyabilmesi için bir kez açın, ardından tekrar bu sürüme güncelleyin.",
+    "embeddedServerCrashed": "Yerel sunucu beklenmedik şekilde durdu. Mrfqy Terminal'i yeniden başlatın. Sorun devam ederse, aşağıdaki satırlar ve günlük klasörü nedenini gösterir.",
+    "embeddedServerNativeModule": "Mrfqy Terminal'in bir bölümü bu uygulama sürümüyle eşleşmiyor. Bu durum, eski bir taşınabilir uygulamanın üzerine yeni bir taşınabilir uygulama açıldığında oluşur. Mrfqy Terminal'i yeniden yükleyin veya taşınabilir uygulamayı boş bir klasöre açın.",
     "embeddedServerLastLines": "Yerel sunucudan son satırlar",
     "embeddedServerOpenLogFolder": "Günlük klasörünü aç",
     "resetCodeSent": "Sıfırlama kodu Docker günlüklerine gönderildi",
@@ -1179,7 +1179,7 @@
         "missing": "Bu düzeni sağlayan yüklü bir eklenti yok.",
         "disabled": "Bu düzeni sağlayan eklenti kapalı.",
         "blocked": "Bu düzeni sağlayan eklenti, ihtiyaç duyduğu bir şeyi bekliyor.",
-        "incompatible": "Bu düzeni sağlayan eklenti, bu Termix sürümüyle çalışmıyor.",
+        "incompatible": "Bu düzeni sağlayan eklenti, bu Mrfqy Terminal sürümüyle çalışmıyor.",
         "failed": "Düzen başlatılamadı.",
         "crashed": "Uygulama çizilirken düzen iki kez çöktü."
       },
@@ -1200,7 +1200,7 @@
       },
       "process:spawn": {
         "title": "Bu makinede programlar çalıştırabilir",
-        "consequence": "Programlar, sunucularınızda değil, Termix sunucusunun kendisinde çalışır."
+        "consequence": "Programlar, sunucularınızda değil, Mrfqy Terminal sunucusunun kendisinde çalışır."
       },
       "users:write": {
         "title": "Kullanıcı hesapları oluşturabilir ve değiştirebilir",
@@ -1224,11 +1224,11 @@
       },
       "system:tls": {
         "title": "Sertifikaları yönetebilir",
-        "consequence": "Termix'in HTTPS üzerinden sunduğu sertifikayı değiştirebilir ve sertifika otoritelerinden gelen alan adı kontrollerine yanıt verebilir."
+        "consequence": "Mrfqy Terminal'in HTTPS üzerinden sunduğu sertifikayı değiştirebilir ve sertifika otoritelerinden gelen alan adı kontrollerine yanıt verebilir."
       },
       "device:serial": {
         "title": "Seri ve USB cihazlarına erişebilir",
-        "consequence": "Termix'in çalıştığı makinedeki fiziksel seri portu açabilir."
+        "consequence": "Mrfqy Terminal'in çalıştığı makinedeki fiziksel seri portu açabilir."
       },
       "hosts:export": {
         "title": "Ana bilgisayarları gizli bilgileriyle birlikte dışa aktar",
@@ -1252,11 +1252,11 @@
       },
       "network:sockets": {
         "title": "Kendi ağ bağlantılarını açabilir",
-        "consequence": "Termix'in her bağlantıyı kontrol etmesine gerek kalmadan, doğrudan bağlantı noktalarını dinleyebilir ve herhangi bir adrese bağlanabilir."
+        "consequence": "Mrfqy Terminal'in her bağlantıyı kontrol etmesine gerek kalmadan, doğrudan bağlantı noktalarını dinleyebilir ve herhangi bir adrese bağlanabilir."
       },
       "network:serve": {
         "title": "Bağlantıları kabul edebilir",
-        "consequence": "Termix sunucusunda bir bağlantı noktası açar."
+        "consequence": "Mrfqy Terminal sunucusunda bir bağlantı noktası açar."
       },
       "network:broadcast": {
         "title": "Ağ yayınları gönderebilir",
@@ -1316,11 +1316,11 @@
       },
       "desktop:window": {
         "title": "Masaüstü pencereleri açabilir",
-        "consequence": "Sadece Termix masaüstü uygulamasında."
+        "consequence": "Sadece Mrfqy Terminal masaüstü uygulamasında."
       },
       "desktop:local": {
         "title": "Bu bilgisayarı kullan",
-        "consequence": "Bu bilgisayarda dosyaları okuyabilir ve değiştirebilir, kabuk çalıştırabilir ve yerel bağlantı noktalarını açabilir. Sadece Termix masaüstü uygulamasında."
+        "consequence": "Bu bilgisayarda dosyaları okuyabilir ve değiştirebilir, kabuk çalıştırabilir ve yerel bağlantı noktalarını açabilir. Sadece Mrfqy Terminal masaüstü uygulamasında."
       },
       "users:impersonate": {
         "title": "Diğer kullanıcılar adına hareket edebilir",
@@ -1348,14 +1348,14 @@
       },
       "secrets:own": {
         "title": "Kendi gizli bilgilerini sakla",
-        "consequence": "Termix tarafından şifrelenir. Eklenti asla anahtarı tutmaz."
+        "consequence": "Mrfqy Terminal tarafından şifrelenir. Eklenti asla anahtarı tutmaz."
       },
       "config:secrets": {
         "title": "Sunucunun tuttuğu gizli bilgileri okuyabilir",
-        "consequence": "Termix'in kendi anahtarları hariç, sunucudaki ortam değişkenleri ve dosyalar."
+        "consequence": "Mrfqy Terminal'in kendi anahtarları hariç, sunucudaki ortam değişkenleri ve dosyalar."
       },
       "settings:read-core": {
-        "title": "Termix ayarlarını oku",
+        "title": "Mrfqy Terminal ayarlarını oku",
         "consequence": "Sunucu ayarları, ana bilgisayarlarınız veya kimlik bilgileriniz değil."
       },
       "plugins:read": {
@@ -1468,7 +1468,7 @@
         "minor": "Ayrıca kendi ekranlarını ekler ve diğer eklentilerden ayrı tutulan kendi verilerini saklar.",
         "none": "Herhangi bir özel erişim istemez.",
         "uploadTitle": "{{name}} dosyadan yükle",
-        "uploadWarning": "Bu dosya Termix kayıt defteri tarafından kontrol edilmedi veya imzalanmadı. Sadece kendiniz oluşturduysanız veya oluşturan kişiye güveniyorsanız yükleyin."
+        "uploadWarning": "Bu dosya Mrfqy Terminal kayıt defteri tarafından kontrol edilmedi veya imzalanmadı. Sadece kendiniz oluşturduysanız veya oluşturan kişiye güveniyorsanız yükleyin."
       },
       "confirm": {
         "uninstallTitle": "{{name}} kaldırılsın mı?",
@@ -1551,23 +1551,23 @@
       "pinHint": "{{version}} sürümünü korur ve bunu kapatana kadar tüm güncellemeleri atlar.",
       "pinnedTo": "{{version}} sürümüne sabitlendi",
       "legacy": {
-        "notice_one": "1 eklenti eski bir Termix sürümü için yapıldı ve güncellenene kadar kapalı kalacak: {{names}}.",
-        "notice_other": "{{count}} eklenti eski bir Termix sürümü için yapıldı ve güncellenene kadar kapalı kalacak: {{names}}.",
-        "why": "Bu eklentiler, sunucu içinde çalışan eklenti API 1 için yapıldı. Termix artık her eklentiyi kendi işleminde çalıştırıyor, bu yüzden her birinin eklenti API 2 için yapılmış bir sürümüne ihtiyacı var. Resmi olanları buradan güncelleyin ve topluluk eklentileri için yazarından bir sürüm isteyin.",
+        "notice_one": "1 eklenti eski bir Mrfqy Terminal sürümü için yapıldı ve güncellenene kadar kapalı kalacak: {{names}}.",
+        "notice_other": "{{count}} eklenti eski bir Mrfqy Terminal sürümü için yapıldı ve güncellenene kadar kapalı kalacak: {{names}}.",
+        "why": "Bu eklentiler, sunucu içinde çalışan eklenti API 1 için yapıldı. Mrfqy Terminal artık her eklentiyi kendi işleminde çalıştırıyor, bu yüzden her birinin eklenti API 2 için yapılmış bir sürümüne ihtiyacı var. Resmi olanları buradan güncelleyin ve topluluk eklentileri için yazarından bir sürüm isteyin.",
         "guide": "Eklentiler nasıl API 2'ye geçer",
         "update_one": "Şimdi güncelle",
         "update_other": "Tüm {{count}} öğeyi şimdi güncelle"
       },
       "provenance": {
         "verified": "Derleme doğrulandı",
-        "verifiedHint": "Derleme kaynağı Termix kayıt defteri yayınlama iş akışı tarafından imzalandı ve bu dosya ile eşleşiyor. Derlemeyi açar.",
+        "verifiedHint": "Derleme kaynağı Mrfqy Terminal kayıt defteri yayınlama iş akışı tarafından imzalandı ve bu dosya ile eşleşiyor. Derlemeyi açar.",
         "unchecked": "Derleme doğrulanmadı",
         "uncheckedHint": "İndirildiğinde derleme kaynağı doğrulanamadı. Kayıt defteri imzası doğrulandı."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} yayınlandı. 1 eklenti güncellenene kadar kapalı kalacak: {{names}}.",
-        "notice_other": "Termix {{version}} yayınlandı. {{count}} eklenti güncellenene kadar kapalı kalacak: {{names}}.",
-        "needs": "{{name}} (Termix {{range}} gerektirir)"
+        "notice_one": "Mrfqy Terminal {{version}} yayınlandı. 1 eklenti güncellenene kadar kapalı kalacak: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} yayınlandı. {{count}} eklenti güncellenene kadar kapalı kalacak: {{names}}.",
+        "needs": "{{name}} (Mrfqy Terminal {{range}} gerektirir)"
       },
       "version": "Sürüm",
       "versionPickHint": "En yeni sürüm yerine daha eski bir sürümü yükle. Sabitlemeyi kaldırana kadar bu sürümde kalır.",
@@ -1591,10 +1591,10 @@
         "security": "Güvenlik"
       },
       "installedBadge": "Yüklü",
-      "incompatible": "Daha yeni bir Termix sürümü gerekiyor",
+      "incompatible": "Daha yeni bir Mrfqy Terminal sürümü gerekiyor",
       "features": "Özellikler",
       "whatItCanDo": "Ne yapabilir",
-      "addsToTermix": "Termix'e ekler",
+      "addsToTermix": "Mrfqy Terminal'e ekler",
       "addsToTermixHint": "Kaldırırsanız bunların hepsi kaybolur.",
       "noServerAccess": "Sunucularınıza erişim yok",
       "searchInstalled": "Yüklenenleri ara",
@@ -1612,12 +1612,12 @@
         "hostYourOwn": "Kendi kaydınızı barındırın",
         "add": "Kayıt ekle",
         "addTitle": "Kayıt ekle",
-        "addHint": "Kaydın index.json dosyasına bağlantıyı yapıştırın. Termix bunu okur ve eklentileri imzaladığı anahtarı gösterir. Yalnızca güvendiğiniz kişilerden kayıtlar ekleyin.",
+        "addHint": "Kaydın index.json dosyasına bağlantıyı yapıştırın. Mrfqy Terminal bunu okur ve eklentileri imzaladığı anahtarı gösterir. Yalnızca güvendiğiniz kişilerden kayıtlar ekleyin.",
         "urlLabel": "Dizin URL'si",
         "check": "Kontrol et",
         "addConfirm": "Güven ve ekle",
         "added": "{{name}} eklendi",
-        "customWarning": "Bu kayıttaki eklentiler Termix ekibi tarafından gözden geçirilmez. Kaydın sahibi yalnızca içeriği belirler. Her indirme yukarıdaki anahtarla imzalanmalıdır.",
+        "customWarning": "Bu kayıttaki eklentiler Mrfqy Terminal ekibi tarafından gözden geçirilmez. Kaydın sahibi yalnızca içeriği belirler. Her indirme yukarıdaki anahtarla imzalanmalıdır.",
         "keyFingerprint": "Anahtar {{keyId}}",
         "pluginCount_one": "{{count}} eklenti",
         "pluginCount_other": "{{count}} eklenti",
@@ -1626,12 +1626,12 @@
         "alwaysOn": "Her zaman açık",
         "communityHint": "Diğer kişiler tarafından yapılan eklentiler. Her sürüm listelenmeden önce bir kişi ve otomatik kontroller tarafından kontrol edilir.",
         "communityConfirmTitle": "Topluluk eklentileri açılsın mı?",
-        "communityConfirmBody": "Topluluk eklentileri Termix ekibi tarafından değil, diğer kişiler tarafından yapılır. Her sürüm listelenmeden önce bir kişi ve otomatik kontroller tarafından kontrol edilir, ancak hatalar yine de geçebilir. Yalnızca güvendiğiniz eklentileri yükleyin ve her birinin ne istediğini kontrol edin.",
+        "communityConfirmBody": "Topluluk eklentileri Mrfqy Terminal ekibi tarafından değil, diğer kişiler tarafından yapılır. Her sürüm listelenmeden önce bir kişi ve otomatik kontroller tarafından kontrol edilir, ancak hatalar yine de geçebilir. Yalnızca güvendiğiniz eklentileri yükleyin ve her birinin ne istediğini kontrol edin.",
         "communityConfirm": "Aç",
         "communityBadge": "Topluluk",
         "communityBadgeHint": "Topluluk kaydından. Diğer kişiler tarafından yapılmış ve listelenmeden önce gözden geçirilmiştir.",
         "customBadge": "Özel",
-        "customBadgeHint": "{{name}} kayıtlarından, bir yönetici tarafından eklenen bir kayıttan. Termix ekibi tarafından gözden geçirilmemiştir.",
+        "customBadgeHint": "{{name}} kayıtlarından, bir yönetici tarafından eklenen bir kayıttan. Mrfqy Terminal ekibi tarafından gözden geçirilmemiştir.",
         "remove": "Kaldır",
         "removeTitle": "{{name}} kaldırılsın mı?",
         "removeBody": "Eklentileri artık Gözat bölümünde görünmeyecek. Daha sonra tekrar ekleyebilirsiniz.",
@@ -1644,9 +1644,9 @@
         "allRegistries": "Tüm kayıt defterleri",
         "browseHint": "Topluluk eklentilerini açın veya Kayıt Defterleri sekmesinden kendi kayıt defterinizi ekleyin.",
         "looksName": "Topluluk düzenleri ve temaları",
-        "looksHint": "Termix'ten olmayan düzen ve temaların, resmi olanlar gibi kum havuzunun dışında çalışmasına izin verir. Bir düzen tüm uygulamayı çizer, bu nedenle sizin görebileceğiniz ve yapabileceğiniz her şeyi görebilir ve yapabilir. Yalnızca güvendiğinizleri yükleyin. Bu ayarı değiştirdikten sonra sayfayı yeniden yükleyin.",
+        "looksHint": "Mrfqy Terminal'ten olmayan düzen ve temaların, resmi olanlar gibi kum havuzunun dışında çalışmasına izin verir. Bir düzen tüm uygulamayı çizer, bu nedenle sizin görebileceğiniz ve yapabileceğiniz her şeyi görebilir ve yapabilir. Yalnızca güvendiğinizleri yükleyin. Bu ayarı değiştirdikten sonra sayfayı yeniden yükleyin.",
         "looksConfirmTitle": "Topluluk düzenlerinin kum havuzunun dışında çalışmasına izin verilsin mi?",
-        "looksConfirmBody": "Bir topluluk düzeni veya teması, giriş yapan kullanıcı olarak Termix'e tam erişimle sayfada çalışacaktır. Bu riskli olabilir. Bu özelliği yalnızca yüklediğiniz düzen ve temalara güveniyorsanız açın.",
+        "looksConfirmBody": "Bir topluluk düzeni veya teması, giriş yapan kullanıcı olarak Mrfqy Terminal'e tam erişimle sayfada çalışacaktır. Bu riskli olabilir. Bu özelliği yalnızca yüklediğiniz düzen ve temalara güveniyorsanız açın.",
         "looksConfirm": "Aç",
         "looksSaved": "Kaydedildi. Uygulamak için sayfayı yeniden yükleyin."
       },
@@ -1671,7 +1671,7 @@
         "downloadsHint": "Bir sürümün kaç kez indirildiği. Bu, kurulum sayısı değildir."
       },
       "unverified": "Doğrulanmamış",
-      "unverifiedHint": "Bir dosyadan yüklendi. Termix bunu kontrol etmedi veya imzalamadı.",
+      "unverifiedHint": "Bir dosyadan yüklendi. Mrfqy Terminal bunu kontrol etmedi veya imzalamadı.",
       "reportIssue": "Sorun bildir",
       "reportTo": "{{author}}'a bildir",
       "requestFeature": "Özellik iste",
@@ -1726,17 +1726,17 @@
         "perPage": "Sayfa başına {{count}}",
         "perPageLabel": "Sayfa başına eklenti"
       },
-      "showUnsupportedHint": "Bu eklentiler listelenmiştir ancak bu sürümde henüz hiçbir sürüm çalışmıyor. Yüklemek için Termix'i güncelleyin.",
-      "unsupported": "Daha yeni bir Termix sürümü gerekiyor",
-      "unsupportedHint": "Bu eklentinin bu Termix sürümünde çalışan bir sürümü yok. Yüklemek için Termix'i güncelleyin.",
-      "needsTermix": "Termix {{range}} gerekiyor",
+      "showUnsupportedHint": "Bu eklentiler listelenmiştir ancak bu sürümde henüz hiçbir sürüm çalışmıyor. Yüklemek için Mrfqy Terminal'i güncelleyin.",
+      "unsupported": "Daha yeni bir Mrfqy Terminal sürümü gerekiyor",
+      "unsupportedHint": "Bu eklentinin bu Mrfqy Terminal sürümünde çalışan bir sürümü yok. Yüklemek için Mrfqy Terminal'i güncelleyin.",
+      "needsTermix": "Mrfqy Terminal {{range}} gerekiyor",
       "showUnsupported": "Desteklenmeyenleri göster ({{count}})",
       "showMore": "{{count}} tane daha göster ({{total}} kaldı)",
       "memory": {
         "summary": "Bellek: {{limit}}'den {{total}} | eklentiler {{plugins}} | {{running}} çalışıyor",
         "summaryContainer": "Bellek: {{limit}}'den {{total}} | eklenti RSS {{plugins}}, paylaşılan bellek her birine dahil | {{running}} çalışıyor",
         "lowTitle": "Bu sunucuda bellek yetersiz",
-        "lowBody": "Termix ve eklentileri {{limit}}'den {{total}} kullanıyor. Sunucuya daha fazla bellek verin veya kullanmadığınız eklentileri kapatın.",
+        "lowBody": "Mrfqy Terminal ve eklentileri {{limit}}'den {{total}} kullanıyor. Sunucuya daha fazla bellek verin veya kullanmadığınız eklentileri kapatın.",
         "idle": "Boşta",
         "idleHint": "Şu anda çalışmıyor. Bir şey ona ihtiyaç duyduğunda başlar.",
         "keptOn": "Çalışmaya devam ediyor: {{reason}}",
@@ -1746,10 +1746,10 @@
     "firstLoad": {
       "title": "Eklentiler hazırlanıyor",
       "progress": "{{total}}'den {{done}}",
-      "hint": "Eklentiler ilk kez başlatılıyor. Bundan sonra Termix hemen açılacak.",
+      "hint": "Eklentiler ilk kez başlatılıyor. Bundan sonra Mrfqy Terminal hemen açılacak.",
       "skip": "Devam et"
     },
-    "framesBlocked": "Eklentiler dosyalarını yükleyemiyor. Termix'in önündeki bir giriş vekil sunucusu (proxy) büyük olasılıkla bunları engelliyor.",
+    "framesBlocked": "Eklentiler dosyalarını yükleyemiyor. Mrfqy Terminal'in önündeki bir giriş vekil sunucusu (proxy) büyük olasılıkla bunları engelliyor.",
     "framesBlockedHelp": "Nasıl düzeltilir",
     "framesFailed_one": "{{names}} yüklenemediğinden bileşenleri gizlendi",
     "framesFailed_other": "{{count}} eklenti yüklenemediğinden bileşenleri gizlendi: {{names}}",
@@ -1861,7 +1861,7 @@
     "troubleSigningIn": "Giriş yaparken sorun mu yaşıyorsunuz? Teşhis raporu oluşturun",
     "reportTab": "Rapor",
     "logsTab": "Sunucu günlükleri",
-    "intro": "Bu işlem, Termix'in bir sorunu bulması için gereken hataları, günlükleri, eklenti durumlarını ve isteklerin sunucuya nasıl ulaştığını içeren tek bir dosya oluşturur. Dosyayı indirip bir GitHub sorununa ekleyin veya Discord üzerinden gönderin.",
+    "intro": "Bu işlem, Mrfqy Terminal'in bir sorunu bulması için gereken hataları, günlükleri, eklenti durumlarını ve isteklerin sunucuya nasıl ulaştığını içeren tek bir dosya oluşturur. Dosyayı indirip bir GitHub sorununa ekleyin veya Discord üzerinden gönderin.",
     "notAdmin": "Sunucu günlükleri ve sunucu ayrıntıları için yönetici yetkisi gerekir. Sorun sunucuda kaynaklanıyorsa yöneticinizden de bir rapor oluşturmasını isteyin.",
     "signedOut": "Giriş yapmadığınız için yalnızca tarayıcı kısmı dahil ediliyor.",
     "whatHappened": "Ne oldu",
@@ -1919,8 +1919,8 @@
       "plugins": "Sunucuda ve tarayıcıdaki sürümler ve durumlar",
       "sections": "Ek eklentilerin eklediği ayrıntılar",
       "logs": "Başlangıçtan bu yana sunucu günlüğü ve son satırlar",
-      "request": "Termix'in önünde bir proxy olduğunu gösteren başlık adları",
-      "probes": "Termix ve eklenti dosyalarının yüklenip yüklenmediğini test eden kontroller",
+      "request": "Mrfqy Terminal'in önünde bir proxy olduğunu gösteren başlık adları",
+      "probes": "Mrfqy Terminal ve eklenti dosyalarının yüklenip yüklenmediğini test eden kontroller",
       "errors": "Yakalanmamış hatalar ve engellenen yüklemeler",
       "console": "Sayfa ve eklentilerden gelen son konsol satırları",
       "network": "Son istekler ve durumları",

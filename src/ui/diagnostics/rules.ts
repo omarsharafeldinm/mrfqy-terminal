@@ -67,13 +67,13 @@ export function findProblems(input: RuleInput): Finding[] {
     const frameOnly = blocked.every((p) => !p.cookies);
     add(
       "problem",
-      `${blocked.length} request(s) to Termix were redirected, refused or got an HTML page back (${blocked
+      `${blocked.length} request(s) to Mrfqy Terminal were redirected, refused or got an HTML page back (${blocked
         .slice(0, 5)
         .map((p) => p.name)
         .join(", ")}). ${
         frameOnly
-          ? "Only requests without cookies failed, which is what a login proxy in front of Termix does to plugin frames. See https://docs.termix.site/configure/reverse-proxy#login-proxies"
-          : "Something between the browser and Termix answers instead of Termix."
+          ? "Only requests without cookies failed, which is what a login proxy in front of Mrfqy Terminal does to plugin frames. See https://mrfqy.com/terminal/guide#troubleshooting"
+          : "Something between the browser and Mrfqy Terminal answers instead of Mrfqy Terminal."
       }`,
     );
   }
@@ -88,10 +88,10 @@ export function findProblems(input: RuleInput): Finding[] {
   if (pageOrigin && misplaced?.frameAncestors) {
     add(
       "problem",
-      `Plugin frames are blocked: Termix wrote their security policy for a different ${originMismatch(
+      `Plugin frames are blocked: Mrfqy Terminal wrote their security policy for a different ${originMismatch(
         pageOrigin,
         misplaced.frameAncestors,
-      )} than this page has, so the browser won't show them and every plugin times out. A reverse proxy in front of Termix is changing the Host header. Forward the original Host with its port (in nginx: proxy_set_header Host $http_host), or send X-Forwarded-Host, X-Forwarded-Port and X-Forwarded-Proto. See https://docs.termix.site/configure/reverse-proxy`,
+      )} than this page has, so the browser won't show them and every plugin times out. A reverse proxy in front of Mrfqy Terminal is changing the Host header. Forward the original Host with its port (in nginx: proxy_set_header Host $http_host), or send X-Forwarded-Host, X-Forwarded-Port and X-Forwarded-Proto. See https://docs.termix.site/configure/reverse-proxy`,
     );
   }
   const unreachable = probes.filter((p) => p.status === null && !p.redirected);
@@ -114,13 +114,13 @@ export function findProblems(input: RuleInput): Finding[] {
     if (r.proxySigns.length) {
       add(
         "info",
-        `Headers show something in front of Termix: ${r.proxySigns.join(", ")}.`,
+        `Headers show something in front of Mrfqy Terminal: ${r.proxySigns.join(", ")}.`,
       );
     }
     if (r.forwarded.hops >= 2) {
       add(
         "info",
-        `The request passed ${r.forwarded.hops} proxies, so a reverse proxy sits in front of Termix.`,
+        `The request passed ${r.forwarded.hops} proxies, so a reverse proxy sits in front of Mrfqy Terminal.`,
       );
     }
     const skew = Math.abs(Date.parse(request.serverTime) - Date.now());
@@ -190,7 +190,7 @@ export function findProblems(input: RuleInput): Finding[] {
     if (extensions.length) {
       add(
         "info",
-        `A browser extension tried to load into Termix ${extensions.length} time(s). This is usually harmless but can break pages.`,
+        `A browser extension tried to load into Mrfqy Terminal ${extensions.length} time(s). This is usually harmless but can break pages.`,
       );
     }
     if (csp.length > extensions.length) {

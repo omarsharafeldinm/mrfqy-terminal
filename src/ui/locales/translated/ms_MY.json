@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Langkah {{current}} daripada {{total}}",
-    "stageLabel": "Persediaan Termix",
+    "stageLabel": "Persediaan Mrfqy Terminal",
     "setupHeading": "Sediakan ruang kerja anda",
     "partialHeading": "Beberapa perkara baharu untuk disediakan",
     "signOut": "Log keluar",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Hidup",
     "pluginsChoice_disabled": "Mati",
     "pluginsChoice_remove": "Buang",
-    "pluginsConsentTitle": "Bantu perbaiki Termix",
+    "pluginsConsentTitle": "Bantu perbaiki Mrfqy Terminal",
     "pluginsConsentNote": "Anda boleh mematikan ini pada bila-bila masa dari tab Plugin.",
     "pluginsApplying": "Mengaplikasikan pilihan anda",
     "pluginsSomeFailed": "Sebahagian plugin tidak dapat diubah. Anda boleh membetulkannya kemudian dari tab Plugin. Tekan Seterusnya untuk meneruskan.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Anda boleh menukar susun atur anda bila-bila masa dalam Tetapan, di bawah Rupa. Lebih banyak susun atur boleh dipasang kemudian dari tab Plugin."
   },
   "desktopTray": {
-    "noticeTitle": "Termix masih berjalan",
-    "noticeBody": "Menutup tingkap mengekalkan Termix berjalan di trey. Untuk keluar, buka menu ikon trey dan pilih Quit. Anda boleh mematikan ini dalam Tetapan."
+    "noticeTitle": "Mrfqy Terminal masih berjalan",
+    "noticeBody": "Menutup tingkap mengekalkan Mrfqy Terminal berjalan di trey. Untuk keluar, buka menu ikon trey dan pilih Quit. Anda boleh mematikan ini dalam Tetapan."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automatik",
@@ -244,15 +244,15 @@
     "neverBody": "Jangan semak kemas kini. Anda masih boleh menyemak secara manual dalam Tetapan.",
     "onboardingTitle": "Kemas kini aplikasi",
     "onboardingBody": "Aplikasi desktop kini boleh dikemas kini secara automatik. Pilih bagaimana anda mahu versi baharu tiba. Anda boleh mengubah ini kemudian dalam Tetapan, Kemas kini.",
-    "onboardingManual": "Salinan aplikasi ini dipasang dengan cara yang tidak boleh dikemas kini secara automatik, jadi Termix akan memberitahu anda apabila versi baharu dikeluarkan dengan pautan untuk memuat turunnya.",
+    "onboardingManual": "Salinan aplikasi ini dipasang dengan cara yang tidak boleh dikemas kini secara automatik, jadi Mrfqy Terminal akan memberitahu anda apabila versi baharu dikeluarkan dengan pautan untuk memuat turunnya.",
     "download": "Muat turun",
     "restart": "Mula semula sekarang",
     "later": "Nanti",
-    "available": "Termix {{version}} tersedia",
+    "available": "Mrfqy Terminal {{version}} tersedia",
     "manualHint": "Muat turun dari halaman pelepasan dan pasang di atas yang ini.",
-    "ready": "Termix {{version}} sedia untuk dipasang",
-    "readyHint": "Ia akan dipasang pada kali seterusnya Termix dimulakan semula.",
-    "downloading": "Memuat turun Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} sedia untuk dipasang",
+    "readyHint": "Ia akan dipasang pada kali seterusnya Mrfqy Terminal dimulakan semula.",
+    "downloading": "Memuat turun Mrfqy Terminal {{version}}",
     "downloadProgress": "Kemajuan muat turun",
     "downloadedOf": "{{done}} daripada {{total}}",
     "speed": "{{speed}}/s",
@@ -407,7 +407,7 @@
     "sshPort": "Port SSH",
     "authMethod": "Kaedah Pengesahan",
     "authenticationMethod": "Kaedah Pengesahan",
-    "authenticationMethodDesc": "Pilih satu kaedah yang akan digunakan oleh Termix untuk mengesahkan sambungan SSH ini. Kaedah lain tidak dicuba secara automatik.",
+    "authenticationMethodDesc": "Pilih satu kaedah yang akan digunakan oleh Mrfqy Terminal untuk mengesahkan sambungan SSH ini. Kaedah lain tidak dicuba secara automatik.",
     "storedCredential": "Kredensial Tersimpan",
     "selectACredential": "Pilih kredensial...",
     "keyTypeLabel": "Jenis Kunci",
@@ -423,7 +423,7 @@
     "replaceKey": "Ganti kunci",
     "docsLink": "Lihat dokumen",
     "agentLabel": "Ejen SSH",
-    "agentDesc": "Ketahui menggunakan ejen SSH yang berjalan pada pelayan Termix (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Ejen mesti berjalan pada mesin di mana Termix dihoskan.",
+    "agentDesc": "Ketahui menggunakan ejen SSH yang berjalan pada pelayan Mrfqy Terminal (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Ejen mesti berjalan pada mesin di mana Mrfqy Terminal dihoskan.",
     "agentAuthenticationDesc": "Gunakan kunci dari ejen SSH untuk mengesahkan sambungan ini. Biarkan laluan soket kosong untuk menggunakan SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Laluan Soket Ejen",
     "agentSocketPathPlaceholder": "Biarkan kosong untuk menggunakan SSH_AUTH_SOCK",
@@ -818,8 +818,8 @@
     "arrangeUnlockedSwitchedToManual": "Beralih ke susunan manual supaya susunan anda kekal",
     "dragToRearrange": "Seret untuk menyusun semula",
     "arrangeUnlocked": "Buka kunci seret untuk menyusun semula",
-    "webUiBindHostUnreachable": "Pelayar anda tidak dapat mencapai 127.0.0.1 pada mesin yang menjalankan Termix, jadi hujung ini tidak akan dimuatkan. Gunakan alamat yang dijawab oleh mesin tersebut, seperti 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Dari pelayar ini, terowong akan dicapai pada nama hos yang sama di mana Termix dilayan, jadi perkhidmatan terowong akan menerima sesi Termix anda. Kuki mengabaikan port. Hujung ini akan menolak untuk dibuka di sini; ia berfungsi dari aplikasi desktop Termix, atau apabila Termix dibuka di localhost.",
+    "webUiBindHostUnreachable": "Pelayar anda tidak dapat mencapai 127.0.0.1 pada mesin yang menjalankan Mrfqy Terminal, jadi hujung ini tidak akan dimuatkan. Gunakan alamat yang dijawab oleh mesin tersebut, seperti 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Dari pelayar ini, terowong akan dicapai pada nama hos yang sama di mana Mrfqy Terminal dilayan, jadi perkhidmatan terowong akan menerima sesi Mrfqy Terminal anda. Kuki mengabaikan port. Hujung ini akan menolak untuk dibuka di sini; ia berfungsi dari aplikasi desktop Mrfqy Terminal, atau apabila Mrfqy Terminal dibuka di localhost.",
     "webUiErrorLabelRequired": "Hujung {{row}} memerlukan label.",
     "webUiErrorLabelDuplicate": "Setiap hujung memerlukan nama yang berbeza.",
     "webUiErrorPortRange": "Hujung {{row}} memerlukan port antara 1 dan 65535.",
@@ -845,7 +845,7 @@
     "speedSearchList": "Senarai hos. Taip atau tekan / untuk mencari.",
     "openFromLink": {
       "title": "Buka {{name}}?",
-      "description": "Pautan meminta Termix untuk menyambung ke hos ini.",
+      "description": "Pautan meminta Mrfqy Terminal untuk menyambung ke hos ini.",
       "confirm": "Sambung"
     }
   },
@@ -987,8 +987,8 @@
     "retrySecondFactorUI": "Muat semula kaedah pengesahan",
     "localDesktopSignedOut": "Meja kerja tempatan telah log keluar",
     "localDesktopUnavailable": "Sesi meja kerja tempatan tidak tersedia",
-    "localDesktopSignedOutDesc": "Anda telah log keluar dari sesi meja kerja tempatan. Teruskan secara tempatan untuk menggunakan pelayan Termix terbina dalam peranti ini sekali lagi.",
-    "localDesktopUnavailableDesc": "Termix tidak dapat memulakan sesi meja kerja tempatan. Cuba semula daripada mendaftar akaun baharu.",
+    "localDesktopSignedOutDesc": "Anda telah log keluar dari sesi meja kerja tempatan. Teruskan secara tempatan untuk menggunakan pelayan Mrfqy Terminal terbina dalam peranti ini sekali lagi.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal tidak dapat memulakan sesi meja kerja tempatan. Cuba semula daripada mendaftar akaun baharu.",
     "continueLocalDesktop": "Teruskan dengan meja kerja tempatan",
     "retryLocalDesktop": "Cuba semula sesi meja kerja tempatan"
   },
@@ -1007,8 +1007,8 @@
     "acceptNewKey": "Terima Kunci Baharu & Teruskan"
   },
   "errors": {
-    "databaseConnection": "Pelayan Termix tidak memberi respons",
-    "embeddedServerFailed": "Pelayan tempatan Termix tidak dapat dimulakan",
+    "databaseConnection": "Pelayan Mrfqy Terminal tidak memberi respons",
+    "embeddedServerFailed": "Pelayan tempatan Mrfqy Terminal tidak dapat dimulakan",
     "unknownError": "Ralat tidak diketahui",
     "syncedHostMissing": "Hos yang diselaraskan tidak wujud pada pelayan yang dipautkan",
     "linkedServerUnreachable": "Pelayan yang dipautkan tidak dapat dicapai",
@@ -1032,14 +1032,14 @@
     "sessionExpiredLogin": "Sesi telah tamat tempoh. Sila log masuk semula."
   },
   "messages": {
-    "registrationDisabled": "Anda belum mempunyai akaun Termix. Minta pentadbir menghidupkan Cipta akaun luar secara automatik.",
+    "registrationDisabled": "Anda belum mempunyai akaun Mrfqy Terminal. Minta pentadbir menghidupkan Cipta akaun luar secara automatik.",
     "userNotAllowed": "Akaun anda tidak dibenarkan untuk mendaftar. Sila hubungi pentadbir.",
     "databaseConnectionFailed": "Ia mungkin masih dalam proses permulaan, atau telah berhenti. Halaman ini akan terus cuba dan akan kembali berfungsi secara automatik apabila pelayan sedia.",
-    "embeddedServerPortInUse": "Port {{port}} sudah digunakan oleh program lain. Ini biasanya bekas kontena Docker Termix atau proses Termix yang tinggal dari sesi sebelumnya. Tutupnya, kemudian mulakan semula Termix.",
-    "embeddedServerPortInUseUnknownPort": "Salah satu port yang diperlukan oleh Termix sudah digunakan oleh program lain. Tutup apa sahaja yang menggunakannya, kemudian mulakan semula Termix.",
-    "embeddedServerOldDatabase": "Data tempatan anda adalah dari Termix 2.8 atau lebih lama dan perlu melalui versi 2.9 terlebih dahulu. Pasang Termix 2.9.1, buka sekali supaya ia boleh memindahkan data anda, kemudian kemaskini ke versi ini semula.",
-    "embeddedServerCrashed": "Pelayan tempatan berhenti secara tidak dijangka. Mulakan semula Termix. Jika ia berlaku berulang kali, baris di bawah dan folder log menunjukkan sebabnya.",
-    "embeddedServerNativeModule": "Sebahagian daripada Termix tidak sepadan dengan versi aplikasi ini. Ini berlaku apabila aplikasi mudah alih baharu dibuka di atas yang lama. Pasang semula Termix, atau buka aplikasi mudah alih ke dalam folder kosong.",
+    "embeddedServerPortInUse": "Port {{port}} sudah digunakan oleh program lain. Ini biasanya bekas kontena Docker Mrfqy Terminal atau proses Mrfqy Terminal yang tinggal dari sesi sebelumnya. Tutupnya, kemudian mulakan semula Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Salah satu port yang diperlukan oleh Mrfqy Terminal sudah digunakan oleh program lain. Tutup apa sahaja yang menggunakannya, kemudian mulakan semula Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Data tempatan anda adalah dari Mrfqy Terminal 2.8 atau lebih lama dan perlu melalui versi 2.9 terlebih dahulu. Pasang Mrfqy Terminal 2.9.1, buka sekali supaya ia boleh memindahkan data anda, kemudian kemaskini ke versi ini semula.",
+    "embeddedServerCrashed": "Pelayan tempatan berhenti secara tidak dijangka. Mulakan semula Mrfqy Terminal. Jika ia berlaku berulang kali, baris di bawah dan folder log menunjukkan sebabnya.",
+    "embeddedServerNativeModule": "Sebahagian daripada Mrfqy Terminal tidak sepadan dengan versi aplikasi ini. Ini berlaku apabila aplikasi mudah alih baharu dibuka di atas yang lama. Pasang semula Mrfqy Terminal, atau buka aplikasi mudah alih ke dalam folder kosong.",
     "embeddedServerLastLines": "Baris terakhir daripada pelayan tempatan",
     "embeddedServerOpenLogFolder": "Buka folder log",
     "resetCodeSent": "Kod reset dihantar ke log Docker",
@@ -1162,7 +1162,7 @@
         "missing": "Tiada plugin yang dipasang menyediakan susun atur ini.",
         "disabled": "Plugin yang menyediakan susun atur ini dimatikan.",
         "blocked": "Plugin yang menyediakan susun atur ini sedang menunggu sesuatu yang diperlukan.",
-        "incompatible": "Plugin yang menyediakan susun atur ini tidak berfungsi dengan versi Termix ini.",
+        "incompatible": "Plugin yang menyediakan susun atur ini tidak berfungsi dengan versi Mrfqy Terminal ini.",
         "failed": "Susun atur gagal dimulakan.",
         "crashed": "Susun atur terhenti dua kali semasa melukis aplikasi."
       },
@@ -1183,7 +1183,7 @@
       },
       "process:spawn": {
         "title": "Jalankan program pada mesin ini",
-        "consequence": "Program dijalankan pada pelayan Termix itu sendiri, bukan pada hos anda."
+        "consequence": "Program dijalankan pada pelayan Mrfqy Terminal itu sendiri, bukan pada hos anda."
       },
       "users:write": {
         "title": "Cipta dan ubah akaun pengguna",
@@ -1207,11 +1207,11 @@
       },
       "system:tls": {
         "title": "Urus sijil",
-        "consequence": "Ia boleh menggantikan sijil yang dilayan oleh Termix melalui HTTPS dan menjawab semakan domain daripada pihak berkuasa sijil."
+        "consequence": "Ia boleh menggantikan sijil yang dilayan oleh Mrfqy Terminal melalui HTTPS dan menjawab semakan domain daripada pihak berkuasa sijil."
       },
       "device:serial": {
         "title": "Akses peranti siri dan USB",
-        "consequence": "Ia boleh membuka port siri fizikal pada mesin yang menjalankan Termix."
+        "consequence": "Ia boleh membuka port siri fizikal pada mesin yang menjalankan Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Eksport hos dengan rahsia mereka",
@@ -1235,11 +1235,11 @@
       },
       "network:sockets": {
         "title": "Buka sambungan rangkaian sendiri",
-        "consequence": "Ia boleh mendengar pada port dan menyambung ke mana-mana alamat secara langsung, tanpa Termix menyemak setiap sambungan."
+        "consequence": "Ia boleh mendengar pada port dan menyambung ke mana-mana alamat secara langsung, tanpa Mrfqy Terminal menyemak setiap sambungan."
       },
       "network:serve": {
         "title": "Terima sambungan",
-        "consequence": "Ia membuka port pada pelayan Termix."
+        "consequence": "Ia membuka port pada pelayan Mrfqy Terminal."
       },
       "network:broadcast": {
         "title": "Hantar siaran rangkaian",
@@ -1299,11 +1299,11 @@
       },
       "desktop:window": {
         "title": "Buka tetingkap desktop",
-        "consequence": "Hanya dalam aplikasi desktop Termix."
+        "consequence": "Hanya dalam aplikasi desktop Mrfqy Terminal."
       },
       "desktop:local": {
         "title": "Gunakan komputer ini",
-        "consequence": "Boleh membaca dan mengubah fail, menjalankan shell dan membuka port tempatan pada komputer ini. Hanya dalam aplikasi desktop Termix."
+        "consequence": "Boleh membaca dan mengubah fail, menjalankan shell dan membuka port tempatan pada komputer ini. Hanya dalam aplikasi desktop Mrfqy Terminal."
       },
       "users:impersonate": {
         "title": "Bertindak sebagai pengguna lain",
@@ -1331,14 +1331,14 @@
       },
       "secrets:own": {
         "title": "Simpan rahsia miliknya sendiri",
-        "consequence": "Disulitan oleh Termix. Plugin tidak pernah memegang kunci."
+        "consequence": "Disulitan oleh Mrfqy Terminal. Plugin tidak pernah memegang kunci."
       },
       "config:secrets": {
         "title": "Baca rahsia yang disimpan oleh pelayan",
-        "consequence": "Pembolehubah persekitaran dan fail pada pelayan, kecuali kunci Termix sendiri."
+        "consequence": "Pembolehubah persekitaran dan fail pada pelayan, kecuali kunci Mrfqy Terminal sendiri."
       },
       "settings:read-core": {
-        "title": "Baca tetapan Termix",
+        "title": "Baca tetapan Mrfqy Terminal",
         "consequence": "Tetapan pelayan, bukan hos atau kelayakan anda."
       },
       "plugins:read": {
@@ -1440,7 +1440,7 @@
         "minor": "Ia juga menambah skrin sendiri dan menyimpan datanya sendiri, yang diasingkan daripada plugin lain.",
         "none": "Ia tidak meminta sebarang akses istimewa.",
         "uploadTitle": "Pasang {{name}} daripada fail",
-        "uploadWarning": "Fail ini tidak diperiksa atau ditandatangani oleh daftar Termix. Pasang hanya jika anda membina ia sendiri atau mempercayai pembuatnya."
+        "uploadWarning": "Fail ini tidak diperiksa atau ditandatangani oleh daftar Mrfqy Terminal. Pasang hanya jika anda membina ia sendiri atau mempercayai pembuatnya."
       },
       "confirm": {
         "uninstallTitle": "Nyahpasang {{name}}?",
@@ -1517,20 +1517,20 @@
       "pinHint": "Mengekalkan {{version}} dan melangkau semua kemas kini sehingga anda mematikan ini.",
       "pinnedTo": "Dipin pada {{version}}",
       "legacy": {
-        "notice_other": "{{count}} plugin dibuat untuk Termix yang lebih lama dan kekal dimatikan sehingga ia dikemas kini: {{names}}.",
-        "why": "Mereka dibuat untuk API plugin 1, yang berjalan di dalam pelayan. Termix kini menjalankan setiap plugin dalam prosesnya sendiri, jadi setiap satu memerlukan versi yang dibuat untuk API plugin 2. Kemas kini yang rasmi di sini, dan minta pengarang plugin komuniti untuk satu.",
+        "notice_other": "{{count}} plugin dibuat untuk Mrfqy Terminal yang lebih lama dan kekal dimatikan sehingga ia dikemas kini: {{names}}.",
+        "why": "Mereka dibuat untuk API plugin 1, yang berjalan di dalam pelayan. Mrfqy Terminal kini menjalankan setiap plugin dalam prosesnya sendiri, jadi setiap satu memerlukan versi yang dibuat untuk API plugin 2. Kemas kini yang rasmi di sini, dan minta pengarang plugin komuniti untuk satu.",
         "guide": "Bagaimana plugin berpindah ke API 2",
         "update_other": "Kemas kini semua {{count}} sekarang"
       },
       "provenance": {
         "verified": "Binaan disahkan",
-        "verifiedHint": "Asal binaannya telah ditandatangani oleh aliran kerja pelepasan daftar Termix dan sepadan dengan fail ini. Membuka binaan.",
+        "verifiedHint": "Asal binaannya telah ditandatangani oleh aliran kerja pelepasan daftar Mrfqy Terminal dan sepadan dengan fail ini. Membuka binaan.",
         "unchecked": "Binaan tidak disahkan",
         "uncheckedHint": "Asal binaannya tidak dapat disahkan semasa ia dimuat turun. Tandatangan daftarnya telah disahkan."
       },
       "updateCheck": {
-        "notice_other": "Termix {{version}} telah keluar. {{count}} plugin akan kekal dimatikan sehingga anda mengemas kini mereka: {{names}}.",
-        "needs": "{{name}} (memerlukan Termix {{range}})"
+        "notice_other": "Mrfqy Terminal {{version}} telah keluar. {{count}} plugin akan kekal dimatikan sehingga anda mengemas kini mereka: {{names}}.",
+        "needs": "{{name}} (memerlukan Mrfqy Terminal {{range}})"
       },
       "version": "Versi",
       "versionPickHint": "Pasang keluaran lama berbanding yang terkini. Ia kekal pada versi tersebut sehingga anda membuka pinnya.",
@@ -1554,10 +1554,10 @@
         "security": "Keselamatan"
       },
       "installedBadge": "Dipasang",
-      "incompatible": "Memerlukan Termix yang lebih baharu",
+      "incompatible": "Memerlukan Mrfqy Terminal yang lebih baharu",
       "features": "Ciri-ciri",
       "whatItCanDo": "Apa yang boleh dilakukan",
-      "addsToTermix": "Menambah kepada Termix",
+      "addsToTermix": "Menambah kepada Mrfqy Terminal",
       "addsToTermixHint": "Nyahpasang dan semua ini akan hilang.",
       "noServerAccess": "Tiada akses ke pelayan anda",
       "searchInstalled": "Cari yang dipasang",
@@ -1575,12 +1575,12 @@
         "hostYourOwn": "Hoskan daftar anda sendiri",
         "add": "Tambah daftar",
         "addTitle": "Tambah daftar",
-        "addHint": "Tampal pautan ke index.json daftar. Termix akan membacanya dan memaparkan kunci yang digunakan untuk menandatangani plugin. Hanya tambah daftar daripada orang yang anda percayai.",
+        "addHint": "Tampal pautan ke index.json daftar. Mrfqy Terminal akan membacanya dan memaparkan kunci yang digunakan untuk menandatangani plugin. Hanya tambah daftar daripada orang yang anda percayai.",
         "urlLabel": "URL Indeks",
         "check": "Semak",
         "addConfirm": "Percaya dan tambah",
         "added": "Menambah {{name}}",
-        "customWarning": "Plugin dari daftar ini tidak disemak oleh pasukan Termix. Hanya pemilik daftar yang memutuskan apa yang ada di dalamnya. Setiap muat turun mesti ditandatangani oleh kunci di atas.",
+        "customWarning": "Plugin dari daftar ini tidak disemak oleh pasukan Mrfqy Terminal. Hanya pemilik daftar yang memutuskan apa yang ada di dalamnya. Setiap muat turun mesti ditandatangani oleh kunci di atas.",
         "keyFingerprint": "Kunci {{keyId}}",
         "pluginCount_other": "{{count}} plugin",
         "officialName": "Rasmi",
@@ -1588,12 +1588,12 @@
         "alwaysOn": "Sentiasa dihidupkan",
         "communityHint": "Plugin yang dibuat oleh orang lain. Setiap versi disemak oleh seseorang dan oleh pemeriksaan automatik sebelum ia disenaraikan.",
         "communityConfirmTitle": "Hidupkan plugin komuniti?",
-        "communityConfirmBody": "Plugin komuniti dibuat oleh orang lain, bukan pasukan Termix. Setiap versi disemak oleh seseorang dan oleh pemeriksaan automatik sebelum ia disenaraikan, tetapi kesilapan masih boleh berlaku. Hanya pasang plugin yang anda percayai dan semak apa yang diminta oleh setiap satu.",
+        "communityConfirmBody": "Plugin komuniti dibuat oleh orang lain, bukan pasukan Mrfqy Terminal. Setiap versi disemak oleh seseorang dan oleh pemeriksaan automatik sebelum ia disenaraikan, tetapi kesilapan masih boleh berlaku. Hanya pasang plugin yang anda percayai dan semak apa yang diminta oleh setiap satu.",
         "communityConfirm": "Hidupkan",
         "communityBadge": "Komuniti",
         "communityBadgeHint": "Dari daftar komuniti. Dibuat oleh orang lain dan disemak sebelum ia disenaraikan.",
         "customBadge": "Tersuai",
-        "customBadgeHint": "Dari {{name}}, sebuah daftar yang ditambah oleh pentadbir. Tidak disemak oleh pasukan Termix.",
+        "customBadgeHint": "Dari {{name}}, sebuah daftar yang ditambah oleh pentadbir. Tidak disemak oleh pasukan Mrfqy Terminal.",
         "remove": "Buang",
         "removeTitle": "Buang {{name}}?",
         "removeBody": "Pluginnya tidak akan lagi dipaparkan dalam Teroka. Anda boleh menambahnya semula kemudian.",
@@ -1606,9 +1606,9 @@
         "allRegistries": "Semua daftar",
         "browseHint": "Hidupkan plugin komuniti atau tambah daftar anda sendiri dalam tab Daftar.",
         "looksName": "Susun atur dan tema komuniti",
-        "looksHint": "Membolehkan susun atur dan tema yang bukan dari Termix berjalan di luar kotak pasir, seperti rasmi. Susun atur melukis keseluruhan aplikasi, jadi ia boleh melihat dan melakukan apa sahaja yang boleh anda lakukan. Hanya pasang yang anda percayai. Muat semula halaman selepas mengubah ini.",
+        "looksHint": "Membolehkan susun atur dan tema yang bukan dari Mrfqy Terminal berjalan di luar kotak pasir, seperti rasmi. Susun atur melukis keseluruhan aplikasi, jadi ia boleh melihat dan melakukan apa sahaja yang boleh anda lakukan. Hanya pasang yang anda percayai. Muat semula halaman selepas mengubah ini.",
         "looksConfirmTitle": "Benarkan susun atur komuniti berjalan di luar kotak pasir?",
-        "looksConfirmBody": "Susun atur atau tema komuniti akan berjalan di halaman dengan akses penuh ke Termix sebagai sesiapa sahaja yang log masuk. Ini boleh berisiko. Hanya hidupkan ini jika anda mempercayai susun atur dan tema yang anda pasang.",
+        "looksConfirmBody": "Susun atur atau tema komuniti akan berjalan di halaman dengan akses penuh ke Mrfqy Terminal sebagai sesiapa sahaja yang log masuk. Ini boleh berisiko. Hanya hidupkan ini jika anda mempercayai susun atur dan tema yang anda pasang.",
         "looksConfirm": "Hidupkan",
         "looksSaved": "Disimpan. Muat semula halaman untuk menggunakannya."
       },
@@ -1630,7 +1630,7 @@
         "downloadsHint": "Berapa kali satu versi telah dimuat turun. Ini bukan bilangan pemasangan."
       },
       "unverified": "Tidak disahkan",
-      "unverifiedHint": "Dipasang daripada fail. Termix tidak menyemak atau menandatanganinya.",
+      "unverifiedHint": "Dipasang daripada fail. Mrfqy Terminal tidak menyemak atau menandatanganinya.",
       "reportIssue": "Laporkan isu",
       "reportTo": "Laporkan kepada {{author}}",
       "requestFeature": "Minta ciri",
@@ -1684,17 +1684,17 @@
         "perPage": "{{count}} setiap halaman",
         "perPageLabel": "Plugin setiap halaman"
       },
-      "showUnsupportedHint": "Ini disenaraikan tetapi tiada pelepasan yang berjalan pada versi ini lagi. Kemas kini Termix untuk memasangnya.",
-      "unsupported": "Memerlukan Termix yang lebih baru",
-      "unsupportedHint": "Tiada pelepasan plugin ini berjalan pada versi Termix ini. Kemas kini Termix untuk memasangnya.",
-      "needsTermix": "Memerlukan Termix {{range}}",
+      "showUnsupportedHint": "Ini disenaraikan tetapi tiada pelepasan yang berjalan pada versi ini lagi. Kemas kini Mrfqy Terminal untuk memasangnya.",
+      "unsupported": "Memerlukan Mrfqy Terminal yang lebih baru",
+      "unsupportedHint": "Tiada pelepasan plugin ini berjalan pada versi Mrfqy Terminal ini. Kemas kini Mrfqy Terminal untuk memasangnya.",
+      "needsTermix": "Memerlukan Mrfqy Terminal {{range}}",
       "showUnsupported": "Papar yang tidak disokong ({{count}})",
       "showMore": "Papar {{count}} lagi ({{total}} baki)",
       "memory": {
         "summary": "Memori: {{total}} daripada {{limit}} | plugin {{plugins}} | {{running}} berjalan",
         "summaryContainer": "Memori: {{total}} daripada {{limit}} | RSS plugin {{plugins}}, memori dikira dalam setiap | {{running}} sedang berjalan",
         "lowTitle": "Pelayan ini kekurangan memori",
-        "lowBody": "Termix dan pluginnya menggunakan {{total}} daripada {{limit}}. Berikan pelayan lebih memori atau matikan plugin yang tidak anda gunakan.",
+        "lowBody": "Mrfqy Terminal dan pluginnya menggunakan {{total}} daripada {{limit}}. Berikan pelayan lebih memori atau matikan plugin yang tidak anda gunakan.",
         "idle": "Rehat",
         "idleHint": "Tidak berjalan sekarang. Ia bermula apabila sesuatu memerlukannya.",
         "keptOn": "Kekal berjalan: {{reason}}",
@@ -1704,10 +1704,10 @@
     "firstLoad": {
       "title": "Menyiapkan plugin",
       "progress": "{{done}} daripada {{total}}",
-      "hint": "Plugin sedang mula untuk kali pertama. Selepas ini, Termix akan terus dibuka.",
+      "hint": "Plugin sedang mula untuk kali pertama. Selepas ini, Mrfqy Terminal akan terus dibuka.",
       "skip": "Teruskan"
     },
-    "framesBlocked": "Plugin tidak dapat memuat failnya. Proksi log masuk di hadapan Termix kemungkinan besar menghalangnya.",
+    "framesBlocked": "Plugin tidak dapat memuat failnya. Proksi log masuk di hadapan Mrfqy Terminal kemungkinan besar menghalangnya.",
     "framesBlockedHelp": "Cara membetulkan",
     "framesFailed_other": "{{count}} plugin tidak dapat dimuat, jadi bahagiannya disembunyikan: {{names}}",
     "framesFailedReload": "Muat semula"
@@ -1811,7 +1811,7 @@
     "troubleSigningIn": "Masalah semasa log masuk? Buat laporan diagnostik",
     "reportTab": "Laporan",
     "logsTab": "Log pelayan",
-    "intro": "Ini menghasilkan satu fail dengan apa yang Termix perlukan untuk mencari masalah: ralat, log, keadaan plugin dan bagaimana permintaan mencapai pelayan. Muat turunnya dan lampirkannya ke isu GitHub atau hantarnya di Discord.",
+    "intro": "Ini menghasilkan satu fail dengan apa yang Mrfqy Terminal perlukan untuk mencari masalah: ralat, log, keadaan plugin dan bagaimana permintaan mencapai pelayan. Muat turunnya dan lampirkannya ke isu GitHub atau hantarnya di Discord.",
     "notAdmin": "Log pelayan dan butiran pelayan memerlukan pentadbir. Minta pentadbir anda membuat laporan juga jika masalahnya berada di pelayan.",
     "signedOut": "Anda tidak log masuk, jadi hanya bahagian pelayar disertakan.",
     "whatHappened": "Apa yang berlaku",
@@ -1869,8 +1869,8 @@
       "plugins": "Versi dan keadaan pada pelayan dan dalam pelayar",
       "sections": "Butiran tambahan yang ditambah oleh plugin yang berjalan",
       "logs": "Log pelayan sejak mula dan baris terkini",
-      "request": "Nama header yang menunjukkan proksi di hadapan Termix",
-      "probes": "Ujian yang memuatkan fail Termix dan plugin",
+      "request": "Nama header yang menunjukkan proksi di hadapan Mrfqy Terminal",
+      "probes": "Ujian yang memuatkan fail Mrfqy Terminal dan plugin",
       "errors": "Ralat yang tidak ditangkap dan muatan yang disekat",
       "console": "Baris konsol terkini dari halaman dan plugin",
       "network": "Permintaan terkini dan statusnya",

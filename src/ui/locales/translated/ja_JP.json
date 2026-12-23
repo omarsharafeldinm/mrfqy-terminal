@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "{{total}} 件中 {{current}} 件目",
-    "stageLabel": "Termix のセットアップ",
+    "stageLabel": "Mrfqy Terminal のセットアップ",
     "setupHeading": "ワークスペースのセットアップ",
     "partialHeading": "いくつかの新しい設定が必要です",
     "signOut": "サインアウト",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "オン",
     "pluginsChoice_disabled": "オフ",
     "pluginsChoice_remove": "削除",
-    "pluginsConsentTitle": "Termix の改善にご協力ください",
+    "pluginsConsentTitle": "Mrfqy Terminal の改善にご協力ください",
     "pluginsConsentNote": "これはいつでもプラグインタブからオフにできます。",
     "pluginsApplying": "選択を適用しています",
     "pluginsSomeFailed": "一部のプラグインの変更ができませんでした。後でプラグインタブから修正できます。続行するには「次へ」を押してください。",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "レイアウトは、設定の「外観」でいつでも変更できます。プラグインタブから後でさらにレイアウトをインストールできます。"
   },
   "desktopTray": {
-    "noticeTitle": "Termix は実行中です",
-    "noticeBody": "ウィンドウを閉じても、Termix はトレイで実行され続けます。終了するには、トレイアイコンのメニューを開き、「終了」を選択してください。この動作は設定で無効にできます。"
+    "noticeTitle": "Mrfqy Terminal は実行中です",
+    "noticeBody": "ウィンドウを閉じても、Mrfqy Terminal はトレイで実行され続けます。終了するには、トレイアイコンのメニューを開き、「終了」を選択してください。この動作は設定で無効にできます。"
   },
   "desktopUpdates": {
     "modeAutomatic": "自動",
@@ -244,15 +244,15 @@
     "neverBody": "アップデートを確認しません。設定から手動で確認することはできます。",
     "onboardingTitle": "アプリのアップデート",
     "onboardingBody": "デスクトップアプリが自動で更新できるようになりました。新しいバージョンの入手方法を選んでください。後で「設定」>「アップデート」から変更できます。",
-    "onboardingManual": "このアプリのコピーは自動更新できない方法でインストールされたため、Termix は新しいバージョンがリリースされたときにダウンロードリンク付きでお知らせします。",
+    "onboardingManual": "このアプリのコピーは自動更新できない方法でインストールされたため、Mrfqy Terminal は新しいバージョンがリリースされたときにダウンロードリンク付きでお知らせします。",
     "download": "ダウンロード",
     "restart": "今すぐ再起動",
     "later": "後で",
-    "available": "Termix {{version}} が利用可能です",
+    "available": "Mrfqy Terminal {{version}} が利用可能です",
     "manualHint": "リリースページからダウンロードして、現在のバージョンに上書きインストールしてください。",
-    "ready": "Termix {{version}} のインストール準備ができました",
-    "readyHint": "Termix を再起動したときにインストールされます。",
-    "downloading": "Termix {{version}} をダウンロード中",
+    "ready": "Mrfqy Terminal {{version}} のインストール準備ができました",
+    "readyHint": "Mrfqy Terminal を再起動したときにインストールされます。",
+    "downloading": "Mrfqy Terminal {{version}} をダウンロード中",
     "downloadProgress": "ダウンロードの進捗状況",
     "downloadedOf": "{{done}} / {{total}}",
     "speed": "{{speed}}/秒",
@@ -407,7 +407,7 @@
     "sshPort": "SSH ポート",
     "authMethod": "認証方法",
     "authenticationMethod": "認証方法",
-    "authenticationMethodDesc": "Termix がこの SSH 接続の認証に使用する1つの方法を選択してください。他の方法は自動的に試されません。",
+    "authenticationMethodDesc": "Mrfqy Terminal がこの SSH 接続の認証に使用する1つの方法を選択してください。他の方法は自動的に試されません。",
     "storedCredential": "保存された認証情報",
     "selectACredential": "認証情報を選択...",
     "keyTypeLabel": "キーの種類",
@@ -423,7 +423,7 @@
     "replaceKey": "キーを置き換える",
     "docsLink": "ドキュメントを表示",
     "agentLabel": "SSH エージェント",
-    "agentDesc": "Termix サーバー上で実行中の SSH エージェント（Bitwarden、1Password、gpg-agent、KeeAgent、ssh-agent）を使用して認証します。エージェントは Termix がホストされているマシン上で実行されている必要があります。",
+    "agentDesc": "Mrfqy Terminal サーバー上で実行中の SSH エージェント（Bitwarden、1Password、gpg-agent、KeeAgent、ssh-agent）を使用して認証します。エージェントは Mrfqy Terminal がホストされているマシン上で実行されている必要があります。",
     "agentAuthenticationDesc": "SSH エージェントのキーを使用してこの接続を認証します。ソケットパスを空のままにすると、SSH_AUTH_SOCK が使用されます。",
     "agentSocketPathLabel": "エージェントソケットパス",
     "agentSocketPathPlaceholder": "SSH_AUTH_SOCK を使用する場合は空のままにしてください",
@@ -818,8 +818,8 @@
     "arrangeUnlockedSwitchedToManual": "順序を保持するため、手動ソートに切り替えました",
     "dragToRearrange": "ドラッグして並べ替え",
     "arrangeUnlocked": "ドラッグによる並べ替えを解除",
-    "webUiBindHostUnreachable": "Termix を実行しているマシン上の 127.0.0.1 にブラウザからアクセスできないため、このエンドポイントは読み込まれません。0.0.0.0 のように、そのマシンが応答するアドレスを使用してください。",
-    "webUiBindHostSharesSessionCookie": "このブラウザからは、フォワード先が Termix と同じホスト名でアクセスされるため、トンネル経由のサービスに Termix のセッションが送信されます。Cookie はポートを無視します。このエンドポイントはここで開くことを拒否します。Termix デスクトップアプリから、または localhost で Termix を開いた場合に機能します。",
+    "webUiBindHostUnreachable": "Mrfqy Terminal を実行しているマシン上の 127.0.0.1 にブラウザからアクセスできないため、このエンドポイントは読み込まれません。0.0.0.0 のように、そのマシンが応答するアドレスを使用してください。",
+    "webUiBindHostSharesSessionCookie": "このブラウザからは、フォワード先が Mrfqy Terminal と同じホスト名でアクセスされるため、トンネル経由のサービスに Mrfqy Terminal のセッションが送信されます。Cookie はポートを無視します。このエンドポイントはここで開くことを拒否します。Mrfqy Terminal デスクトップアプリから、または localhost で Mrfqy Terminal を開いた場合に機能します。",
     "webUiErrorLabelRequired": "エンドポイント {{row}} にはラベルが必要です。",
     "webUiErrorLabelDuplicate": "各エンドポイントには異なる名前が必要です。",
     "webUiErrorPortRange": "エンドポイント {{row}} には 1 から 65535 の間のポート番号が必要です。",
@@ -845,7 +845,7 @@
     "speedSearchList": "ホスト一覧。入力するか / を押して検索",
     "openFromLink": {
       "title": "「{{name}}」を開きますか？",
-      "description": "リンクから、このホストへの接続を Termix に要求しました。",
+      "description": "リンクから、このホストへの接続を Mrfqy Terminal に要求しました。",
       "confirm": "接続"
     }
   },
@@ -987,8 +987,8 @@
     "retrySecondFactorUI": "認証方法を再読み込み",
     "localDesktopSignedOut": "ローカルデスクトップからサインアウトしました",
     "localDesktopUnavailable": "ローカルデスクトップセッションが利用できません",
-    "localDesktopSignedOutDesc": "ローカルデスクトップセッションからサインアウトしました。このデバイスの内蔵 Termix サーバーを再度使用するには、ローカルで続行してください。",
-    "localDesktopUnavailableDesc": "Termix はローカルデスクトップセッションを開始できませんでした。新しいアカウントを登録する代わりに、再試行してください。",
+    "localDesktopSignedOutDesc": "ローカルデスクトップセッションからサインアウトしました。このデバイスの内蔵 Mrfqy Terminal サーバーを再度使用するには、ローカルで続行してください。",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal はローカルデスクトップセッションを開始できませんでした。新しいアカウントを登録する代わりに、再試行してください。",
     "continueLocalDesktop": "ローカルデスクトップで続行",
     "retryLocalDesktop": "ローカルデスクトップセッションを再試行"
   },
@@ -1007,8 +1007,8 @@
     "acceptNewKey": "新しいキーを承諾して続行"
   },
   "errors": {
-    "databaseConnection": "Termix サーバーが応答していません",
-    "embeddedServerFailed": "Termix のローカルサーバーが起動できませんでした",
+    "databaseConnection": "Mrfqy Terminal サーバーが応答していません",
+    "embeddedServerFailed": "Mrfqy Terminal のローカルサーバーが起動できませんでした",
     "unknownError": "不明なエラー",
     "syncedHostMissing": "同期されたホストはリンクされたサーバー上に存在しません",
     "linkedServerUnreachable": "リンクされたサーバーに到達できません",
@@ -1032,14 +1032,14 @@
     "sessionExpiredLogin": "セッションの有効期限が切れました。再度ログインしてください。"
   },
   "messages": {
-    "registrationDisabled": "まだTermixアカウントをお持ちではありません。管理者に「外部アカウントの自動作成」を有効化するように依頼してください。",
+    "registrationDisabled": "まだMrfqy Terminalアカウントをお持ちではありません。管理者に「外部アカウントの自動作成」を有効化するように依頼してください。",
     "userNotAllowed": "あなたのアカウントは登録が許可されていません。管理者にご連絡ください。",
     "databaseConnectionFailed": "起動中か、停止している可能性があります。サーバーが回復すると、このページは自動的に再接続を試み続けます。",
-    "embeddedServerPortInUse": "ポート {{port}} はすでに別のプログラムで使用されています。これは通常、TermixのDockerコンテナや、以前のセッションから残ったTermixプロセスです。それを閉じてから、Termixを再起動してください。",
-    "embeddedServerPortInUseUnknownPort": "Termixが必要とするポートの1つが、すでに別のプログラムで使用されています。それを使用中のものを閉じてから、Termixを再起動してください。",
-    "embeddedServerOldDatabase": "ローカルデータは Termix 2.8 以前のものであり、まず 2.9 を経由する必要があります。Termix 2.9.1 をインストールし、一度起動してデータを移行してから、再度このバージョンにアップデートしてください。",
-    "embeddedServerCrashed": "ローカルサーバーが予期せず停止しました。Termix を再起動してください。問題が繰り返される場合は、以下の行とログフォルダで原因を確認できます。",
-    "embeddedServerNativeModule": "Termix の一部が、このアプリのバージョンと一致していません。これは、古いポータブルアプリの上に新しいポータブルアプリを展開したときに発生します。Termix を再インストールするか、ポータブルアプリを空のフォルダに展開してください。",
+    "embeddedServerPortInUse": "ポート {{port}} はすでに別のプログラムで使用されています。これは通常、Mrfqy TerminalのDockerコンテナや、以前のセッションから残ったMrfqy Terminalプロセスです。それを閉じてから、Mrfqy Terminalを再起動してください。",
+    "embeddedServerPortInUseUnknownPort": "Mrfqy Terminalが必要とするポートの1つが、すでに別のプログラムで使用されています。それを使用中のものを閉じてから、Mrfqy Terminalを再起動してください。",
+    "embeddedServerOldDatabase": "ローカルデータは Mrfqy Terminal 2.8 以前のものであり、まず 2.9 を経由する必要があります。Mrfqy Terminal 2.9.1 をインストールし、一度起動してデータを移行してから、再度このバージョンにアップデートしてください。",
+    "embeddedServerCrashed": "ローカルサーバーが予期せず停止しました。Mrfqy Terminal を再起動してください。問題が繰り返される場合は、以下の行とログフォルダで原因を確認できます。",
+    "embeddedServerNativeModule": "Mrfqy Terminal の一部が、このアプリのバージョンと一致していません。これは、古いポータブルアプリの上に新しいポータブルアプリを展開したときに発生します。Mrfqy Terminal を再インストールするか、ポータブルアプリを空のフォルダに展開してください。",
     "embeddedServerLastLines": "ローカルサーバーの最終ログ行",
     "embeddedServerOpenLogFolder": "ログフォルダを開く",
     "resetCodeSent": "リセットコードをDockerログに送信しました",
@@ -1162,7 +1162,7 @@
         "missing": "このレイアウトを提供するインストール済みプラグインがありません。",
         "disabled": "このレイアウトを提供するプラグインが無効になっています。",
         "blocked": "このレイアウトを提供するプラグインが、必要なものを待機しています。",
-        "incompatible": "このレイアウトを提供するプラグインは、このバージョンの Termix と互換性がありません。",
+        "incompatible": "このレイアウトを提供するプラグインは、このバージョンの Mrfqy Terminal と互換性がありません。",
         "failed": "レイアウトの起動に失敗しました。",
         "crashed": "アプリを描画する際に、レイアウトが2回クラッシュしました。"
       },
@@ -1183,7 +1183,7 @@
       },
       "process:spawn": {
         "title": "このマシンでプログラムを実行",
-        "consequence": "プログラムはホストではなく、Termix サーバー自体で実行されます。"
+        "consequence": "プログラムはホストではなく、Mrfqy Terminal サーバー自体で実行されます。"
       },
       "users:write": {
         "title": "ユーザーアカウントの作成と変更",
@@ -1207,11 +1207,11 @@
       },
       "system:tls": {
         "title": "証明書の管理",
-        "consequence": "Termix が HTTPS で提供する証明書の置換や、認証局からのドメイン確認への応答が可能です。"
+        "consequence": "Mrfqy Terminal が HTTPS で提供する証明書の置換や、認証局からのドメイン確認への応答が可能です。"
       },
       "device:serial": {
         "title": "シリアルおよび USB デバイスへのアクセス",
-        "consequence": "Termix を実行しているマシンの物理シリアルポートを開くことができます。"
+        "consequence": "Mrfqy Terminal を実行しているマシンの物理シリアルポートを開くことができます。"
       },
       "hosts:export": {
         "title": "シークレットを含むホストをエクスポート",
@@ -1235,11 +1235,11 @@
       },
       "network:sockets": {
         "title": "独自のネットワーク接続を開く",
-        "consequence": "Termixが各接続を確認することなく、ポートをリッスンし、任意のアドレスに直接接続できます。"
+        "consequence": "Mrfqy Terminalが各接続を確認することなく、ポートをリッスンし、任意のアドレスに直接接続できます。"
       },
       "network:serve": {
         "title": "接続の受け入れ",
-        "consequence": "Termix サーバーでポートを開きます。"
+        "consequence": "Mrfqy Terminal サーバーでポートを開きます。"
       },
       "network:broadcast": {
         "title": "ネットワークブロードキャストの送信",
@@ -1299,11 +1299,11 @@
       },
       "desktop:window": {
         "title": "デスクトップウィンドウを開く",
-        "consequence": "Termix デスクトップアプリでのみ可能です。"
+        "consequence": "Mrfqy Terminal デスクトップアプリでのみ可能です。"
       },
       "desktop:local": {
         "title": "このコンピューターを使用",
-        "consequence": "このコンピューター上のファイルの読み書き、シェル実行、ローカルポートの開放が可能です。Termix デスクトップアプリでのみ利用できます。"
+        "consequence": "このコンピューター上のファイルの読み書き、シェル実行、ローカルポートの開放が可能です。Mrfqy Terminal デスクトップアプリでのみ利用できます。"
       },
       "users:impersonate": {
         "title": "他のユーザーとして動作",
@@ -1331,14 +1331,14 @@
       },
       "secrets:own": {
         "title": "独自のシークレットを保存",
-        "consequence": "Termix によって暗号化されます。プラグインは鍵を保持しません。"
+        "consequence": "Mrfqy Terminal によって暗号化されます。プラグインは鍵を保持しません。"
       },
       "config:secrets": {
         "title": "サーバーが保持するシークレットを読み取る",
-        "consequence": "Termix自身のキーを除く、サーバー上の環境変数とファイル。"
+        "consequence": "Mrfqy Terminal自身のキーを除く、サーバー上の環境変数とファイル。"
       },
       "settings:read-core": {
-        "title": "Termix の設定を読み取る",
+        "title": "Mrfqy Terminal の設定を読み取る",
         "consequence": "サーバーの設定です。ホストや認証情報は含まれません。"
       },
       "plugins:read": {
@@ -1440,7 +1440,7 @@
         "minor": "独自の画面を追加し、他のプラグインとは別にデータを保存します。",
         "none": "特別なアクセス権は要求しません。",
         "uploadTitle": "ファイルから {{name}} をインストール",
-        "uploadWarning": "このファイルは Termix レジストリによって確認または署名されていません。自分で作成したもの、または作成者を信頼できる場合にのみインストールしてください。"
+        "uploadWarning": "このファイルは Mrfqy Terminal レジストリによって確認または署名されていません。自分で作成したもの、または作成者を信頼できる場合にのみインストールしてください。"
       },
       "confirm": {
         "uninstallTitle": "{{name}} をアンインストールしますか？",
@@ -1517,20 +1517,20 @@
       "pinHint": "{{version}} を維持し、この設定をオフにするまですべての更新をスキップします。",
       "pinnedTo": "{{version}} に固定",
       "legacy": {
-        "notice_other": "{{count}}個のプラグインは古いTermix向けに作成されており、更新されるまで無効のままです: {{names}}。",
-        "why": "これらは、サーバー内で実行されるプラグインAPI 1向けに作成されました。Termixは現在、各プラグインを独自のプロセスで実行するため、プラグインAPI 2向けのバージョンが必要です。公式プラグインはここで更新し、コミュニティプラグインについては作者に新しいバージョンを依頼してください。",
+        "notice_other": "{{count}}個のプラグインは古いMrfqy Terminal向けに作成されており、更新されるまで無効のままです: {{names}}。",
+        "why": "これらは、サーバー内で実行されるプラグインAPI 1向けに作成されました。Mrfqy Terminalは現在、各プラグインを独自のプロセスで実行するため、プラグインAPI 2向けのバージョンが必要です。公式プラグインはここで更新し、コミュニティプラグインについては作者に新しいバージョンを依頼してください。",
         "guide": "プラグインをAPI 2に移行する方法",
         "update_other": "すべて {{count}} 個を更新"
       },
       "provenance": {
         "verified": "ビルド検証済み",
-        "verifiedHint": "そのビルドの出所は、Termixレジストリのリリースワークフローによって署名され、このファイルと一致しています。ビルドを開きます。",
+        "verifiedHint": "そのビルドの出所は、Mrfqy Terminalレジストリのリリースワークフローによって署名され、このファイルと一致しています。ビルドを開きます。",
         "unchecked": "ビルド未検証",
         "uncheckedHint": "ダウンロード時にそのビルドの出所を検証できませんでした。レジストリの署名は検証済みです。"
       },
       "updateCheck": {
-        "notice_other": "Termix {{version}}がリリースされました。{{count}}個のプラグインは、更新されるまで無効のままです: {{names}}。",
-        "needs": "{{name}}（Termix {{range}}が必要）"
+        "notice_other": "Mrfqy Terminal {{version}}がリリースされました。{{count}}個のプラグインは、更新されるまで無効のままです: {{names}}。",
+        "needs": "{{name}}（Mrfqy Terminal {{range}}が必要）"
       },
       "version": "バージョン",
       "versionPickHint": "最新ではなく、以前のリリースをインストールします。固定を解除するまで、そのバージョンが維持されます。",
@@ -1554,10 +1554,10 @@
         "security": "セキュリティ"
       },
       "installedBadge": "インストール済み",
-      "incompatible": "新しい Termix が必要です",
+      "incompatible": "新しい Mrfqy Terminal が必要です",
       "features": "機能",
       "whatItCanDo": "できること",
-      "addsToTermix": "Termix に追加されるもの",
+      "addsToTermix": "Mrfqy Terminal に追加されるもの",
       "addsToTermixHint": "アンインストールすると、これらすべてが削除されます。",
       "noServerAccess": "サーバーへのアクセスなし",
       "searchInstalled": "インストール済みを検索",
@@ -1575,12 +1575,12 @@
         "hostYourOwn": "独自のレジストリをホスト",
         "add": "レジストリを追加",
         "addTitle": "レジストリを追加",
-        "addHint": "レジストリの index.json へのリンクを貼り付けてください。Termix はこれを読み取り、プラグインに署名する鍵を表示します。信頼できる人からのレジストリのみを追加してください。",
+        "addHint": "レジストリの index.json へのリンクを貼り付けてください。Mrfqy Terminal はこれを読み取り、プラグインに署名する鍵を表示します。信頼できる人からのレジストリのみを追加してください。",
         "urlLabel": "インデックス URL",
         "check": "確認",
         "addConfirm": "信頼して追加",
         "added": "{{name}} を追加しました",
-        "customWarning": "このレジストリのプラグインは Termix チームによってレビューされていません。レジストリの所有者のみがその内容を決めます。すべてのダウンロードは上記の鍵で署名されている必要があります。",
+        "customWarning": "このレジストリのプラグインは Mrfqy Terminal チームによってレビューされていません。レジストリの所有者のみがその内容を決めます。すべてのダウンロードは上記の鍵で署名されている必要があります。",
         "keyFingerprint": "鍵 {{keyId}}",
         "pluginCount_other": "{{count}} 個のプラグイン",
         "officialName": "公式",
@@ -1588,12 +1588,12 @@
         "alwaysOn": "常に有効",
         "communityHint": "他の人によって作成されたプラグインです。各バージョンは、リストに掲載される前に人間と自動チェックの両方で確認されます。",
         "communityConfirmTitle": "コミュニティプラグインを有効にしますか？",
-        "communityConfirmBody": "コミュニティプラグインは Termix チームではなく、他の人によって作成されています。各バージョンはリストに掲載される前に人間と自動チェックの両方で確認されますが、ミスが漏れることもあります。信頼できるプラグインのみをインストールし、各プラグインが要求する権限を確認してください。",
+        "communityConfirmBody": "コミュニティプラグインは Mrfqy Terminal チームではなく、他の人によって作成されています。各バージョンはリストに掲載される前に人間と自動チェックの両方で確認されますが、ミスが漏れることもあります。信頼できるプラグインのみをインストールし、各プラグインが要求する権限を確認してください。",
         "communityConfirm": "有効にする",
         "communityBadge": "コミュニティ",
         "communityBadgeHint": "コミュニティレジストリから。他の人によって作成され、リストに掲載される前にレビューされています。",
         "customBadge": "カスタム",
-        "customBadgeHint": "{{name}}（管理者が追加したレジストリ）から。Termix チームによってレビューされていません。",
+        "customBadgeHint": "{{name}}（管理者が追加したレジストリ）から。Mrfqy Terminal チームによってレビューされていません。",
         "remove": "削除",
         "removeTitle": "{{name}} を削除しますか？",
         "removeBody": "そのプラグインは「閲覧」に表示されなくなります。後で再度追加できます。",
@@ -1606,9 +1606,9 @@
         "allRegistries": "すべてのレジストリ",
         "browseHint": "コミュニティプラグインを有効にするか、レジストリタブで独自のレジストリを追加してください。",
         "looksName": "コミュニティのレイアウトとテーマ",
-        "looksHint": "Termix 公式以外のレイアウトやテーマを、公式と同じくサンドボックス外で実行できるようにします。レイアウトはアプリ全体を描画するため、ユーザーが行える操作をすべて実行・閲覧できます。信頼できるもののみインストールしてください。変更後はページを再読み込みしてください。",
+        "looksHint": "Mrfqy Terminal 公式以外のレイアウトやテーマを、公式と同じくサンドボックス外で実行できるようにします。レイアウトはアプリ全体を描画するため、ユーザーが行える操作をすべて実行・閲覧できます。信頼できるもののみインストールしてください。変更後はページを再読み込みしてください。",
         "looksConfirmTitle": "コミュニティのレイアウトをサンドボックス外で実行しますか？",
-        "looksConfirmBody": "コミュニティのレイアウトやテーマは、ログイン中のユーザーとして Termix に完全なアクセス権を持ってページ内で実行されます。リスクを伴う可能性があります。インストールするレイアウトやテーマを信頼している場合のみ、この機能を有効にしてください。",
+        "looksConfirmBody": "コミュニティのレイアウトやテーマは、ログイン中のユーザーとして Mrfqy Terminal に完全なアクセス権を持ってページ内で実行されます。リスクを伴う可能性があります。インストールするレイアウトやテーマを信頼している場合のみ、この機能を有効にしてください。",
         "looksConfirm": "有効にする",
         "looksSaved": "保存しました。適用するにはページを再読み込みしてください。"
       },
@@ -1630,7 +1630,7 @@
         "downloadsHint": "リリースがダウンロードされた回数です。これはインストール数ではありません。"
       },
       "unverified": "未検証",
-      "unverifiedHint": "ファイルからインストールされました。Termix はこれをチェックまたは署名していません。",
+      "unverifiedHint": "ファイルからインストールされました。Mrfqy Terminal はこれをチェックまたは署名していません。",
       "reportIssue": "問題を報告する",
       "reportTo": "{{author}} に報告する",
       "requestFeature": "機能をリクエストする",
@@ -1684,17 +1684,17 @@
         "perPage": "1ページあたり {{count}} 件",
         "perPageLabel": "1ページあたりのプラグイン数"
       },
-      "showUnsupportedHint": "これらはリストされていますが、このバージョンではまだリリースが実行されません。インストールするには Termix をアップデートしてください。",
-      "unsupported": "新しい Termix が必要です",
-      "unsupportedHint": "このプラグインのリリースは、このバージョンの Termix では実行されません。インストールするには Termix をアップデートしてください。",
-      "needsTermix": "Termix {{range}} が必要です",
+      "showUnsupportedHint": "これらはリストされていますが、このバージョンではまだリリースが実行されません。インストールするには Mrfqy Terminal をアップデートしてください。",
+      "unsupported": "新しい Mrfqy Terminal が必要です",
+      "unsupportedHint": "このプラグインのリリースは、このバージョンの Mrfqy Terminal では実行されません。インストールするには Mrfqy Terminal をアップデートしてください。",
+      "needsTermix": "Mrfqy Terminal {{range}} が必要です",
       "showUnsupported": "サポートされていないものを表示 ({{count}})",
       "showMore": "さらに {{count}} 件を表示 (残り {{total}} 件)",
       "memory": {
         "summary": "メモリ: {{total}} / {{limit}} | プラグイン {{plugins}} | {{running}} 実行中",
         "summaryContainer": "メモリ: {{total}} / {{limit}} | プラグイン RSS {{plugins}}、共有メモリはそれぞれにカウント | {{running}} 実行中",
         "lowTitle": "このサーバーのメモリが不足しています",
-        "lowBody": "Termixとそのプラグインは、{{limit}}のうち{{total}}を使用しています。サーバーにメモリを追加するか、使用していないプラグインを無効にしてください。",
+        "lowBody": "Mrfqy Terminalとそのプラグインは、{{limit}}のうち{{total}}を使用しています。サーバーにメモリを追加するか、使用していないプラグインを無効にしてください。",
         "idle": "アイドル",
         "idleHint": "現在実行されていません。必要なものが発生すると起動します。",
         "keptOn": "実行を維持: {{reason}}",
@@ -1704,10 +1704,10 @@
     "firstLoad": {
       "title": "プラグインの準備中",
       "progress": "{{done}} / {{total}}",
-      "hint": "プラグインが初めて起動しています。次回以降、Termix はすぐに起動します。",
+      "hint": "プラグインが初めて起動しています。次回以降、Mrfqy Terminal はすぐに起動します。",
       "skip": "続行"
     },
-    "framesBlocked": "プラグインがファイルをロードできません。Termix の前にあるログインプロキシがブロックしている可能性があります。",
+    "framesBlocked": "プラグインがファイルをロードできません。Mrfqy Terminal の前にあるログインプロキシがブロックしている可能性があります。",
     "framesBlockedHelp": "修正方法",
     "framesFailed_other": "{{count}}個のプラグインがロードできなかったため、その要素は非表示になっています：{{names}}",
     "framesFailedReload": "再読み込み"
@@ -1811,7 +1811,7 @@
     "troubleSigningIn": "サインインに問題がありますか？ 診断レポートを作成してください",
     "reportTab": "レポート",
     "logsTab": "サーバーログ",
-    "intro": "Termix が問題を特定するために必要な情報（エラー、ログ、プラグインの状態、リクエストがサーバーに到達するまでの経路など）を1つのファイルにまとめます。ダウンロードして、GitHub のイシューに添付するか、Discord で送信してください。",
+    "intro": "Mrfqy Terminal が問題を特定するために必要な情報（エラー、ログ、プラグインの状態、リクエストがサーバーに到達するまでの経路など）を1つのファイルにまとめます。ダウンロードして、GitHub のイシューに添付するか、Discord で送信してください。",
     "notAdmin": "サーバーログとサーバー詳細には管理者権限が必要です。問題がサーバー側にある場合は、管理者にもレポートを作成してもらってください。",
     "signedOut": "サインインしていないため、ブラウザ部分のみが含まれます。",
     "whatHappened": "発生した問題",
@@ -1869,8 +1869,8 @@
       "plugins": "サーバーとブラウザ上のバージョンと状態",
       "sections": "実行中のプラグインが追加する詳細情報",
       "logs": "起動以降のサーバーログと最近の行",
-      "request": "Termix の前にプロキシがあることを示すヘッダー名",
-      "probes": "Termix とプラグインファイルの読み込みテスト",
+      "request": "Mrfqy Terminal の前にプロキシがあることを示すヘッダー名",
+      "probes": "Mrfqy Terminal とプラグインファイルの読み込みテスト",
       "errors": "キャッチされていないエラーとブロックされた読み込み",
       "console": "ページとプラグインからの最近のコンソール出力",
       "network": "最近のリクエストとそのステータス",

@@ -186,7 +186,7 @@ describe("PluginsTab", () => {
     await renderTab();
     expect(
       await screen.findByText(
-        "Termix 26.12.0 is out. 1 plugin will stay off on it until you update it: Demo Plugin (needs Termix <26.12.0).",
+        "Mrfqy Terminal 26.12.0 is out. 1 plugin will stay off on it until you update it: Demo Plugin (needs Mrfqy Terminal <26.12.0).",
       ),
     ).toBeTruthy();
   });
@@ -260,7 +260,7 @@ describe("PluginsTab", () => {
     );
 
     expect(screen.getByText("Listed later")).toBeTruthy();
-    expect(screen.getByText("Needs Termix >=26.11.0")).toBeTruthy();
+    expect(screen.getByText("Needs Mrfqy Terminal >=26.11.0")).toBeTruthy();
     expect(
       screen.queryByRole("button", { name: en.plugins.manager.install }),
     ).toBeNull();

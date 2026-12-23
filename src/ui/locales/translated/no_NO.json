@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Steg {{current}} av {{total}}",
-    "stageLabel": "Termix-oppsett",
+    "stageLabel": "Mrfqy Terminal-oppsett",
     "setupHeading": "Sett opp arbeidsområdet ditt",
     "partialHeading": "Noen få nye ting å sette opp",
     "signOut": "Logg ut",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "På",
     "pluginsChoice_disabled": "Av",
     "pluginsChoice_remove": "Fjern",
-    "pluginsConsentTitle": "Hjelp med å forbedre Termix",
+    "pluginsConsentTitle": "Hjelp med å forbedre Mrfqy Terminal",
     "pluginsConsentNote": "Du kan slå dette av når som helst fra fanen Utvidelser.",
     "pluginsApplying": "Bruker valgene dine",
     "pluginsSomeFailed": "Noen utvidelser kunne ikke endres. Du kan fikse dem senere fra fanen Utvidelser. Trykk Neste for å fortsette.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Du kan endre utseende når som helst i Innstillinger, under Utseende. Flere utseender kan installeres senere fra fanen Plugins."
   },
   "desktopTray": {
-    "noticeTitle": "Termix kjører fortsatt",
-    "noticeBody": "Å lukke vinduet holder Termix i gang i systemstatuslinjen. For å avslutte, åpne menyen i systemstatuslinjen og velg Avslutt. Du kan slå dette av i Innstillinger."
+    "noticeTitle": "Mrfqy Terminal kjører fortsatt",
+    "noticeBody": "Å lukke vinduet holder Mrfqy Terminal i gang i systemstatuslinjen. For å avslutte, åpne menyen i systemstatuslinjen og velg Avslutt. Du kan slå dette av i Innstillinger."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automatisk",
@@ -244,15 +244,15 @@
     "neverBody": "Ikke sjekk etter oppdateringer. Du kan fortsatt sjekke manuelt i Innstillinger.",
     "onboardingTitle": "Appoppdateringer",
     "onboardingBody": "Skrivebordsappen kan nå oppdatere seg selv. Velg hvordan du vil at nye versjoner skal ankomme. Du kan endre dette senere i Innstillinger, Oppdateringer.",
-    "onboardingManual": "Denne kopien av appen ble installert på en måte som ikke tillater selvoppdatering, så Termix vil varsle deg når en ny versjon er tilgjengelig med en lenke for nedlasting.",
+    "onboardingManual": "Denne kopien av appen ble installert på en måte som ikke tillater selvoppdatering, så Mrfqy Terminal vil varsle deg når en ny versjon er tilgjengelig med en lenke for nedlasting.",
     "download": "Last ned",
     "restart": "Start på nytt nå",
     "later": "Senere",
-    "available": "Termix {{version}} er tilgjengelig",
+    "available": "Mrfqy Terminal {{version}} er tilgjengelig",
     "manualHint": "Last den ned fra utgivelsessiden og installer den over den nåværende.",
-    "ready": "Termix {{version}} er klar til installasjon",
-    "readyHint": "Den installeres neste gang Termix starter på nytt.",
-    "downloading": "Laster ned Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} er klar til installasjon",
+    "readyHint": "Den installeres neste gang Mrfqy Terminal starter på nytt.",
+    "downloading": "Laster ned Mrfqy Terminal {{version}}",
     "downloadProgress": "Nedlastingsfremgang",
     "downloadedOf": "{{done}} av {{total}}",
     "speed": "{{speed}}/s",
@@ -411,7 +411,7 @@
     "sshPort": "SSH-port",
     "authMethod": "Autentiseringsmetode",
     "authenticationMethod": "Autentiseringsmetode",
-    "authenticationMethodDesc": "Velg den metoden Termix skal bruke for å autentisere denne SSH-tilkoblingen. Andre metoder prøves ikke automatisk.",
+    "authenticationMethodDesc": "Velg den metoden Mrfqy Terminal skal bruke for å autentisere denne SSH-tilkoblingen. Andre metoder prøves ikke automatisk.",
     "storedCredential": "Lagret legitimasjon",
     "selectACredential": "Velg en legitimasjon...",
     "keyTypeLabel": "Nøkkeltype",
@@ -427,7 +427,7 @@
     "replaceKey": "Erstatt nøkkel",
     "docsLink": "Se dokumentasjon",
     "agentLabel": "SSH-agent",
-    "agentDesc": "Autentiser med en SSH-agent som kjører på Termix-serveren (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agenten må kjøre på maskinen der Termix er vert for.",
+    "agentDesc": "Autentiser med en SSH-agent som kjører på Mrfqy Terminal-serveren (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agenten må kjøre på maskinen der Mrfqy Terminal er vert for.",
     "agentAuthenticationDesc": "Bruk nøkler fra en SSH-agent for å autentisere denne tilkoblingen. La socket-stien stå tom for å bruke SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Agent socket-sti",
     "agentSocketPathPlaceholder": "La stå tom for å bruke SSH_AUTH_SOCK",
@@ -830,8 +830,8 @@
     "arrangeUnlockedSwitchedToManual": "Byttet til manuell sortering slik at rekkefølgen din beholdes",
     "dragToRearrange": "Dra for å omorganisere",
     "arrangeUnlocked": "Lås opp dra for å omorganisere",
-    "webUiBindHostUnreachable": "Nettleseren din kan ikke nå 127.0.0.1 på maskinen som kjører Termix, så denne endepunktet vil ikke lastes. Bruk en adresse som maskinen svarer på, for eksempel 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Fra denne nettleseren ville videresendingen blitt nådd på samme vertsnavn som Termix serveres fra, så den tunnelerte tjenesten ville mottatt Termix-sesjonen din. Cookies ignorerer porten. Dette endepunktet vil nekte å åpnes her; det fungerer fra Termix-skrivebordsappen, eller når Termix åpnes på localhost.",
+    "webUiBindHostUnreachable": "Nettleseren din kan ikke nå 127.0.0.1 på maskinen som kjører Mrfqy Terminal, så denne endepunktet vil ikke lastes. Bruk en adresse som maskinen svarer på, for eksempel 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Fra denne nettleseren ville videresendingen blitt nådd på samme vertsnavn som Mrfqy Terminal serveres fra, så den tunnelerte tjenesten ville mottatt Mrfqy Terminal-sesjonen din. Cookies ignorerer porten. Dette endepunktet vil nekte å åpnes her; det fungerer fra Mrfqy Terminal-skrivebordsappen, eller når Mrfqy Terminal åpnes på localhost.",
     "webUiErrorLabelRequired": "Endepunkt {{row}} trenger en etikett.",
     "webUiErrorLabelDuplicate": "Hvert endepunkt trenger et unikt navn.",
     "webUiErrorPortRange": "Endepunkt {{row}} trenger en port mellom 1 og 65535.",
@@ -857,7 +857,7 @@
     "speedSearchList": "Vertliste. Skriv eller trykk / for å søke.",
     "openFromLink": {
       "title": "Åpne {{name}}?",
-      "description": "En lenke ba Termix koble til denne verten.",
+      "description": "En lenke ba Mrfqy Terminal koble til denne verten.",
       "confirm": "Koble til"
     }
   },
@@ -1000,8 +1000,8 @@
     "retrySecondFactorUI": "Last inn verifikasjonsmetoder på nytt",
     "localDesktopSignedOut": "Lokal skrivebordssesjon logget ut",
     "localDesktopUnavailable": "Lokal skrivebordssesjon utilgjengelig",
-    "localDesktopSignedOutDesc": "Du logget ut av den lokale skrivebordssesjonen. Fortsett lokalt for å bruke denne enhetens innebygde Termix-server igjen.",
-    "localDesktopUnavailableDesc": "Termix klarte ikke å starte en lokal skrivebordssesjon. Prøv igjen i stedet for å registrere en ny konto.",
+    "localDesktopSignedOutDesc": "Du logget ut av den lokale skrivebordssesjonen. Fortsett lokalt for å bruke denne enhetens innebygde Mrfqy Terminal-server igjen.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal klarte ikke å starte en lokal skrivebordssesjon. Prøv igjen i stedet for å registrere en ny konto.",
     "continueLocalDesktop": "Fortsett med lokalt skrivebord",
     "retryLocalDesktop": "Prøv lokal skrivebordssesjon igjen"
   },
@@ -1020,8 +1020,8 @@
     "acceptNewKey": "Aksepter ny nøkkel og fortsett"
   },
   "errors": {
-    "databaseConnection": "Termix-serveren svarer ikke",
-    "embeddedServerFailed": "Termix' lokale server kunne ikke startes",
+    "databaseConnection": "Mrfqy Terminal-serveren svarer ikke",
+    "embeddedServerFailed": "Mrfqy Terminal' lokale server kunne ikke startes",
     "unknownError": "Ukjent feil",
     "syncedHostMissing": "Den synkroniserte verten finnes ikke på den lenkede serveren",
     "linkedServerUnreachable": "Den lenkede serveren er ikke tilgjengelig",
@@ -1045,14 +1045,14 @@
     "sessionExpiredLogin": "Økten har utløpt. Vennligst logg inn på nytt."
   },
   "messages": {
-    "registrationDisabled": "Du har ikke en Termix-konto ennå. Be en administrator om å skru på «Auto-create external accounts».",
+    "registrationDisabled": "Du har ikke en Mrfqy Terminal-konto ennå. Be en administrator om å skru på «Auto-create external accounts».",
     "userNotAllowed": "Kontoen din er ikke autorisert til å registrere seg. Vennligst kontakt en administrator.",
     "databaseConnectionFailed": "Den kan fortsatt starte, eller den har stoppet. Denne siden prøver igjen og fortsetter automatisk når serveren er tilbake.",
-    "embeddedServerPortInUse": "Port {{port}} er allerede i bruk av et annet program. Dette er vanligvis en Termix Docker-container eller en etterlatt Termix-prosess fra en tidligere økt. Lukk den, og start deretter Termix på nytt.",
-    "embeddedServerPortInUseUnknownPort": "En av portene Termix trenger er allerede i bruk av et annet program. Lukk det som bruker den, og start deretter Termix på nytt.",
-    "embeddedServerOldDatabase": "De lokale dataene dine er fra Termix 2.8 eller eldre og må først oppgraderes gjennom versjon 2.9. Installer Termix 2.9.1, åpne den én gang slik at den kan flytte dataene dine, og oppgrader deretter til denne versjonen igjen.",
-    "embeddedServerCrashed": "Den lokale serveren stoppet uventet. Start Termix på nytt. Hvis problemet vedvarer, viser linjene nedenfor og loggmappen årsaken.",
-    "embeddedServerNativeModule": "En del av Termix samsvarer ikke med denne versjonen av appen. Dette skjer når en ny bærbar apppakke pakkes ut over en gammel. Installer Termix på nytt, eller pakk ut den bærbare appen i en tom mappe.",
+    "embeddedServerPortInUse": "Port {{port}} er allerede i bruk av et annet program. Dette er vanligvis en Mrfqy Terminal Docker-container eller en etterlatt Mrfqy Terminal-prosess fra en tidligere økt. Lukk den, og start deretter Mrfqy Terminal på nytt.",
+    "embeddedServerPortInUseUnknownPort": "En av portene Mrfqy Terminal trenger er allerede i bruk av et annet program. Lukk det som bruker den, og start deretter Mrfqy Terminal på nytt.",
+    "embeddedServerOldDatabase": "De lokale dataene dine er fra Mrfqy Terminal 2.8 eller eldre og må først oppgraderes gjennom versjon 2.9. Installer Mrfqy Terminal 2.9.1, åpne den én gang slik at den kan flytte dataene dine, og oppgrader deretter til denne versjonen igjen.",
+    "embeddedServerCrashed": "Den lokale serveren stoppet uventet. Start Mrfqy Terminal på nytt. Hvis problemet vedvarer, viser linjene nedenfor og loggmappen årsaken.",
+    "embeddedServerNativeModule": "En del av Mrfqy Terminal samsvarer ikke med denne versjonen av appen. Dette skjer når en ny bærbar apppakke pakkes ut over en gammel. Installer Mrfqy Terminal på nytt, eller pakk ut den bærbare appen i en tom mappe.",
     "embeddedServerLastLines": "Siste linjer fra den lokale serveren",
     "embeddedServerOpenLogFolder": "Åpne loggmappen",
     "resetCodeSent": "Tilbakestillingskode sendt til Docker-logger",
@@ -1179,7 +1179,7 @@
         "missing": "Ingen installert plugin tilbyr dette oppsettet.",
         "disabled": "Pluginen som tilbyr dette oppsettet er slått av.",
         "blocked": "Pluginen som tilbyr dette oppsettet venter på noe den trenger.",
-        "incompatible": "Pluginen som tilbyr dette oppsettet fungerer ikke med denne versjonen av Termix.",
+        "incompatible": "Pluginen som tilbyr dette oppsettet fungerer ikke med denne versjonen av Mrfqy Terminal.",
         "failed": "Oppsettet kunne ikke startes.",
         "crashed": "Oppsettet krasjet to ganger mens appen ble tegnet."
       },
@@ -1200,7 +1200,7 @@
       },
       "process:spawn": {
         "title": "Kjør programmer på denne maskinen",
-        "consequence": "Programmer kjøres på Termix-serveren selv, ikke på vertene dine."
+        "consequence": "Programmer kjøres på Mrfqy Terminal-serveren selv, ikke på vertene dine."
       },
       "users:write": {
         "title": "Opprett og endre brukerkontoer",
@@ -1224,11 +1224,11 @@
       },
       "system:tls": {
         "title": "Administrer sertifikater",
-        "consequence": "Den kan erstatte sertifikatet Termix serverer over HTTPS og svare på domenetjekker fra sertifikatmyndigheter."
+        "consequence": "Den kan erstatte sertifikatet Mrfqy Terminal serverer over HTTPS og svare på domenetjekker fra sertifikatmyndigheter."
       },
       "device:serial": {
         "title": "Tilgang til serielle og USB-enheter",
-        "consequence": "Den kan åpne en fysisk seriell port på maskinen som kjører Termix."
+        "consequence": "Den kan åpne en fysisk seriell port på maskinen som kjører Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Eksporter verter med deres hemmeligheter",
@@ -1252,11 +1252,11 @@
       },
       "network:sockets": {
         "title": "Åpne egne nettverksforbindelser",
-        "consequence": "Den kan lytte på porter og koble til enhver adresse direkte, uten at Termix sjekker hver enkelt forbindelse."
+        "consequence": "Den kan lytte på porter og koble til enhver adresse direkte, uten at Mrfqy Terminal sjekker hver enkelt forbindelse."
       },
       "network:serve": {
         "title": "Godta tilkoblinger",
-        "consequence": "Den åpner en port på Termix-serveren."
+        "consequence": "Den åpner en port på Mrfqy Terminal-serveren."
       },
       "network:broadcast": {
         "title": "Send nettverkskringkastinger",
@@ -1316,11 +1316,11 @@
       },
       "desktop:window": {
         "title": "Åpne skrivebordsvinduer",
-        "consequence": "Kun i Termix-skrivebordsappen."
+        "consequence": "Kun i Mrfqy Terminal-skrivebordsappen."
       },
       "desktop:local": {
         "title": "Bruk denne datamaskinen",
-        "consequence": "Kan lese og endre filer, kjøre en kommandotolke og åpne lokale porter på denne datamaskinen. Kun i Termix-skrivebordsappen."
+        "consequence": "Kan lese og endre filer, kjøre en kommandotolke og åpne lokale porter på denne datamaskinen. Kun i Mrfqy Terminal-skrivebordsappen."
       },
       "users:impersonate": {
         "title": "Opptre som andre brukere",
@@ -1348,14 +1348,14 @@
       },
       "secrets:own": {
         "title": "Lagre sine egne hemmeligheter",
-        "consequence": "Kryptert av Termix. Pluginet har aldri nøkkelen."
+        "consequence": "Kryptert av Mrfqy Terminal. Pluginet har aldri nøkkelen."
       },
       "config:secrets": {
         "title": "Les hemmeligheter som serveren lagrer",
-        "consequence": "Miljøvariabler og filer på serveren, unntatt Termix sine egne nøkler."
+        "consequence": "Miljøvariabler og filer på serveren, unntatt Mrfqy Terminal sine egne nøkler."
       },
       "settings:read-core": {
-        "title": "Les Termix-innstillinger",
+        "title": "Les Mrfqy Terminal-innstillinger",
         "consequence": "Serverinnstillinger, ikke dine vertsmaskiner eller legitimasjon."
       },
       "plugins:read": {
@@ -1468,7 +1468,7 @@
         "minor": "Den legger også til sine egne skjermer og lagrer sine egne data, holdt separate fra andre plugins.",
         "none": "Den ber om ingen spesiell tilgang.",
         "uploadTitle": "Installer {{name}} fra en fil",
-        "uploadWarning": "Denne filen ble ikke sjekket eller signert av Termix-registret. Installer den bare hvis du bygde den selv eller stoler på den som gjorde det."
+        "uploadWarning": "Denne filen ble ikke sjekket eller signert av Mrfqy Terminal-registret. Installer den bare hvis du bygde den selv eller stoler på den som gjorde det."
       },
       "confirm": {
         "uninstallTitle": "Avinstaller {{name}}?",
@@ -1551,23 +1551,23 @@
       "pinHint": "Holder {{version}} og hopper over alle oppdateringer til du slår dette av.",
       "pinnedTo": "Festet til {{version}}",
       "legacy": {
-        "notice_one": "1 tilleg er laget for en eldre versjon av Termix og holdes avskrudd til det blir oppdatert: {{names}}.",
-        "notice_other": "{{count}} tillegg er laget for en eldre versjon av Termix og holdes avskrudd til de blir oppdatert: {{names}}.",
-        "why": "De er laget for tilleggs-API 1, som kjørte inne i serveren. Termix kjører nå hvert tilleg i sin egen prosess, så hvert tilleg trenger en versjon laget for tilleggs-API 2. Oppdater offisielle tillegg her, og be forfatteren av et fellesskapstilleg om en ny versjon.",
+        "notice_one": "1 tilleg er laget for en eldre versjon av Mrfqy Terminal og holdes avskrudd til det blir oppdatert: {{names}}.",
+        "notice_other": "{{count}} tillegg er laget for en eldre versjon av Mrfqy Terminal og holdes avskrudd til de blir oppdatert: {{names}}.",
+        "why": "De er laget for tilleggs-API 1, som kjørte inne i serveren. Mrfqy Terminal kjører nå hvert tilleg i sin egen prosess, så hvert tilleg trenger en versjon laget for tilleggs-API 2. Oppdater offisielle tillegg her, og be forfatteren av et fellesskapstilleg om en ny versjon.",
         "guide": "Slik migrerer tillegg til API 2",
         "update_one": "Oppdater den nå",
         "update_other": "Oppdater alle {{count}} nå"
       },
       "provenance": {
         "verified": "Bygging verifisert",
-        "verifiedHint": "Byggprovenansen er signert av Termix-registrets utgivelsesworkflow og samsvarer med denne filen. Åpner byggingen.",
+        "verifiedHint": "Byggprovenansen er signert av Mrfqy Terminal-registrets utgivelsesworkflow og samsvarer med denne filen. Åpner byggingen.",
         "unchecked": "Bygging ikke verifisert",
         "uncheckedHint": "Byggprovenansen kunne ikke verifiseres ved nedlasting. Registrets signatur ble det."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} er ute. 1 tilleg vil holdes avskrudd til du oppdaterer det: {{names}}.",
-        "notice_other": "Termix {{version}} er ute. {{count}} tillegg vil holdes avskrudd til du oppdaterer dem: {{names}}.",
-        "needs": "{{name}} (krever Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} er ute. 1 tilleg vil holdes avskrudd til du oppdaterer det: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} er ute. {{count}} tillegg vil holdes avskrudd til du oppdaterer dem: {{names}}.",
+        "needs": "{{name}} (krever Mrfqy Terminal {{range}})"
       },
       "version": "Versjon",
       "versionPickHint": "Installer en eldre utgivelse i stedet for den nyeste. Den holder seg på denne versjonen til du løsner den.",
@@ -1591,10 +1591,10 @@
         "security": "Sikkerhet"
       },
       "installedBadge": "Installert",
-      "incompatible": "Krever en nyere versjon av Termix",
+      "incompatible": "Krever en nyere versjon av Mrfqy Terminal",
       "features": "Funksjoner",
       "whatItCanDo": "Hva den kan gjøre",
-      "addsToTermix": "Legger til i Termix",
+      "addsToTermix": "Legger til i Mrfqy Terminal",
       "addsToTermixHint": "Avinstaller, og alle disse forsvinner.",
       "noServerAccess": "Ingen tilgang til serverne dine",
       "searchInstalled": "Søk blant installerte",
@@ -1612,12 +1612,12 @@
         "hostYourOwn": "Host ditt eget register",
         "add": "Legg til register",
         "addTitle": "Legg til et register",
-        "addHint": "Lim inn lenken til registerets index.json. Termix leser den og viser nøkkelen den signerer utvidelser med. Legg kun til register fra personer du stoler på.",
+        "addHint": "Lim inn lenken til registerets index.json. Mrfqy Terminal leser den og viser nøkkelen den signerer utvidelser med. Legg kun til register fra personer du stoler på.",
         "urlLabel": "Indeks-URL",
         "check": "Sjekk",
         "addConfirm": "Stol på og legg til",
         "added": "La til {{name}}",
-        "customWarning": "Utvidelser fra dette registeret er ikke gjennomgått av Termix-teamet. Kun eieren av registeret bestemmer hva som er i det. Hver nedlasting må være signert med nøkkelen over.",
+        "customWarning": "Utvidelser fra dette registeret er ikke gjennomgått av Mrfqy Terminal-teamet. Kun eieren av registeret bestemmer hva som er i det. Hver nedlasting må være signert med nøkkelen over.",
         "keyFingerprint": "Nøkkel {{keyId}}",
         "pluginCount_one": "{{count}} utvidelse",
         "pluginCount_other": "{{count}} utvidelser",
@@ -1626,12 +1626,12 @@
         "alwaysOn": "Alltid på",
         "communityHint": "Utvidelser laget av andre. Hver versjon blir sjekket av en person og av automatiske kontroller før den blir listet.",
         "communityConfirmTitle": "Skru på fellesskapsutvidelser?",
-        "communityConfirmBody": "Fellesskapsutvidelser er laget av andre, ikke av Termix-teamet. Hver versjon blir sjekket av en person og av automatiske kontroller før den blir listet, men feil kan fortsatt smugles inn. Installer kun utvidelser du stoler på, og sjekk hva hver enkelt ber om.",
+        "communityConfirmBody": "Fellesskapsutvidelser er laget av andre, ikke av Mrfqy Terminal-teamet. Hver versjon blir sjekket av en person og av automatiske kontroller før den blir listet, men feil kan fortsatt smugles inn. Installer kun utvidelser du stoler på, og sjekk hva hver enkelt ber om.",
         "communityConfirm": "Skru på",
         "communityBadge": "Fellesskap",
         "communityBadgeHint": "Fra fellesskapsregisteret. Laget av andre og gjennomgått før den ble listet.",
         "customBadge": "Egendefinert",
-        "customBadgeHint": "Fra {{name}}, et register en administrator la til. Ikke gjennomgått av Termix-teamet.",
+        "customBadgeHint": "Fra {{name}}, et register en administrator la til. Ikke gjennomgått av Mrfqy Terminal-teamet.",
         "remove": "Fjern",
         "removeTitle": "Fjern {{name}}?",
         "removeBody": "Tilleggene fra denne kilden vises ikke lenger i Utforsk. Du kan legge den til igjen senere.",
@@ -1644,9 +1644,9 @@
         "allRegistries": "Alle registre",
         "browseHint": "Aktiver fellesskapstillegg eller legg til ditt eget register i fanen Register.",
         "looksName": "Samfunnsoppsett og temaer",
-        "looksHint": "Tillater at oppsett og temaer som ikke er fra Termix, kjører utenfor sandkassen, som de offisielle. Et oppsett tegner hele appen, så det kan se og gjøre alt du kan. Installer kun de du stoler på. Last inn siden på nytt etter å ha endret dette.",
+        "looksHint": "Tillater at oppsett og temaer som ikke er fra Mrfqy Terminal, kjører utenfor sandkassen, som de offisielle. Et oppsett tegner hele appen, så det kan se og gjøre alt du kan. Installer kun de du stoler på. Last inn siden på nytt etter å ha endret dette.",
         "looksConfirmTitle": "Tillate at samfunnsoppsett kjører utenfor sandkassen?",
-        "looksConfirmBody": "Et samfunnsoppsett eller tema vil kjøre i siden med full tilgang til Termix som den som er logget inn. Dette kan være risikabelt. Slå dette kun på hvis du stoler på oppsettene og temaene du installerer.",
+        "looksConfirmBody": "Et samfunnsoppsett eller tema vil kjøre i siden med full tilgang til Mrfqy Terminal som den som er logget inn. Dette kan være risikabelt. Slå dette kun på hvis du stoler på oppsettene og temaene du installerer.",
         "looksConfirm": "Slå på",
         "looksSaved": "Lagret. Last inn siden på nytt for å anvende endringen."
       },
@@ -1671,7 +1671,7 @@
         "downloadsHint": "Hvor mange ganger en utgivelse ble lastet ned. Dette er ikke antall installasjoner."
       },
       "unverified": "Uverifisert",
-      "unverifiedHint": "Installert fra en fil. Termix har ikke sjekket eller signert den.",
+      "unverifiedHint": "Installert fra en fil. Mrfqy Terminal har ikke sjekket eller signert den.",
       "reportIssue": "Rapporter et problem",
       "reportTo": "Rapporter til {{author}}",
       "requestFeature": "Forespør en funksjon",
@@ -1726,17 +1726,17 @@
         "perPage": "{{count}} per side",
         "perPageLabel": "Programtillegg per side"
       },
-      "showUnsupportedHint": "Disse er oppført, men ingen utgave kjører på denne versjonen ennå. Oppdater Termix for å installere dem.",
-      "unsupported": "Krever nyere Termix",
-      "unsupportedHint": "Ingen utgave av dette programtillegget kjører på denne versjonen av Termix. Oppdater Termix for å installere det.",
-      "needsTermix": "Krever Termix {{range}}",
+      "showUnsupportedHint": "Disse er oppført, men ingen utgave kjører på denne versjonen ennå. Oppdater Mrfqy Terminal for å installere dem.",
+      "unsupported": "Krever nyere Mrfqy Terminal",
+      "unsupportedHint": "Ingen utgave av dette programtillegget kjører på denne versjonen av Mrfqy Terminal. Oppdater Mrfqy Terminal for å installere det.",
+      "needsTermix": "Krever Mrfqy Terminal {{range}}",
       "showUnsupported": "Vis ikke støttet ({{count}})",
       "showMore": "Vis {{count}} til ({{total}} igjen)",
       "memory": {
         "summary": "Minne: {{total}} av {{limit}} | tillegg {{plugins}} | {{running}} kjører",
         "summaryContainer": "Minne: {{total}} av {{limit}} | plugin RSS {{plugins}}, delt minne tellt i hver | {{running}} kjørende",
         "lowTitle": "Serveren har lite minne",
-        "lowBody": "Termix og tilleggene bruker {{total}} av {{limit}}. Gi serveren mer minne eller skru av tilleg du ikke bruker.",
+        "lowBody": "Mrfqy Terminal og tilleggene bruker {{total}} av {{limit}}. Gi serveren mer minne eller skru av tilleg du ikke bruker.",
         "idle": "Inaktiv",
         "idleHint": "Kjører ikke nå. Starter når noe trenger den.",
         "keptOn": "Holder seg kjørende: {{reason}}",
@@ -1746,10 +1746,10 @@
     "firstLoad": {
       "title": "Forbereder tilleg",
       "progress": "{{done}} av {{total}}",
-      "hint": "Programtillegg starter for første gang. Etter dette åpnes Termix med en gang.",
+      "hint": "Programtillegg starter for første gang. Etter dette åpnes Mrfqy Terminal med en gang.",
       "skip": "Fortsett"
     },
-    "framesBlocked": "Programtillegg kan ikke laste filene sine. En pålogging-proxy foran Termix blokkerer dem sannsynligvis.",
+    "framesBlocked": "Programtillegg kan ikke laste filene sine. En pålogging-proxy foran Mrfqy Terminal blokkerer dem sannsynligvis.",
     "framesBlockedHelp": "Slik fikser du det",
     "framesFailed_one": "{{names}} kunne ikke lastes, så delene er skjult",
     "framesFailed_other": "{{count}} programtillegg kunne ikke lastes, så delene er skjult: {{names}}",
@@ -1861,7 +1861,7 @@
     "troubleSigningIn": "Problemer med å logge inn? Lag en diagnostisk rapport",
     "reportTab": "Rapport",
     "logsTab": "Serverlogger",
-    "intro": "Dette lager én fil med det Termix trenger for å finne feilen: feilmeldinger, logger, plugin-tilstander og hvordan forespørsler når serveren. Last den ned og vedlegg den til en GitHub-issue eller send den i Discord.",
+    "intro": "Dette lager én fil med det Mrfqy Terminal trenger for å finne feilen: feilmeldinger, logger, plugin-tilstander og hvordan forespørsler når serveren. Last den ned og vedlegg den til en GitHub-issue eller send den i Discord.",
     "notAdmin": "Serverlogger og serverdetaljer krever administratorrettigheter. Be administratoren din om å lage en rapport også hvis problemet ligger på serveren.",
     "signedOut": "Du er ikke logget inn, så kun nettleserdelen er inkludert.",
     "whatHappened": "Hva skjedde",
@@ -1919,8 +1919,8 @@
       "plugins": "Versjoner og tilstander på serveren og i nettleseren",
       "sections": "Ekstra detaljer som aktive plugins legger til",
       "logs": "Serverlogg siden oppstart og nylige linjer",
-      "request": "Overskriftsnavn som viser en proxy foran Termix",
-      "probes": "Tester som bekrefter at Termix og plugin-filer lastes",
+      "request": "Overskriftsnavn som viser en proxy foran Mrfqy Terminal",
+      "probes": "Tester som bekrefter at Mrfqy Terminal og plugin-filer lastes",
       "errors": "Ufangne feil og blokkerte lastinger",
       "console": "Nylige konsollinjer fra siden og plugins",
       "network": "Nylige forespørsler og deres status",

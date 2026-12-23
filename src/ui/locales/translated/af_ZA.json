@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Stap {{current}} van {{total}}",
-    "stageLabel": "Termix-instelling",
+    "stageLabel": "Mrfqy Terminal-instelling",
     "setupHeading": "Stel jou werkarea op",
     "partialHeading": "N paar nuwe dinge om op te stel",
     "signOut": "Teken uit",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Aan",
     "pluginsChoice_disabled": "Af",
     "pluginsChoice_remove": "Verwyder",
-    "pluginsConsentTitle": "Help om Termix te verbeter",
+    "pluginsConsentTitle": "Help om Mrfqy Terminal te verbeter",
     "pluginsConsentNote": "Jy kan dit op enige tyd vanaf die Plugins-oortjie afskakel.",
     "pluginsApplying": "Pas jou keuses toe",
     "pluginsSomeFailed": "Sommige plugins kon nie verander word nie. Jy kan hulle later regstel vanaf die Plugins-oortjie. Druk Volgende om voort te gaan.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Jy kan jou uitleg enige tyd in Instellings, onder Voorkoms, verander. Meer uitleg kan later vanaf die Plugins-oortjie geïnstalleer word."
   },
   "desktopTray": {
-    "noticeTitle": "Termix loop nog",
-    "noticeBody": "As jy die venster sluit, loop Termix steeds in die taakbalk. Om af te sluit, open die taakbalk-ikoon se kieslys en kies Afsluit. Jy kan dit afskakel in Instellings."
+    "noticeTitle": "Mrfqy Terminal loop nog",
+    "noticeBody": "As jy die venster sluit, loop Mrfqy Terminal steeds in die taakbalk. Om af te sluit, open die taakbalk-ikoon se kieslys en kies Afsluit. Jy kan dit afskakel in Instellings."
   },
   "desktopUpdates": {
     "modeAutomatic": "Outomaties",
@@ -244,15 +244,15 @@
     "neverBody": "Soek nie na opdaterings nie. Jy kan steeds handmatig in Instellings soek.",
     "onboardingTitle": "Toepassing-opdaterings",
     "onboardingBody": "Die buro-toepassing kan nou self opdateer. Kies hoe jy wil hê nuwe weergawes moet aankom. Jy kan dit later in Instellings, Opdaterings verander.",
-    "onboardingManual": "Hierdie kopie van die toepassing is op 'n manier geïnstalleer wat nie self kan opdateer nie, so Termix sal jou vertel wanneer 'n nuwe weergawe beskikbaar is met 'n skakel om dit af te laai.",
+    "onboardingManual": "Hierdie kopie van die toepassing is op 'n manier geïnstalleer wat nie self kan opdateer nie, so Mrfqy Terminal sal jou vertel wanneer 'n nuwe weergawe beskikbaar is met 'n skakel om dit af te laai.",
     "download": "Laai af",
     "restart": "Herbegin nou",
     "later": "Later",
-    "available": "Termix {{version}} is beskikbaar",
+    "available": "Mrfqy Terminal {{version}} is beskikbaar",
     "manualHint": "Laai dit af van die vrystellingsblad en installeer dit oor hierdie een.",
-    "ready": "Termix {{version}} is gereed om te installeer",
-    "readyHint": "Dit word die volgende keer wat Termix herbegin geïnstalleer.",
-    "downloading": "Laai Termix {{version}} af",
+    "ready": "Mrfqy Terminal {{version}} is gereed om te installeer",
+    "readyHint": "Dit word die volgende keer wat Mrfqy Terminal herbegin geïnstalleer.",
+    "downloading": "Laai Mrfqy Terminal {{version}} af",
     "downloadProgress": "Aflaivordering",
     "downloadedOf": "{{done}} van {{total}}",
     "speed": "{{speed}}/s",
@@ -411,7 +411,7 @@
     "sshPort": "SSH Poort",
     "authMethod": "Verifikasie Metode",
     "authenticationMethod": "Verifikasie Metode",
-    "authenticationMethodDesc": "Kies die een metode wat Termix sal gebruik om hierdie SSH-verbinding te verifieer. Ander metodes word nie outomaties probeer nie.",
+    "authenticationMethodDesc": "Kies die een metode wat Mrfqy Terminal sal gebruik om hierdie SSH-verbinding te verifieer. Ander metodes word nie outomaties probeer nie.",
     "storedCredential": "Opgestoorde Kredensiaal",
     "selectACredential": "Kies 'n kredensiaal...",
     "keyTypeLabel": "Sleutel Tipe",
@@ -427,7 +427,7 @@
     "replaceKey": "Vervang sleutel",
     "docsLink": "Bekyk dokumentasie",
     "agentLabel": "SSH Agent",
-    "agentDesc": "Verifieer met behulp van 'n SSH agent wat op die Termix bediener loop (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Die agent moet op die masjien loop waar Termix gehuisves word.",
+    "agentDesc": "Verifieer met behulp van 'n SSH agent wat op die Mrfqy Terminal bediener loop (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Die agent moet op die masjien loop waar Mrfqy Terminal gehuisves word.",
     "agentAuthenticationDesc": "Gebruik sleutels van 'n SSH agent om hierdie verbinding te verifieer. Laat die sokketpad leeg om SSH_AUTH_SOCK te gebruik.",
     "agentSocketPathLabel": "Agent Sokketpad",
     "agentSocketPathPlaceholder": "Laat leeg om SSH_AUTH_SOCK te gebruik",
@@ -830,8 +830,8 @@
     "arrangeUnlockedSwitchedToManual": "Geskakel na handeleike sortering sodat jou volgorde behou word",
     "dragToRearrange": "Sleep om te herrangskik",
     "arrangeUnlocked": "Ontsluit sleep om te herrangskik",
-    "webUiBindHostUnreachable": "Jou blaaier kan nie 127.0.0.1 op die masjien bereik waar Termix loop nie, dus sal hierdie eindpunt nie laai nie. Gebruik 'n adres wat daardie masjien antwoord op, soos 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Vanaf hierdie blaaier sou die vorentoe-verbinding bereik word by dieselfde gasheernaam waar Termix bedien word, dus sou die getunneld diens jou Termix-sessie ontvang. Koekies ignoreer die poort. Hierdie eindpunt sal weier om hier oop te maak; dit werk vanaf die Termix-bureaublad-toepassing, of wanneer Termix by localhost oopgemaak word.",
+    "webUiBindHostUnreachable": "Jou blaaier kan nie 127.0.0.1 op die masjien bereik waar Mrfqy Terminal loop nie, dus sal hierdie eindpunt nie laai nie. Gebruik 'n adres wat daardie masjien antwoord op, soos 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Vanaf hierdie blaaier sou die vorentoe-verbinding bereik word by dieselfde gasheernaam waar Mrfqy Terminal bedien word, dus sou die getunneld diens jou Mrfqy Terminal-sessie ontvang. Koekies ignoreer die poort. Hierdie eindpunt sal weier om hier oop te maak; dit werk vanaf die Mrfqy Terminal-bureaublad-toepassing, of wanneer Mrfqy Terminal by localhost oopgemaak word.",
     "webUiErrorLabelRequired": "Eindpunt {{row}} benodig 'n etiket.",
     "webUiErrorLabelDuplicate": "Elke eindpunt benodig 'n ander naam.",
     "webUiErrorPortRange": "Eindpunt {{row}} benodig 'n poort tussen 1 en 65535.",
@@ -857,7 +857,7 @@
     "speedSearchList": "Gasheerlys. Tik of druk / om te soek.",
     "openFromLink": {
       "title": "Open {{name}}?",
-      "description": "'n Skakel het Termix versoek om aan hierdie gasheer te koppel.",
+      "description": "'n Skakel het Mrfqy Terminal versoek om aan hierdie gasheer te koppel.",
       "confirm": "Koppel"
     }
   },
@@ -1000,8 +1000,8 @@
     "retrySecondFactorUI": "Herlaai verifikasietegnieke",
     "localDesktopSignedOut": "Plaaslike werkskerm is afgemeld",
     "localDesktopUnavailable": "Plaaslike werkskerm-sessie is nie beskikbaar nie",
-    "localDesktopSignedOutDesc": "Jy het afgemeld van die plaaslike werkskerm-sessie. Gaan plaaslik voort om hierdie toestel se ingeboude Termix-bediener weer te gebruik.",
-    "localDesktopUnavailableDesc": "Termix kon nie 'n plaaslike werkskerm-sessie begin nie. Probeer dit weer in plaas daarvan om 'n nuwe rekening te registreer.",
+    "localDesktopSignedOutDesc": "Jy het afgemeld van die plaaslike werkskerm-sessie. Gaan plaaslik voort om hierdie toestel se ingeboude Mrfqy Terminal-bediener weer te gebruik.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal kon nie 'n plaaslike werkskerm-sessie begin nie. Probeer dit weer in plaas daarvan om 'n nuwe rekening te registreer.",
     "continueLocalDesktop": "Gaan voort met plaaslike werkskerm",
     "retryLocalDesktop": "Probeer plaaslike werkskerm-sessie weer"
   },
@@ -1020,8 +1020,8 @@
     "acceptNewKey": "Aanvaar Nuwe Sleutel & Gaan Voort"
   },
   "errors": {
-    "databaseConnection": "Die Termix-bedienaar reageer nie",
-    "embeddedServerFailed": "Termix se plaaslike bediener kon nie begin nie",
+    "databaseConnection": "Die Mrfqy Terminal-bedienaar reageer nie",
+    "embeddedServerFailed": "Mrfqy Terminal se plaaslike bediener kon nie begin nie",
     "unknownError": "Onbekende fout",
     "syncedHostMissing": "Die gesinkroniseerde gasheer bestaan nie op die gekoppelde bediener nie",
     "linkedServerUnreachable": "Die gekoppelde bediener is nie bereikbaar nie",
@@ -1045,14 +1045,14 @@
     "sessionExpiredLogin": "Sessie het verval. Teken asseblief weer aan."
   },
   "messages": {
-    "registrationDisabled": "Jy het nog nie 'n Termix-rekening nie. Vra 'n admin om Eksterne rekenings outomaties skep aan te skakel.",
+    "registrationDisabled": "Jy het nog nie 'n Mrfqy Terminal-rekening nie. Vra 'n admin om Eksterne rekenings outomaties skep aan te skakel.",
     "userNotAllowed": "Jou rekening is nie gemagtig om te registreer nie. Kontak asseblief 'n administrateur.",
     "databaseConnectionFailed": "Dit is dalk nog besig om te begin, of dit het gestop. Hierdie bladsy gaan voortdurend probeer en sal outomaties hervat sodra die bedienaar weer beskikbaar is.",
-    "embeddedServerPortInUse": "Poort {{port}} word reeds deur 'n ander program gebruik. Dit is gewoonlik 'n Termix Docker-houer of 'n oorblywende Termix-proses van 'n vorige sessie. Maak dit toe en herbegin dan Termix.",
-    "embeddedServerPortInUseUnknownPort": "Een van die poorte wat Termix benodig, word reeds deur 'n ander program gebruik. Maak wat dit gebruik toe en herbegin dan Termix.",
-    "embeddedServerOldDatabase": "U plaaslike data is van Termix 2.8 of ouer en moet eers deur 2.9 gaan. Installeer Termix 2.9.1, open dit een keer sodat dit u data kan verskuif, en dateer dan weer na hierdie weergawe op.",
-    "embeddedServerCrashed": "Die plaaslike bediener het onverwags gestop. Herbegin Termix. As dit aanhou, wys die lyne hieronder en die logboekmap waarom.",
-    "embeddedServerNativeModule": "'n Deel van Termix stem nie ooreen met hierdie weergawe van die program nie. Dit gebeur wanneer 'n nuwe draagbare program oor 'n ou een uitgepak word. Installeer Termix weer, of pak die draagbare program uit in 'n leë map.",
+    "embeddedServerPortInUse": "Poort {{port}} word reeds deur 'n ander program gebruik. Dit is gewoonlik 'n Mrfqy Terminal Docker-houer of 'n oorblywende Mrfqy Terminal-proses van 'n vorige sessie. Maak dit toe en herbegin dan Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Een van die poorte wat Mrfqy Terminal benodig, word reeds deur 'n ander program gebruik. Maak wat dit gebruik toe en herbegin dan Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "U plaaslike data is van Mrfqy Terminal 2.8 of ouer en moet eers deur 2.9 gaan. Installeer Mrfqy Terminal 2.9.1, open dit een keer sodat dit u data kan verskuif, en dateer dan weer na hierdie weergawe op.",
+    "embeddedServerCrashed": "Die plaaslike bediener het onverwags gestop. Herbegin Mrfqy Terminal. As dit aanhou, wys die lyne hieronder en die logboekmap waarom.",
+    "embeddedServerNativeModule": "'n Deel van Mrfqy Terminal stem nie ooreen met hierdie weergawe van die program nie. Dit gebeur wanneer 'n nuwe draagbare program oor 'n ou een uitgepak word. Installeer Mrfqy Terminal weer, of pak die draagbare program uit in 'n leë map.",
     "embeddedServerLastLines": "Laaste lyne van die plaaslike bediener",
     "embeddedServerOpenLogFolder": "Maak logboekmap oop",
     "resetCodeSent": "Herstelkode na Docker-logs gestuur",
@@ -1179,7 +1179,7 @@
         "missing": "Geen geïnstalleerde plugin verskaf hierdie lê nie.",
         "disabled": "Die plugin wat hierdie lê verskaf, is afgeskakel.",
         "blocked": "Die plugin wat hierdie lê verskaf, wag op iets wat dit nodig het.",
-        "incompatible": "Die plugin wat hierdie lê verskaf, werk nie met hierdie weergawe van Termix nie.",
+        "incompatible": "Die plugin wat hierdie lê verskaf, werk nie met hierdie weergawe van Mrfqy Terminal nie.",
         "failed": "Die lê het misluk om te begin.",
         "crashed": "Die lê het twee keer gekraak terwyl die app geteken is."
       },
@@ -1200,7 +1200,7 @@
       },
       "process:spawn": {
         "title": "Voer programme op hierdie masjien uit",
-        "consequence": "Programme word op die Termix-bedieners self uitgevoer, nie op jou bedieners nie."
+        "consequence": "Programme word op die Mrfqy Terminal-bedieners self uitgevoer, nie op jou bedieners nie."
       },
       "users:write": {
         "title": "Skep en verander gebruikersrekeninge",
@@ -1224,11 +1224,11 @@
       },
       "system:tls": {
         "title": "Bestuur sertifikate",
-        "consequence": "Dit kan die sertifikaat vervang wat Termix oor HTTPS verskaf en domeinkontroles van sertifikaatautoriteite beantwoord."
+        "consequence": "Dit kan die sertifikaat vervang wat Mrfqy Terminal oor HTTPS verskaf en domeinkontroles van sertifikaatautoriteite beantwoord."
       },
       "device:serial": {
         "title": "Toegang tot reeks- en USB-toestelle",
-        "consequence": "Dit kan 'n fisiese reekspoort op die masjien wat Termix uitvoer, oopmaak."
+        "consequence": "Dit kan 'n fisiese reekspoort op die masjien wat Mrfqy Terminal uitvoer, oopmaak."
       },
       "hosts:export": {
         "title": "Voer gasheer uit met hul geheime",
@@ -1252,11 +1252,11 @@
       },
       "network:sockets": {
         "title": "Maak sy eie netwerkverbindinge oop",
-        "consequence": "Dit kan op poorte luister en direk met enige adres verbind, sonder dat Termix elke verbinding toets."
+        "consequence": "Dit kan op poorte luister en direk met enige adres verbind, sonder dat Mrfqy Terminal elke verbinding toets."
       },
       "network:serve": {
         "title": "Aanvaar verbindinge",
-        "consequence": "Dit maak 'n poort op die Termix-bedieners oop."
+        "consequence": "Dit maak 'n poort op die Mrfqy Terminal-bedieners oop."
       },
       "network:broadcast": {
         "title": "Stuur netwerkuitstortings",
@@ -1316,11 +1316,11 @@
       },
       "desktop:window": {
         "title": "Maak burebladvensters oop",
-        "consequence": "Slegs in die Termix-burebladtoepassing."
+        "consequence": "Slegs in die Mrfqy Terminal-burebladtoepassing."
       },
       "desktop:local": {
         "title": "Gebruik hierdie rekenaar",
-        "consequence": "Kan lêers lees en verander, 'n skul uitvoer en plaaslike poorte op hierdie rekenaar oopmaak. Slegs in die Termix-bureaubladprogram."
+        "consequence": "Kan lêers lees en verander, 'n skul uitvoer en plaaslike poorte op hierdie rekenaar oopmaak. Slegs in die Mrfqy Terminal-bureaubladprogram."
       },
       "users:impersonate": {
         "title": "Tree op as ander gebruikers",
@@ -1348,14 +1348,14 @@
       },
       "secrets:own": {
         "title": "Bewaar sy eie geheime",
-        "consequence": "Versleutel deur Termix. Die plugin hou nooit die sleutel nie."
+        "consequence": "Versleutel deur Mrfqy Terminal. Die plugin hou nooit die sleutel nie."
       },
       "config:secrets": {
         "title": "Lees geheime wat die bediener hou",
-        "consequence": "Omgewingsveranderlikes en lêers op die bediener, behalwe Termix se eie sleutels."
+        "consequence": "Omgewingsveranderlikes en lêers op die bediener, behalwe Mrfqy Terminal se eie sleutels."
       },
       "settings:read-core": {
-        "title": "Lees Termix-instellings",
+        "title": "Lees Mrfqy Terminal-instellings",
         "consequence": "Bedienerinstellings, nie jou gasheer of inlogbesonderhede nie."
       },
       "plugins:read": {
@@ -1468,7 +1468,7 @@
         "minor": "Dit voeg ook sy eie skerms by en stoor sy eie data, wat geskei van ander plugins gehou word.",
         "none": "Dit vra om geen spesiale toegang nie.",
         "uploadTitle": "Installeer {{name}} vanaf 'n lêer",
-        "uploadWarning": "Hierdie lêer is nie deur die Termix-register gecontroleer of geteken nie. Installeer dit slegs as jy dit self gebou het of vertroue het in die persoon wat dit gedoen het."
+        "uploadWarning": "Hierdie lêer is nie deur die Mrfqy Terminal-register gecontroleer of geteken nie. Installeer dit slegs as jy dit self gebou het of vertroue het in die persoon wat dit gedoen het."
       },
       "confirm": {
         "uninstallTitle": "Deïnstalleer {{name}}?",
@@ -1551,23 +1551,23 @@
       "pinHint": "Hou {{version}} en slaan elke opdatering oor tot jy dit afskakel.",
       "pinnedTo": "Vasgepen aan {{version}}",
       "legacy": {
-        "notice_one": "1 invoegprogram is vir 'n ouer Termix gemaak en bly af tot dit opgedateer is: {{names}}.",
-        "notice_other": "{{count}} invoegprogramme is vir 'n ouer Termix gemaak en bly af tot hulle opgedateer is: {{names}}.",
-        "why": "Hulle is vir invoegprogram-API 1 gemaak, wat binne die bediener geloop het. Termix loop nou elke invoegprogram in sy eie proses, so elkeen het 'n weergawe nodig wat vir invoegprogram-API 2 gemaak is. Dateer amptelike eenes hier op, en vra die outeur van 'n gemeenskapsinvoegprogram vir een.",
+        "notice_one": "1 invoegprogram is vir 'n ouer Mrfqy Terminal gemaak en bly af tot dit opgedateer is: {{names}}.",
+        "notice_other": "{{count}} invoegprogramme is vir 'n ouer Mrfqy Terminal gemaak en bly af tot hulle opgedateer is: {{names}}.",
+        "why": "Hulle is vir invoegprogram-API 1 gemaak, wat binne die bediener geloop het. Mrfqy Terminal loop nou elke invoegprogram in sy eie proses, so elkeen het 'n weergawe nodig wat vir invoegprogram-API 2 gemaak is. Dateer amptelike eenes hier op, en vra die outeur van 'n gemeenskapsinvoegprogram vir een.",
         "guide": "Hoe invoegprogramme na API 2 beweeg",
         "update_one": "Wer dit nou op",
         "update_other": "Wer almal {{count}} nou op"
       },
       "provenance": {
         "verified": "Bou gecontroleer",
-        "verifiedHint": "Sy bouherkoms is geteken deur die Termix-registrasievrystellingswerkstroom en stem ooreen met hierdie lêer. Maak die bou oop.",
+        "verifiedHint": "Sy bouherkoms is geteken deur die Mrfqy Terminal-registrasievrystellingswerkstroom en stem ooreen met hierdie lêer. Maak die bou oop.",
         "unchecked": "Bou nie gecontroleer nie",
         "uncheckedHint": "Sy bouherkoms kon nie gecontroleer word toe dit afgelaai is nie. Sy registrasietekening is wel."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} is beskikbaar. 1 invoegprogram sal daarop af bly tot u dit opdateer: {{names}}.",
-        "notice_other": "Termix {{version}} is beskikbaar. {{count}} invoegprogramme sal daarop af bly tot u hulle opdateer: {{names}}.",
-        "needs": "{{name}} (benodig Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} is beskikbaar. 1 invoegprogram sal daarop af bly tot u dit opdateer: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} is beskikbaar. {{count}} invoegprogramme sal daarop af bly tot u hulle opdateer: {{names}}.",
+        "needs": "{{name}} (benodig Mrfqy Terminal {{range}})"
       },
       "version": "Weergawe",
       "versionPickHint": "Installeer 'n ouer vrystelling in plaas van die nuutste. Dit bly by daardie weergawe tot jy dit ontpen.",
@@ -1591,10 +1591,10 @@
         "security": "Veiligheid"
       },
       "installedBadge": "Geïnstalleer",
-      "incompatible": "Benodig 'n nuwer Termix",
+      "incompatible": "Benodig 'n nuwer Mrfqy Terminal",
       "features": "Eienskappe",
       "whatItCanDo": "Wat dit kan doen",
-      "addsToTermix": "Voeg by aan Termix",
+      "addsToTermix": "Voeg by aan Mrfqy Terminal",
       "addsToTermixHint": "Deïnstalleer en almal van hierdie verdwyn.",
       "noServerAccess": "Geen toegang tot jou bedieners nie",
       "searchInstalled": "Soek geïnstalleerdes",
@@ -1612,12 +1612,12 @@
         "hostYourOwn": "Herberg jou eie register",
         "add": "Voeg register by",
         "addTitle": "Voeg 'n register by",
-        "addHint": "Plak die skakel na die register se index.json. Termix lees dit en wys die sleutel waarmee dit invoegtoepassings onderteken. Voeg slegs register by van mense wat jy vertrou.",
+        "addHint": "Plak die skakel na die register se index.json. Mrfqy Terminal lees dit en wys die sleutel waarmee dit invoegtoepassings onderteken. Voeg slegs register by van mense wat jy vertrou.",
         "urlLabel": "Index-URL",
         "check": "Kontroleer",
         "addConfirm": "Vertrou en voeg by",
         "added": "Het {{name}} bygevoeg",
-        "customWarning": "Invoegtoepassings uit hierdie register word nie deur die Termix-span hersien nie. Slegs die eienaar van die register besluit wat daarin is. Elke aflaai moet onderteken word deur die sleutel hierbo.",
+        "customWarning": "Invoegtoepassings uit hierdie register word nie deur die Mrfqy Terminal-span hersien nie. Slegs die eienaar van die register besluit wat daarin is. Elke aflaai moet onderteken word deur die sleutel hierbo.",
         "keyFingerprint": "Sleutel {{keyId}}",
         "pluginCount_one": "{{count}} invoegtoepassing",
         "pluginCount_other": "{{count}} invoegtoepassings",
@@ -1626,12 +1626,12 @@
         "alwaysOn": "Altyd aan",
         "communityHint": "Invoegtoepassings gemaak deur ander mense. Elke weergawe word deur 'n persoon en outomatiese kontroles nagegaan voordat dit gelys word.",
         "communityConfirmTitle": "Skakel gemeenskapsinvoegtoepassings aan?",
-        "communityConfirmBody": "Gemeenskapsinvoegtoepassings word deur ander mense gemaak, nie die Termix-span nie. Elke weergawe word deur 'n persoon en outomatiese kontroles nagegaan voordat dit gelys word, maar foute kan steeds deurskiet. Installeer slegs invoegtoepassings wat jy vertrou en kyk wat elkeen vra.",
+        "communityConfirmBody": "Gemeenskapsinvoegtoepassings word deur ander mense gemaak, nie die Mrfqy Terminal-span nie. Elke weergawe word deur 'n persoon en outomatiese kontroles nagegaan voordat dit gelys word, maar foute kan steeds deurskiet. Installeer slegs invoegtoepassings wat jy vertrou en kyk wat elkeen vra.",
         "communityConfirm": "Skakel aan",
         "communityBadge": "Gemeenskap",
         "communityBadgeHint": "Van die gemeenskapsregister. Gemaak deur ander mense en hersien voordat dit gelys is.",
         "customBadge": "Aangepas",
-        "customBadgeHint": "Van {{name}}, 'n register wat 'n admin bygevoeg het. Nie deur die Termix-span hersien nie.",
+        "customBadgeHint": "Van {{name}}, 'n register wat 'n admin bygevoeg het. Nie deur die Mrfqy Terminal-span hersien nie.",
         "remove": "Verwyder",
         "removeTitle": "Verwyder {{name}}?",
         "removeBody": "Sy plugins sal nie meer in Blaaie verskyn nie. Jy kan dit later weer byvoeg.",
@@ -1644,9 +1644,9 @@
         "allRegistries": "Alle registers",
         "browseHint": "Skakel gemeenskapsplugins aan of voeg jou eie register by in die Registers-oortjie.",
         "looksName": "Gemeenskapslêers en temas",
-        "looksHint": "Laat lêers en temas wat nie van Termix is nie, buite die sandboks loop, soos die amptelikes. 'n Lêer teken die hele app, so dit kan sien en doen wat jy kan. Installeer slegs dié wat jy vertrou. Herlaai die bladsy nadat jy dit verander het.",
+        "looksHint": "Laat lêers en temas wat nie van Mrfqy Terminal is nie, buite die sandboks loop, soos die amptelikes. 'n Lêer teken die hele app, so dit kan sien en doen wat jy kan. Installeer slegs dié wat jy vertrou. Herlaai die bladsy nadat jy dit verander het.",
         "looksConfirmTitle": "Laat gemeenskapslêers buite die sandboks loop?",
-        "looksConfirmBody": "'n Gemeenskapslêer of tema sal in die bladsy loop met volle toegang tot Termix as diegene wat aangemeld is. Dit kan riskant wees. Skakel dit slegs aan as jy die lêers en temas vertrou wat jy installeer.",
+        "looksConfirmBody": "'n Gemeenskapslêer of tema sal in die bladsy loop met volle toegang tot Mrfqy Terminal as diegene wat aangemeld is. Dit kan riskant wees. Skakel dit slegs aan as jy die lêers en temas vertrou wat jy installeer.",
         "looksConfirm": "Skakel aan",
         "looksSaved": "Opgeslaan. Herlaai die bladsy om dit toe te pas."
       },
@@ -1671,7 +1671,7 @@
         "downloadsHint": "Hoeveel keer 'n uitgawe afgelaai is. Dit is nie die aantal installasies nie."
       },
       "unverified": "Ongeverifieer",
-      "unverifiedHint": "Van 'n lêer geïnstalleer. Termix het dit nie gecontroleer of geteken nie.",
+      "unverifiedHint": "Van 'n lêer geïnstalleer. Mrfqy Terminal het dit nie gecontroleer of geteken nie.",
       "reportIssue": "Rapporteer 'n probleem",
       "reportTo": "Rapporteer aan {{author}}",
       "requestFeature": "Vra 'n funksie aan",
@@ -1726,17 +1726,17 @@
         "perPage": "{{count}} per bladsy",
         "perPageLabel": "Invoegprogramme per bladsy"
       },
-      "showUnsupportedHint": "Hierdie word gelys, maar geen vrylasing loop nog op hierdie weergawe nie. Werk Termix op om dit te installeer.",
-      "unsupported": "Benodig 'n nuwer Termix",
-      "unsupportedHint": "Geen vrylasing van hierdie invoegprogram loop op hierdie weergawe van Termix nie. Werk Termix op om dit te installeer.",
-      "needsTermix": "Benodig Termix {{range}}",
+      "showUnsupportedHint": "Hierdie word gelys, maar geen vrylasing loop nog op hierdie weergawe nie. Werk Mrfqy Terminal op om dit te installeer.",
+      "unsupported": "Benodig 'n nuwer Mrfqy Terminal",
+      "unsupportedHint": "Geen vrylasing van hierdie invoegprogram loop op hierdie weergawe van Mrfqy Terminal nie. Werk Mrfqy Terminal op om dit te installeer.",
+      "needsTermix": "Benodig Mrfqy Terminal {{range}}",
       "showUnsupported": "Wys nie-ondersteunde ({{count}})",
       "showMore": "Wys {{count}} meer ({{total}} oor)",
       "memory": {
         "summary": "Geheue: {{total}} van {{limit}} | invoegprogramme {{plugins}} | {{running}} loop",
         "summaryContainer": "Geheue: {{total}} van {{limit}} | plugin RSS {{plugins}}, gedeelde geheue tel in elk | {{running}} aan die gang",
         "lowTitle": "Hierdie bediener het min geheue",
-        "lowBody": "Termix en sy invoegprogramme gebruik {{total}} van {{limit}}. Gee die bediener meer geheue of skakel invoegprogramme af wat u nie gebruik nie.",
+        "lowBody": "Mrfqy Terminal en sy invoegprogramme gebruik {{total}} van {{limit}}. Gee die bediener meer geheue of skakel invoegprogramme af wat u nie gebruik nie.",
         "idle": "Rus",
         "idleHint": "Loop nie nou nie. Dit begin wanneer iets dit nodig het.",
         "keptOn": "Bly loop: {{reason}}",
@@ -1746,10 +1746,10 @@
     "firstLoad": {
       "title": "Maak invoegprogramme gereed",
       "progress": "{{done}} van {{total}}",
-      "hint": "Plugins begin vir die eerste keer. Daarna open Termix dadelik.",
+      "hint": "Plugins begin vir die eerste keer. Daarna open Mrfqy Terminal dadelik.",
       "skip": "Gaan voort"
     },
-    "framesBlocked": "Plugins kan nie hul lêers laai nie. 'n Aanmeldproxy voor Termix blokkeer hulle waarskynlik.",
+    "framesBlocked": "Plugins kan nie hul lêers laai nie. 'n Aanmeldproxy voor Mrfqy Terminal blokkeer hulle waarskynlik.",
     "framesBlockedHelp": "Hoe om dit te regstel",
     "framesFailed_one": "{{names}} kon nie laai nie, so sy dele is versteek",
     "framesFailed_other": "{{count}} plugins kon nie laai nie, so hul dele is versteek: {{names}}",
@@ -1861,7 +1861,7 @@
     "troubleSigningIn": "Probleme om aan te meld? Stel 'n diagnostiese verslag op",
     "reportTab": "Verslag",
     "logsTab": "Bedienerlogboeke",
-    "intro": "Dit skep een lêer met wat Termix nodig het om 'n probleem te vind: foute, logboeke, plugin-staat en hoe versoek die bediener bereik. Laai dit af en heg dit aan 'n GitHub-kwessie of stuur dit in Discord.",
+    "intro": "Dit skep een lêer met wat Mrfqy Terminal nodig het om 'n probleem te vind: foute, logboeke, plugin-staat en hoe versoek die bediener bereik. Laai dit af en heg dit aan 'n GitHub-kwessie of stuur dit in Discord.",
     "notAdmin": "Bedienerlogboeke en bedienerbesonderhede benodig 'n admin. Vra jou admin om ook 'n verslag op te stel as die probleem op die bediener is.",
     "signedOut": "Jy is nie aangemeld nie, dus word slegs die blaaier-deel ingesluit.",
     "whatHappened": "Wat het gebeur",
@@ -1919,8 +1919,8 @@
       "plugins": "Weergawes en toestande op die bediener en in die blaaier",
       "sections": "Bykomende besonderhede wat lopende plugins byvoeg",
       "logs": "Bedienerlogboek sedert begin en onlangse reëls",
-      "request": "Kopname wat 'n proxy voor Termix wys",
-      "probes": "Toetse dat Termix en plugin-lêers laai",
+      "request": "Kopname wat 'n proxy voor Mrfqy Terminal wys",
+      "probes": "Toetse dat Mrfqy Terminal en plugin-lêers laai",
       "errors": "Ongevangene foute en geblokkeerde laai",
       "console": "Onlangse konsolereëls van die bladsy en plugins",
       "network": "Onlangse versoeke en hul status",

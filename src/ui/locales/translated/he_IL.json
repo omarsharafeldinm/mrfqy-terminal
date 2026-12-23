@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "שלב {{current}} מתוך {{total}}",
-    "stageLabel": "הגדרות Termix",
+    "stageLabel": "הגדרות Mrfqy Terminal",
     "setupHeading": "הגדר את שטח העבודה שלך",
     "partialHeading": "עוד כמה דברים להגדרה",
     "signOut": "התנתק",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "פעיל",
     "pluginsChoice_disabled": "כבוי",
     "pluginsChoice_remove": "הסר",
-    "pluginsConsentTitle": "עזור לשפר את Termix",
+    "pluginsConsentTitle": "עזור לשפר את Mrfqy Terminal",
     "pluginsConsentNote": "תוכל לכבות זאת בכל עת מהלשונית תוספים.",
     "pluginsApplying": "מחיל את הבחירות שלך",
     "pluginsSomeFailed": "לא ניתן היה לשנות חלק מהתוספים. תוכל לתקן אותם מאוחר יותר מהלשונית תוספים. לחץ על הבא כדי להמשיך.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "תוכל לשנות את הפריסה בכל עת בהגדרות, תחת מראה. ניתן להתקין פריסות נוספות מאוחר יותר מתוך לשונית התוספים."
   },
   "desktopTray": {
-    "noticeTitle": "Termix עדיין פועל",
-    "noticeBody": "סגירת החלון משאירה את Termix פועל בסמל המערכת. כדי לצאת, פתח את תפריט סמל המערכת ובחר יציאה. ניתן לכבות זאת בהגדרות."
+    "noticeTitle": "Mrfqy Terminal עדיין פועל",
+    "noticeBody": "סגירת החלון משאירה את Mrfqy Terminal פועל בסמל המערכת. כדי לצאת, פתח את תפריט סמל המערכת ובחר יציאה. ניתן לכבות זאת בהגדרות."
   },
   "desktopUpdates": {
     "modeAutomatic": "אוטומטי",
@@ -244,15 +244,15 @@
     "neverBody": "אל תבדוק אם יש עדכונים. עדיין ניתן לבדוק ידנית בהגדרות.",
     "onboardingTitle": "עדכוני אפליקציה",
     "onboardingBody": "אפליקציית שולחן העבודה יכולה כעת לעדכן את עצמה. בחר כיצד תרצה שגרסאות חדשות יגיעו. ניתן לשנות זאת מאוחר יותר בהגדרות, עדכונים.",
-    "onboardingManual": "עותק זה של האפליקציה הותקן בדרך שאינה מאפשרת עדכון עצמי, לכן Termix יודיע לך כאשר גרסה חדשה זמינה עם קישור להורדה.",
+    "onboardingManual": "עותק זה של האפליקציה הותקן בדרך שאינה מאפשרת עדכון עצמי, לכן Mrfqy Terminal יודיע לך כאשר גרסה חדשה זמינה עם קישור להורדה.",
     "download": "הורד",
     "restart": "הפעל מחדש עכשיו",
     "later": "מאוחר יותר",
-    "available": "Termix {{version}} זמין",
+    "available": "Mrfqy Terminal {{version}} זמין",
     "manualHint": "הורד אותו מדף השחרור והתקן אותו מעל זה.",
-    "ready": "Termix {{version}} מוכן להתקנה",
-    "readyHint": "הוא מותקן בפעם הבאה ש-Termix מופעל מחדש.",
-    "downloading": "מוריד את Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} מוכן להתקנה",
+    "readyHint": "הוא מותקן בפעם הבאה ש-Mrfqy Terminal מופעל מחדש.",
+    "downloading": "מוריד את Mrfqy Terminal {{version}}",
     "downloadProgress": "התקדמות ההורדה",
     "downloadedOf": "{{done}} מתוך {{total}}",
     "speed": "{{speed}}/ש",
@@ -415,7 +415,7 @@
     "sshPort": "פורט SSH",
     "authMethod": "שיטת אימות",
     "authenticationMethod": "שיטת אימות",
-    "authenticationMethodDesc": "בחר את השיטה היחידה ש-Termix תשתמש בה לאימות חיבור SSH זה. שיטות אחרות לא יונסו באופן אוטומטי.",
+    "authenticationMethodDesc": "בחר את השיטה היחידה ש-Mrfqy Terminal תשתמש בה לאימות חיבור SSH זה. שיטות אחרות לא יונסו באופן אוטומטי.",
     "storedCredential": "אישור זהות שמור",
     "selectACredential": "בחר אישור זהות...",
     "keyTypeLabel": "סוג מפתח",
@@ -431,7 +431,7 @@
     "replaceKey": "החלף מפתח",
     "docsLink": "צפה בתיעוד",
     "agentLabel": "סוכן SSH",
-    "agentDesc": "אמת באמצעות סוכן SSH הפועל על שרת Termix (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). הסוכן חייב לפעול על המכונה בה מופעל Termix.",
+    "agentDesc": "אמת באמצעות סוכן SSH הפועל על שרת Mrfqy Terminal (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). הסוכן חייב לפעול על המכונה בה מופעל Mrfqy Terminal.",
     "agentAuthenticationDesc": "השתמש במפתחות מסוכן SSH כדי לאמת חיבור זה. השאר את נתיב הסוקט ריק כדי להשתמש ב-SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "נתיב סוקט סוכן",
     "agentSocketPathPlaceholder": "השאר ריק כדי להשתמש ב-SSH_AUTH_SOCK",
@@ -842,8 +842,8 @@
     "arrangeUnlockedSwitchedToManual": "הוחלף למיון ידני כדי שהסדר שלך יישאר",
     "dragToRearrange": "גרור לסידור מחדש",
     "arrangeUnlocked": "בטל נעילה לגרירה לסידור מחדש",
-    "webUiBindHostUnreachable": "הדפדפן שלך אינו יכול להגיע ל-127.0.0.1 במכונה הרצה את Termix, ולכן נקודת הקצה הזו לא תטען. השתמש בכתובת שהמכונה עונה עליה, כמו 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "מדפדפן זה, ההפניה תהיה נגישה באותו שם מארח שבו Termix מוגש, ולכן השירות המנהור יקבל את הפגישה שלך ב-Termix. עוגיות מתעלמות מהפורט. נקודת קצה זו תסרב להיפתח כאן; היא עובדת מאפליקציית הדסקטופ של Termix, או כאשר Termix נפתח ב-localhost.",
+    "webUiBindHostUnreachable": "הדפדפן שלך אינו יכול להגיע ל-127.0.0.1 במכונה הרצה את Mrfqy Terminal, ולכן נקודת הקצה הזו לא תטען. השתמש בכתובת שהמכונה עונה עליה, כמו 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "מדפדפן זה, ההפניה תהיה נגישה באותו שם מארח שבו Mrfqy Terminal מוגש, ולכן השירות המנהור יקבל את הפגישה שלך ב-Mrfqy Terminal. עוגיות מתעלמות מהפורט. נקודת קצה זו תסרב להיפתח כאן; היא עובדת מאפליקציית הדסקטופ של Mrfqy Terminal, או כאשר Mrfqy Terminal נפתח ב-localhost.",
     "webUiErrorLabelRequired": "נקודת הקצה {{row}} צריכה תווית.",
     "webUiErrorLabelDuplicate": "לכל נקודת קצה צריך שם שונה.",
     "webUiErrorPortRange": "נקודת הקצה {{row}} צריכה פורט בין 1 ל-65535.",
@@ -869,7 +869,7 @@
     "speedSearchList": "רשימת מארחים. הקלד או לחץ על / לחיפוש.",
     "openFromLink": {
       "title": "לפתוח את {{name}}?",
-      "description": "קישור ביקש מ-Termix להתחבר למארח זה.",
+      "description": "קישור ביקש מ-Mrfqy Terminal להתחבר למארח זה.",
       "confirm": "התחבר"
     }
   },
@@ -1013,8 +1013,8 @@
     "retrySecondFactorUI": "טען מחדש שיטות אימות",
     "localDesktopSignedOut": "יצאת מהשולחן העבודה המקומי",
     "localDesktopUnavailable": "הפעלת שולחן עבודה מקומי אינה זמינה",
-    "localDesktopSignedOutDesc": "יצאת מההפעלה המקומית של שולחן העבודה. המשך באופן מקומי כדי להשתמש שוב בשרת Termix המובנה של המכשיר הזה.",
-    "localDesktopUnavailableDesc": "Termix לא הצליח להתחיל הפעלה מקומית של שולחן עבודה. נסה שוב במקום להירשם לחשבון חדש.",
+    "localDesktopSignedOutDesc": "יצאת מההפעלה המקומית של שולחן העבודה. המשך באופן מקומי כדי להשתמש שוב בשרת Mrfqy Terminal המובנה של המכשיר הזה.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal לא הצליח להתחיל הפעלה מקומית של שולחן עבודה. נסה שוב במקום להירשם לחשבון חדש.",
     "continueLocalDesktop": "המשך עם שולחן העבודה המקומי",
     "retryLocalDesktop": "נסה שוב את הפעלת שולחן העבודה המקומי"
   },
@@ -1033,8 +1033,8 @@
     "acceptNewKey": "קבל מפתח חדש והמשך"
   },
   "errors": {
-    "databaseConnection": "שרת Termix אינו מגיב",
-    "embeddedServerFailed": "שרת Termix המקומי לא הצליח להתחיל",
+    "databaseConnection": "שרת Mrfqy Terminal אינו מגיב",
+    "embeddedServerFailed": "שרת Mrfqy Terminal המקומי לא הצליח להתחיל",
     "unknownError": "שגיאה לא ידועה",
     "syncedHostMissing": "המארח המסונכרן אינו קיים בשרת המקושר",
     "linkedServerUnreachable": "השרת המקושר אינו נגיש",
@@ -1058,14 +1058,14 @@
     "sessionExpiredLogin": "ההתחברות פגה. אנא היכנס שוב."
   },
   "messages": {
-    "registrationDisabled": "אין לך עדיין חשבון ב-Termix. בקש ממנהל מערכת להפעיל את האפשרות 'צור חשבונות חיצוניים אוטומטית'.",
+    "registrationDisabled": "אין לך עדיין חשבון ב-Mrfqy Terminal. בקש ממנהל מערכת להפעיל את האפשרות 'צור חשבונות חיצוניים אוטומטית'.",
     "userNotAllowed": "החשבון שלך אינו מורשה להרשמה. אנא פנה למנהל המערכת.",
     "databaseConnectionFailed": "ייתכן שהוא עדיין מתחיל להפעיל, או שהופסק. דף זה ממשיך לנסות וממשיך באופן אוטומטי ברגע שהשרת חוזר.",
-    "embeddedServerPortInUse": "הפורט {{port}} כבר בשימוש על ידי תוכנית אחרת. לרוב מדובר במיכל Docker של Termix או בתהליך Termix שנותר מהפעלה קודמת. סגור אותו, ואז הפעל מחדש את Termix.",
-    "embeddedServerPortInUseUnknownPort": "אחד מהפורטים ש-Termix זקוק להם כבר בשימוש על ידי תוכנית אחרת. סגור את מה שמשתמש בו, ואז הפעל מחדש את Termix.",
-    "embeddedServerOldDatabase": "הנתונים המקומיים שלך הם מ-Termix 2.8 או קודם יותר, ועליהם לעבור דרך גרסה 2.9 תחילה. התקן את Termix 2.9.1, פתח אותו פעם אחת כדי שיוכל להעביר את הנתונים שלך, ואז עדכן שוב לגרסה זו.",
-    "embeddedServerCrashed": "השרת המקומי הופסק באופן בלתי צפוי. הפעל מחדש את Termix. אם זה ממשיך לקרות, השורות למטה ותיקיית היומן יראו מדוע.",
-    "embeddedServerNativeModule": "חלק מ-Termix לא תואם לגרסה זו של האפליקציה. זה קורה כשפותחים אפליקציה ניידת חדשה מעל ישנה. התקן מחדש את Termix, או פתח את האפליקציה הניידת לתיקייה ריקה.",
+    "embeddedServerPortInUse": "הפורט {{port}} כבר בשימוש על ידי תוכנית אחרת. לרוב מדובר במיכל Docker של Mrfqy Terminal או בתהליך Mrfqy Terminal שנותר מהפעלה קודמת. סגור אותו, ואז הפעל מחדש את Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "אחד מהפורטים ש-Mrfqy Terminal זקוק להם כבר בשימוש על ידי תוכנית אחרת. סגור את מה שמשתמש בו, ואז הפעל מחדש את Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "הנתונים המקומיים שלך הם מ-Mrfqy Terminal 2.8 או קודם יותר, ועליהם לעבור דרך גרסה 2.9 תחילה. התקן את Mrfqy Terminal 2.9.1, פתח אותו פעם אחת כדי שיוכל להעביר את הנתונים שלך, ואז עדכן שוב לגרסה זו.",
+    "embeddedServerCrashed": "השרת המקומי הופסק באופן בלתי צפוי. הפעל מחדש את Mrfqy Terminal. אם זה ממשיך לקרות, השורות למטה ותיקיית היומן יראו מדוע.",
+    "embeddedServerNativeModule": "חלק מ-Mrfqy Terminal לא תואם לגרסה זו של האפליקציה. זה קורה כשפותחים אפליקציה ניידת חדשה מעל ישנה. התקן מחדש את Mrfqy Terminal, או פתח את האפליקציה הניידת לתיקייה ריקה.",
     "embeddedServerLastLines": "השורות האחרונות מהשרת המקומי",
     "embeddedServerOpenLogFolder": "פתח תיקיית יומן",
     "resetCodeSent": "קוד איפוס נשלח ליומני Docker",
@@ -1196,7 +1196,7 @@
         "missing": "אף תוסף מותקן לא מספק את הפריסה הזו.",
         "disabled": "התוסף שמספק את הפריסה הזו כבוי.",
         "blocked": "התוסף שמספק את הפריסה הזו מחכה למשהו שהוא צריך.",
-        "incompatible": "התוסף שמספק את הפריסה הזו לא עובד עם הגרסה הזו של Termix.",
+        "incompatible": "התוסף שמספק את הפריסה הזו לא עובד עם הגרסה הזו של Mrfqy Terminal.",
         "failed": "הפריסה נכשלה בהפעלה.",
         "crashed": "הפריסה קרסה פעמיים בזמן ציור האפליקציה."
       },
@@ -1217,7 +1217,7 @@
       },
       "process:spawn": {
         "title": "הפעלת תוכניות במכשיר זה",
-        "consequence": "התוכניות מופעלות על שרת ה-Termix עצמו, ולא על השרתים שלך."
+        "consequence": "התוכניות מופעלות על שרת ה-Mrfqy Terminal עצמו, ולא על השרתים שלך."
       },
       "users:write": {
         "title": "יצירה ושינוי של חשבונות משתמשים",
@@ -1241,11 +1241,11 @@
       },
       "system:tls": {
         "title": "ניהול תעודות",
-        "consequence": "התוסף יכול להחליף את התעודה ש-HTTPS של Termix משתמש בה, ולענות על בדיקות דומיין מרשויות תעודה."
+        "consequence": "התוסף יכול להחליף את התעודה ש-HTTPS של Mrfqy Terminal משתמש בה, ולענות על בדיקות דומיין מרשויות תעודה."
       },
       "device:serial": {
         "title": "גישה למכשירים סריאליים ו-USB",
-        "consequence": "התוסף יכול לפתוח פורט סריאלי פיזי במכשיר שרץ עליו Termix."
+        "consequence": "התוסף יכול לפתוח פורט סריאלי פיזי במכשיר שרץ עליו Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "ייצא מארחים עם הסודות שלהם",
@@ -1269,11 +1269,11 @@
       },
       "network:sockets": {
         "title": "פתח חיבורי רשת משלו",
-        "consequence": "יכול להאזין לפורטים ולהתחבר לכל כתובת ישירות, ללא בדיקת כל חיבור על ידי Termix."
+        "consequence": "יכול להאזין לפורטים ולהתחבר לכל כתובת ישירות, ללא בדיקת כל חיבור על ידי Mrfqy Terminal."
       },
       "network:serve": {
         "title": "קבלת חיבורים",
-        "consequence": "התוסף פותח פורט בשרת ה-Termix."
+        "consequence": "התוסף פותח פורט בשרת ה-Mrfqy Terminal."
       },
       "network:broadcast": {
         "title": "שליחת שידורים ברשת",
@@ -1333,11 +1333,11 @@
       },
       "desktop:window": {
         "title": "פתיחת חלונות שולחן עבודה",
-        "consequence": "רק באפליקציית שולחן העבודה של Termix."
+        "consequence": "רק באפליקציית שולחן העבודה של Mrfqy Terminal."
       },
       "desktop:local": {
         "title": "השתמש במחשב הזה",
-        "consequence": "יכול לקרוא ולשנות קבצים, להפעיל שרשרת ולפתוח פורטים מקומיים במחשב הזה. רק באפליקציית Termix."
+        "consequence": "יכול לקרוא ולשנות קבצים, להפעיל שרשרת ולפתוח פורטים מקומיים במחשב הזה. רק באפליקציית Mrfqy Terminal."
       },
       "users:impersonate": {
         "title": "פעולה כמשתמשים אחרים",
@@ -1365,14 +1365,14 @@
       },
       "secrets:own": {
         "title": "לאחסן סודות משלו",
-        "consequence": "מוצפן על ידי Termix. לתוסף אין גישה למפתח."
+        "consequence": "מוצפן על ידי Mrfqy Terminal. לתוסף אין גישה למפתח."
       },
       "config:secrets": {
         "title": "קרא סודות שהשרת מחזיק",
-        "consequence": "משתני סביבה וקבצים בשרת, למעט המפתחות של Termix עצמו."
+        "consequence": "משתני סביבה וקבצים בשרת, למעט המפתחות של Mrfqy Terminal עצמו."
       },
       "settings:read-core": {
-        "title": "לקרוא הגדרות של Termix",
+        "title": "לקרוא הגדרות של Mrfqy Terminal",
         "consequence": "הגדרות שרת, לא מארחים או אישורים שלך."
       },
       "plugins:read": {
@@ -1496,7 +1496,7 @@
         "minor": "הוא גם מוסיף מסכים משלו ושמר נתונים משלו, המוחזקים בנפרד מתוספים אחרים.",
         "none": "הוא אינו מבקש גישה מיוחדת.",
         "uploadTitle": "התקן את {{name}} מקובץ",
-        "uploadWarning": "קובץ זה לא נבדק או חתום על ידי רשומת Termix. התקן אותו רק אם בניית אותו בעצמך או סומך על מי שבנה אותו."
+        "uploadWarning": "קובץ זה לא נבדק או חתום על ידי רשומת Mrfqy Terminal. התקן אותו רק אם בניית אותו בעצמך או סומך על מי שבנה אותו."
       },
       "confirm": {
         "uninstallTitle": "להסיר התקנה של {{name}}?",
@@ -1585,10 +1585,10 @@
       "pinHint": "שומר על {{version}} ומדלג על כל עדכון עד שתכבה זאת.",
       "pinnedTo": "עוגן לגרסה {{version}}",
       "legacy": {
-        "notice_one": "תוסף אחד נוצר לגרסה ישנה יותר של Termix ונשאר כבוי עד שייעדכן: {{names}}.",
-        "notice_two": "שני תוספים נוצרו לגרסה ישנה יותר של Termix ונשארים כבויים עד שיעודכנו: {{names}}.",
-        "notice_other": "{{count}} תוספים נוצרו לגרסה ישנה יותר של Termix ונשארים כבויים עד שיעודכנו: {{names}}.",
-        "why": "הם נוצרו עבור גרסת API 1 לתוספים, שרצה בתוך השרת. כעת Termix מריץ כל תוסף בתהליך משלו, ולכן כל אחד צריך גרסה שנוצרה עבור גרסת API 2 לתוספים. עדכן את הרשמיים כאן, ובקש מהמפתח של תוסף קהילתי גרסה מתאימה.",
+        "notice_one": "תוסף אחד נוצר לגרסה ישנה יותר של Mrfqy Terminal ונשאר כבוי עד שייעדכן: {{names}}.",
+        "notice_two": "שני תוספים נוצרו לגרסה ישנה יותר של Mrfqy Terminal ונשארים כבויים עד שיעודכנו: {{names}}.",
+        "notice_other": "{{count}} תוספים נוצרו לגרסה ישנה יותר של Mrfqy Terminal ונשארים כבויים עד שיעודכנו: {{names}}.",
+        "why": "הם נוצרו עבור גרסת API 1 לתוספים, שרצה בתוך השרת. כעת Mrfqy Terminal מריץ כל תוסף בתהליך משלו, ולכן כל אחד צריך גרסה שנוצרה עבור גרסת API 2 לתוספים. עדכן את הרשמיים כאן, ובקש מהמפתח של תוסף קהילתי גרסה מתאימה.",
         "guide": "איך תוספים עוברים ל-API 2",
         "update_one": "עדכן עכשיו",
         "update_two": "עדכן את שניהם עכשיו",
@@ -1596,15 +1596,15 @@
       },
       "provenance": {
         "verified": "בנייה נבדקה",
-        "verifiedHint": "מקור הבנייה שלו חתום על ידי זרימת העבודה של רישום Termix ומתאים לקובץ זה. פותח את הבנייה.",
+        "verifiedHint": "מקור הבנייה שלו חתום על ידי זרימת העבודה של רישום Mrfqy Terminal ומתאים לקובץ זה. פותח את הבנייה.",
         "unchecked": "בנייה לא נבדקה",
         "uncheckedHint": "לא ניתן היה לבדוק את מקור הבנייה שלו בעת ההורדה. החתימה שלו ברישום אומתה."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} יצא. תוסף אחד יישאר כבוי עד שתעדכן אותו: {{names}}.",
-        "notice_two": "Termix {{version}} יצא. שני תוספים יישארו כבויים עד שתעדכן אותם: {{names}}.",
-        "notice_other": "Termix {{version}} יצא. {{count}} תוספים יישארו כבויים עד שתעדכן אותם: {{names}}.",
-        "needs": "{{name}} (דורש Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} יצא. תוסף אחד יישאר כבוי עד שתעדכן אותו: {{names}}.",
+        "notice_two": "Mrfqy Terminal {{version}} יצא. שני תוספים יישארו כבויים עד שתעדכן אותם: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} יצא. {{count}} תוספים יישארו כבויים עד שתעדכן אותם: {{names}}.",
+        "needs": "{{name}} (דורש Mrfqy Terminal {{range}})"
       },
       "version": "גרסה",
       "versionPickHint": "התקן גרסה ישנה במקום העדכנית ביותר. היא תישאר בגרסה זו עד שתבטל את העיגון.",
@@ -1628,10 +1628,10 @@
         "security": "אבטחה"
       },
       "installedBadge": "מותקן",
-      "incompatible": "דורש Termix חדש יותר",
+      "incompatible": "דורש Mrfqy Terminal חדש יותר",
       "features": "תכונות",
       "whatItCanDo": "מה שהוא יכול לעשות",
-      "addsToTermix": "מוסיף ל-Termix",
+      "addsToTermix": "מוסיף ל-Mrfqy Terminal",
       "addsToTermixHint": "הסרת התקנה תסיר כל אחד מהם.",
       "noServerAccess": "אין גישה לשרתים שלך",
       "searchInstalled": "חפש בהתקנים",
@@ -1649,12 +1649,12 @@
         "hostYourOwn": "ארח רשומה משלך",
         "add": "הוסף רשומה",
         "addTitle": "הוסף רשומה",
-        "addHint": "הדבק את הקישור ל-index.json של הרשומה. Termix קורא אותו ומציג את המפתח שבו הוא חותם על תוספים. הוסף רק רשומות מאנשים שאתה סומך עליהם.",
+        "addHint": "הדבק את הקישור ל-index.json של הרשומה. Mrfqy Terminal קורא אותו ומציג את המפתח שבו הוא חותם על תוספים. הוסף רק רשומות מאנשים שאתה סומך עליהם.",
         "urlLabel": "כתובת אינדקס",
         "check": "בדוק",
         "addConfirm": "סמוך והוסף",
         "added": "נוסף {{name}}",
-        "customWarning": "תוספים מרשומה זו אינם נבדקים על ידי צוות Termix. רק בעל הרשומה מחליט מה נכלל בה. כל הורדה חייבת להיות חתומה על ידי המפתח למעלה.",
+        "customWarning": "תוספים מרשומה זו אינם נבדקים על ידי צוות Mrfqy Terminal. רק בעל הרשומה מחליט מה נכלל בה. כל הורדה חייבת להיות חתומה על ידי המפתח למעלה.",
         "keyFingerprint": "מפתח {{keyId}}",
         "pluginCount_one": "{{count}} תוסף",
         "pluginCount_two": "{{count}} תוספים",
@@ -1664,12 +1664,12 @@
         "alwaysOn": "תמיד פעיל",
         "communityHint": "תוספים שנוצרו על ידי אנשים אחרים. כל גרסה נבדקת על ידי אדם ועל ידי בדיקות אוטומטיות לפני שהיא מוצגת.",
         "communityConfirmTitle": "להפעיל תוספי קהילה?",
-        "communityConfirmBody": "תוספי קהילה נוצרים על ידי אנשים אחרים, לא על ידי צוות Termix. כל גרסה נבדקת על ידי אדם ועל ידי בדיקות אוטומטיות לפני שהיא מוצגת, אך טעויות עדיין יכולות לחדור. התקן רק תוספים שאתה סומך עליהם ובדוק מה כל אחד מהם מבקש.",
+        "communityConfirmBody": "תוספי קהילה נוצרים על ידי אנשים אחרים, לא על ידי צוות Mrfqy Terminal. כל גרסה נבדקת על ידי אדם ועל ידי בדיקות אוטומטיות לפני שהיא מוצגת, אך טעויות עדיין יכולות לחדור. התקן רק תוספים שאתה סומך עליהם ובדוק מה כל אחד מהם מבקש.",
         "communityConfirm": "הפעל",
         "communityBadge": "קהילה",
         "communityBadgeHint": "מרשומת הקהילה. נוצר על ידי אנשים אחרים ונבדק לפני שהוצג.",
         "customBadge": "מותאם אישית",
-        "customBadgeHint": "מ-{{name}}, רשומה שהוסיף מנהל. לא נבדק על ידי צוות Termix.",
+        "customBadgeHint": "מ-{{name}}, רשומה שהוסיף מנהל. לא נבדק על ידי צוות Mrfqy Terminal.",
         "remove": "הסר",
         "removeTitle": "להסיר את {{name}}?",
         "removeBody": "התוספים שלו לא יופיעו עוד בדפדוף. תוכל להוסיף אותו שוב מאוחר יותר.",
@@ -1682,9 +1682,9 @@
         "allRegistries": "כל הרשומות",
         "browseHint": "הפעל תוספים קהילתיים או הוסף רשומה משלך בלשונית רשומות.",
         "looksName": "פריסות וערכות נושא מהקהילה",
-        "looksHint": "מאפשר לפריסות וערכות נושא שאינן של Termix לפעול מחוץ לסנדבוקס, כמו הרשמיות. פריסה מציירת את כל האפליקציה, כך שהיא יכולה לראות ולבצע כל מה שאתה יכול. התקן רק כאלה שאתה סומך עליהם. רענן את הדף לאחר שינוי הגדרה זו.",
+        "looksHint": "מאפשר לפריסות וערכות נושא שאינן של Mrfqy Terminal לפעול מחוץ לסנדבוקס, כמו הרשמיות. פריסה מציירת את כל האפליקציה, כך שהיא יכולה לראות ולבצע כל מה שאתה יכול. התקן רק כאלה שאתה סומך עליהם. רענן את הדף לאחר שינוי הגדרה זו.",
         "looksConfirmTitle": "לאפשר לפריסות מהקהילה לפעול מחוץ לסנדבוקס?",
-        "looksConfirmBody": "פריסה או ערכת נושא מהקהילה תפעל בדף עם גישה מלאה ל-Termix כמי שנכנס למערכת. זה יכול להיות מסוכן. הפעל זאת רק אם אתה סומך על הפריסות וערכות הנושא שאתה מתקין.",
+        "looksConfirmBody": "פריסה או ערכת נושא מהקהילה תפעל בדף עם גישה מלאה ל-Mrfqy Terminal כמי שנכנס למערכת. זה יכול להיות מסוכן. הפעל זאת רק אם אתה סומך על הפריסות וערכות הנושא שאתה מתקין.",
         "looksConfirm": "הפעל",
         "looksSaved": "נשמר. רענן את הדף כדי להחיל."
       },
@@ -1712,7 +1712,7 @@
         "downloadsHint": "כמה פעמים גרסה הורדה. זה לא מספר ההתקנות."
       },
       "unverified": "לא מאומת",
-      "unverifiedHint": "הותקן מקובץ. Termix לא בדק או חתם עליו.",
+      "unverifiedHint": "הותקן מקובץ. Mrfqy Terminal לא בדק או חתם עליו.",
       "reportIssue": "דווח על בעיה",
       "reportTo": "דווח ל-{{author}}",
       "requestFeature": "בקש תכונה",
@@ -1768,17 +1768,17 @@
         "perPage": "{{count}} בעמוד",
         "perPageLabel": "תוספים בעמוד"
       },
-      "showUnsupportedHint": "אלה מופיעים אך אין גרסה שרצה על גרסה זו עדיין. עדכן את Termix כדי להתקין אותם.",
-      "unsupported": "דורש Termix חדש יותר",
-      "unsupportedHint": "אין גרסה של תוסף זה שרצה על גרסה זו של Termix. עדכן את Termix כדי להתקין אותו.",
-      "needsTermix": "דורש Termix {{range}}",
+      "showUnsupportedHint": "אלה מופיעים אך אין גרסה שרצה על גרסה זו עדיין. עדכן את Mrfqy Terminal כדי להתקין אותם.",
+      "unsupported": "דורש Mrfqy Terminal חדש יותר",
+      "unsupportedHint": "אין גרסה של תוסף זה שרצה על גרסה זו של Mrfqy Terminal. עדכן את Mrfqy Terminal כדי להתקין אותו.",
+      "needsTermix": "דורש Mrfqy Terminal {{range}}",
       "showUnsupported": "הצג לא נתמך ({{count}})",
       "showMore": "הצג עוד {{count}} (נשארו {{total}})",
       "memory": {
         "summary": "זיכרון: {{total}} מתוך {{limit}} | תוספים {{plugins}} | {{running}} פעילים",
         "summaryContainer": "זיכרון: {{total}} מתוך {{limit}} | RSS של תוספים {{plugins}}, זיכרון משותף נספר בכל אחד | {{running}} פעילים",
         "lowTitle": "לשרת זה חסר זיכרון",
-        "lowBody": "Termix והתוספים שלו משתמשים ב-{{total}} מתוך {{limit}}. הוסף זיכרון לשרת או כבה תוספים שאינך משתמש בהם.",
+        "lowBody": "Mrfqy Terminal והתוספים שלו משתמשים ב-{{total}} מתוך {{limit}}. הוסף זיכרון לשרת או כבה תוספים שאינך משתמש בהם.",
         "idle": "באידייל",
         "idleHint": "לא פעיל כעת. מתחיל כשהדבר נדרש.",
         "keptOn": "נשאר פעיל: {{reason}}",
@@ -1788,10 +1788,10 @@
     "firstLoad": {
       "title": "מכין תוספים",
       "progress": "{{done}} מתוך {{total}}",
-      "hint": "התוספים מתחילים להיטען בפעם הראשונה. לאחר מכן, Termix ייפתח מיד.",
+      "hint": "התוספים מתחילים להיטען בפעם הראשונה. לאחר מכן, Mrfqy Terminal ייפתח מיד.",
       "skip": "המשך"
     },
-    "framesBlocked": "התוספים לא יכולים לטעון את הקבצים שלהם. סביר להניח שפרוקסי התחברות מול Termix חוסם אותם.",
+    "framesBlocked": "התוספים לא יכולים לטעון את הקבצים שלהם. סביר להניח שפרוקסי התחברות מול Mrfqy Terminal חוסם אותם.",
     "framesBlockedHelp": "איך לתקן",
     "framesFailed_one": "{{names}} לא הצליח להיטען, ולכן החלקים שלו מוסתרים",
     "framesFailed_two": "שני תוספים לא הצליחו להיטען, ולכן החלקים שלהם מוסתרים: {{names}}",
@@ -1911,7 +1911,7 @@
     "troubleSigningIn": "קושי בהתחברות? צור דוח אבחון",
     "reportTab": "דוח",
     "logsTab": "יומני שרת",
-    "intro": "פעולה זו יוצרת קובץ אחד עם כל מה ש- Termix צריך כדי לאתר בעיה: שגיאות, יומנים, מצבי תוספים וכיצד בקשות מגיעות לשרת. הורד אותו וצרף אותו לבעיה ב- GitHub או שלח אותו ב- Discord.",
+    "intro": "פעולה זו יוצרת קובץ אחד עם כל מה ש- Mrfqy Terminal צריך כדי לאתר בעיה: שגיאות, יומנים, מצבי תוספים וכיצד בקשות מגיעות לשרת. הורד אותו וצרף אותו לבעיה ב- GitHub או שלח אותו ב- Discord.",
     "notAdmin": "יומני שרת ופרטי שרת דורשים מנהל. בקש מהמנהל שלך ליצור דוח גם כן אם הבעיה היא בשרת.",
     "signedOut": "אתה לא מחובר, ולכן רק חלק הדפדפן כלול.",
     "whatHappened": "מה קרה",
@@ -1969,8 +1969,8 @@
       "plugins": "גרסאות ומצבים בשרת ובדפדפן",
       "sections": "פרטים נוספים שמוסיפים תוספים פעילים",
       "logs": "יומן השרת מאז ההפעלה ושורות אחרונות",
-      "request": "שמות כותרות המצביעים על פרוקסי מול Termix",
-      "probes": "בדיקות שטוענות את קבצי Termix והתוספים",
+      "request": "שמות כותרות המצביעים על פרוקסי מול Mrfqy Terminal",
+      "probes": "בדיקות שטוענות את קבצי Mrfqy Terminal והתוספים",
       "errors": "שגיאות לא נתפסות וטעינות חסומות",
       "console": "שורות קונסולה אחרונות מהדף ומתוספים",
       "network": "בקשות אחרונות ומצבן",

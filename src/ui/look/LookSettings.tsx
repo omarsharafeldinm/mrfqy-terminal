@@ -46,7 +46,7 @@ export function LookSettings({ isAdmin }: { isAdmin: boolean }) {
       <p className="text-[11px] text-muted-foreground">
         {t("looks.layoutHint")}{" "}
         <a
-          href="https://docs.termix.site/guide/looks#get-more"
+          href="https://mrfqy.com/terminal/guide#looks"
           target="_blank"
           rel="noreferrer"
           className="text-accent-brand underline"

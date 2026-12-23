@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Krok {{current}} z {{total}}",
-    "stageLabel": "Nastavení Termixu",
+    "stageLabel": "Nastavení Mrfqy Terminal",
     "setupHeading": "Nastavení pracovního prostoru",
     "partialHeading": "Několik nových věcí k nastavení",
     "signOut": "Odhlásit se",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Zapnuto",
     "pluginsChoice_disabled": "Vypnuto",
     "pluginsChoice_remove": "Odstranit",
-    "pluginsConsentTitle": "Pomozte zlepšit Termix",
+    "pluginsConsentTitle": "Pomozte zlepšit Mrfqy Terminal",
     "pluginsConsentNote": "Tuto funkci můžete kdykoli vypnout ze záložky Pluginy.",
     "pluginsApplying": "Aplikování vašich voleb",
     "pluginsSomeFailed": "Některé pluginy se nepodařilo změnit. Opravíte je později ze záložky Pluginy. Stiskněte Další pro pokračování.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Rozložení můžete kdykoli změnit v Nastavení v sekci Vzhled. Další rozložení lze později nainstalovat na kartě Pluginy."
   },
   "desktopTray": {
-    "noticeTitle": "Termix stále běží",
-    "noticeBody": "Zavřením okna zůstane Termix spuštěný v liště. Pro ukončení otevřete nabídku ikony v liště a vyberte Ukončit. Toto chování můžete vypnout v Nastavení."
+    "noticeTitle": "Mrfqy Terminal stále běží",
+    "noticeBody": "Zavřením okna zůstane Mrfqy Terminal spuštěný v liště. Pro ukončení otevřete nabídku ikony v liště a vyberte Ukončit. Toto chování můžete vypnout v Nastavení."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automaticky",
@@ -244,15 +244,15 @@
     "neverBody": "Nezkontrolovat aktualizace. Stále je můžete zkontrolovat ručně v Nastavení.",
     "onboardingTitle": "Aktualizace aplikace",
     "onboardingBody": "Desktopová aplikace se nyní dokáže aktualizovat sama. Vyberte si, jak chcete, aby nové verze přicházely. Toto můžete později změnit v Nastavení, Aktualizace.",
-    "onboardingManual": "Tato kopie aplikace byla nainstalována způsobem, který neumožňuje automatickou aktualizaci, takže Termix vás upozorní, když je k dispozici nová verze, a poskytne odkaz ke stažení.",
+    "onboardingManual": "Tato kopie aplikace byla nainstalována způsobem, který neumožňuje automatickou aktualizaci, takže Mrfqy Terminal vás upozorní, když je k dispozici nová verze, a poskytne odkaz ke stažení.",
     "download": "Stáhnout",
     "restart": "Restartovat nyní",
     "later": "Později",
-    "available": "Termix {{version}} je k dispozici",
+    "available": "Mrfqy Terminal {{version}} je k dispozici",
     "manualHint": "Stáhněte si ho ze stránky s vydáním a nainstalujte přes tuto verzi.",
-    "ready": "Termix {{version}} je připraven k instalaci",
-    "readyHint": "Nainstaluje se při příštím restartu Termixu.",
-    "downloading": "Stahuje se Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} je připraven k instalaci",
+    "readyHint": "Nainstaluje se při příštím restartu Mrfqy Terminal.",
+    "downloading": "Stahuje se Mrfqy Terminal {{version}}",
     "downloadProgress": "Průběh stahování",
     "downloadedOf": "{{done}} z {{total}}",
     "speed": "{{speed}}/s",
@@ -419,7 +419,7 @@
     "sshPort": "SSH port",
     "authMethod": "Metoda ověření",
     "authenticationMethod": "Metoda autentizace",
-    "authenticationMethodDesc": "Vyberte jednu metodu, kterou Termix použije k autentizaci tohoto SSH připojení. Ostatní metody se automaticky nezkouší.",
+    "authenticationMethodDesc": "Vyberte jednu metodu, kterou Mrfqy Terminal použije k autentizaci tohoto SSH připojení. Ostatní metody se automaticky nezkouší.",
     "storedCredential": "Uložené přihlašovací údaje",
     "selectACredential": "Vyberte přihlašovací údaje...",
     "keyTypeLabel": "Typ klíče",
@@ -435,7 +435,7 @@
     "replaceKey": "Nahradit klíč",
     "docsLink": "Zobrazit dokumentaci",
     "agentLabel": "SSH Agent",
-    "agentDesc": "Autentizace pomocí SSH agenta běžícího na serveru Termix (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent musí běžet na stroji, kde je Termix hostován.",
+    "agentDesc": "Autentizace pomocí SSH agenta běžícího na serveru Mrfqy Terminal (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent musí běžet na stroji, kde je Mrfqy Terminal hostován.",
     "agentAuthenticationDesc": "Použít klíče z SSH agenta k autentizaci tohoto připojení. Nechte cestu k socketu prázdnou pro použití SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Cesta k socketu agenta",
     "agentSocketPathPlaceholder": "Nechte prázdné pro použití SSH_AUTH_SOCK",
@@ -854,8 +854,8 @@
     "arrangeUnlockedSwitchedToManual": "Přepnuto na ruční řazení, aby se zachovalo pořadí",
     "dragToRearrange": "Přetáhněte pro přeuspořádání",
     "arrangeUnlocked": "Odemknout přetahování pro přeuspořádání",
-    "webUiBindHostUnreachable": "Váš prohlížeč nemůže dosáhnout na 127.0.0.1 na počítači, kde běží Termix, takže tento koncový bod se nenačte. Použijte adresu, na kterou tento počítač odpovídá, například 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Z tohoto prohlížeče by byl forward dosažitelný na stejném názvu hostitele, ze kterého je Termix poskytován, takže tunelovaná služba by obdržela vaši relaci Termix. Cookies ignorují port. Tento koncový bod se zde odmítne otevřít; funguje z desktopové aplikace Termix nebo když je Termix otevřen na localhost.",
+    "webUiBindHostUnreachable": "Váš prohlížeč nemůže dosáhnout na 127.0.0.1 na počítači, kde běží Mrfqy Terminal, takže tento koncový bod se nenačte. Použijte adresu, na kterou tento počítač odpovídá, například 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Z tohoto prohlížeče by byl forward dosažitelný na stejném názvu hostitele, ze kterého je Mrfqy Terminal poskytován, takže tunelovaná služba by obdržela vaši relaci Mrfqy Terminal. Cookies ignorují port. Tento koncový bod se zde odmítne otevřít; funguje z desktopové aplikace Mrfqy Terminal nebo když je Mrfqy Terminal otevřen na localhost.",
     "webUiErrorLabelRequired": "Koncový bod {{row}} potřebuje popisek.",
     "webUiErrorLabelDuplicate": "Každý koncový bod potřebuje jiný název.",
     "webUiErrorPortRange": "Koncový bod {{row}} potřebuje port mezi 1 a 65535.",
@@ -881,7 +881,7 @@
     "speedSearchList": "Seznam hostitelů. Píšte nebo stiskněte / pro hledání.",
     "openFromLink": {
       "title": "Otevřít {{name}}?",
-      "description": "Odkaz požádal Termix o připojení k tomuto hostiteli.",
+      "description": "Odkaz požádal Mrfqy Terminal o připojení k tomuto hostiteli.",
       "confirm": "Připojit"
     }
   },
@@ -1026,8 +1026,8 @@
     "retrySecondFactorUI": "Obnovit metody ověření",
     "localDesktopSignedOut": "Odhlášení z místní plochy",
     "localDesktopUnavailable": "Relace místní plochy není dostupná",
-    "localDesktopSignedOutDesc": "Odhlásili jste se z relace místní plochy. Pokračujte lokálně pro opětovné použití vestavěného Termix serveru tohoto zařízení.",
-    "localDesktopUnavailableDesc": "Termix se nepodařilo spustit relaci místní plochy. Místo registrace nového účtu to zkuste znovu.",
+    "localDesktopSignedOutDesc": "Odhlásili jste se z relace místní plochy. Pokračujte lokálně pro opětovné použití vestavěného Mrfqy Terminal serveru tohoto zařízení.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal se nepodařilo spustit relaci místní plochy. Místo registrace nového účtu to zkuste znovu.",
     "continueLocalDesktop": "Pokračovat s místní plochou",
     "retryLocalDesktop": "Zkusit znovu relaci místní plochy"
   },
@@ -1046,8 +1046,8 @@
     "acceptNewKey": "Přijmout nový klíč a pokračovat"
   },
   "errors": {
-    "databaseConnection": "Server Termix neodpovídá",
-    "embeddedServerFailed": "Lokální server Termix se nepodařilo spustit",
+    "databaseConnection": "Server Mrfqy Terminal neodpovídá",
+    "embeddedServerFailed": "Lokální server Mrfqy Terminal se nepodařilo spustit",
     "unknownError": "Neznámá chyba",
     "syncedHostMissing": "Synchronizovaný hostitel neexistuje na propojeném serveru",
     "linkedServerUnreachable": "Propojený server není dosažitelný",
@@ -1071,14 +1071,14 @@
     "sessionExpiredLogin": "Relace vypršela. Prosím, přihlaste se znovu."
   },
   "messages": {
-    "registrationDisabled": "Zatím nemáte účet Termix. Požádejte administrátora, aby zapnul možnost Automatické vytváření externích účtů.",
+    "registrationDisabled": "Zatím nemáte účet Mrfqy Terminal. Požádejte administrátora, aby zapnul možnost Automatické vytváření externích účtů.",
     "userNotAllowed": "Váš účet není oprávněn k registraci. Kontaktujte prosím administrátora.",
     "databaseConnectionFailed": "Server se možná stále spouští, nebo byl zastaven. Tato stránka se bude neustále pokoušet o připojení a automaticky se obnoví, jakmile bude server znovu dostupný.",
-    "embeddedServerPortInUse": "Port {{port}} je již používán jiným programem. Obvykle se jedná o Docker kontejner Termix nebo zbytkový proces Termix z předchozí relace. Zavřete jej a poté restartujte Termix.",
-    "embeddedServerPortInUseUnknownPort": "Jeden z portů, které Termix potřebuje, je již používán jiným programem. Zavřete aplikaci, která jej používá, a poté restartujte Termix.",
-    "embeddedServerOldDatabase": "Vaše místní data pocházejí z Termix 2.8 nebo starší verze a musí být nejprve převedena verzí 2.9. Nainstalujte Termix 2.9.1, otevřete jej jednou, aby mohl přesunout vaše data, a poté aktualizujte znovu na tuto verzi.",
-    "embeddedServerCrashed": "Místní server neočekávaně přestal fungovat. Restartujte Termix. Pokud se problém opakuje, příčina je uvedena v řádcích níže a ve složce s protokoly.",
-    "embeddedServerNativeModule": "Část Termixu neodpovídá této verzi aplikace. K tomu dochází, když se nová přenosná aplikace rozbalí přes starou. Nainstalujte Termix znovu nebo rozbalte přenosnou aplikaci do prázdné složky.",
+    "embeddedServerPortInUse": "Port {{port}} je již používán jiným programem. Obvykle se jedná o Docker kontejner Mrfqy Terminal nebo zbytkový proces Mrfqy Terminal z předchozí relace. Zavřete jej a poté restartujte Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Jeden z portů, které Mrfqy Terminal potřebuje, je již používán jiným programem. Zavřete aplikaci, která jej používá, a poté restartujte Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Vaše místní data pocházejí z Mrfqy Terminal 2.8 nebo starší verze a musí být nejprve převedena verzí 2.9. Nainstalujte Mrfqy Terminal 2.9.1, otevřete jej jednou, aby mohl přesunout vaše data, a poté aktualizujte znovu na tuto verzi.",
+    "embeddedServerCrashed": "Místní server neočekávaně přestal fungovat. Restartujte Mrfqy Terminal. Pokud se problém opakuje, příčina je uvedena v řádcích níže a ve složce s protokoly.",
+    "embeddedServerNativeModule": "Část Mrfqy Terminal neodpovídá této verzi aplikace. K tomu dochází, když se nová přenosná aplikace rozbalí přes starou. Nainstalujte Mrfqy Terminal znovu nebo rozbalte přenosnou aplikaci do prázdné složky.",
     "embeddedServerLastLines": "Poslední řádky z místního serveru",
     "embeddedServerOpenLogFolder": "Otevřít složku protokolů",
     "resetCodeSent": "Resetovací kód byl odeslán do logů Dockeru",
@@ -1213,7 +1213,7 @@
         "missing": "Žádný nainstalovaný plugin toto rozložení neposkytuje.",
         "disabled": "Plugin, který toto rozložení poskytuje, je vypnutý.",
         "blocked": "Plugin, který toto rozložení poskytuje, čeká na něco, co potřebuje.",
-        "incompatible": "Plugin, který toto rozložení poskytuje, nefunguje s touto verzí Termix.",
+        "incompatible": "Plugin, který toto rozložení poskytuje, nefunguje s touto verzí Mrfqy Terminal.",
         "failed": "Rozložení se nepodařilo spustit.",
         "crashed": "Rozložení dvakrát selhalo při vykreslování aplikace."
       },
@@ -1234,7 +1234,7 @@
       },
       "process:spawn": {
         "title": "Spouštět programy na tomto počítači",
-        "consequence": "Programy se spouštějí přímo na serveru Termix, ne na vašich hostitelích."
+        "consequence": "Programy se spouštějí přímo na serveru Mrfqy Terminal, ne na vašich hostitelích."
       },
       "users:write": {
         "title": "Vytvářet a měnit uživatelské účty",
@@ -1258,11 +1258,11 @@
       },
       "system:tls": {
         "title": "Spravovat certifikáty",
-        "consequence": "Může nahradit certifikát, který Termix poskytuje přes HTTPS, a odpovídat na ověřování domén od certifikačních autorit."
+        "consequence": "Může nahradit certifikát, který Mrfqy Terminal poskytuje přes HTTPS, a odpovídat na ověřování domén od certifikačních autorit."
       },
       "device:serial": {
         "title": "Přístup k sériovým a USB zařízením",
-        "consequence": "Může otevřít fyzický sériový port na počítači, kde běží Termix."
+        "consequence": "Může otevřít fyzický sériový port na počítači, kde běží Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Exportovat hostitele s jejich tajnými informacemi",
@@ -1286,11 +1286,11 @@
       },
       "network:sockets": {
         "title": "Otevírat vlastní síťová připojení",
-        "consequence": "Může naslouchat na portech a připojovat se přímo k libovolné adrese, aniž by Termix kontroloval každé připojení."
+        "consequence": "Může naslouchat na portech a připojovat se přímo k libovolné adrese, aniž by Mrfqy Terminal kontroloval každé připojení."
       },
       "network:serve": {
         "title": "Přijímat připojení",
-        "consequence": "Otevírá port na serveru Termix."
+        "consequence": "Otevírá port na serveru Mrfqy Terminal."
       },
       "network:broadcast": {
         "title": "Odesílat síťová vysílání",
@@ -1350,11 +1350,11 @@
       },
       "desktop:window": {
         "title": "Otevírat okna plochy",
-        "consequence": "Pouze v desktopové aplikaci Termix."
+        "consequence": "Pouze v desktopové aplikaci Mrfqy Terminal."
       },
       "desktop:local": {
         "title": "Použít tento počítač",
-        "consequence": "Může číst a měnit soubory, spouštět shell a otevírat místní porty na tomto počítači. Pouze v desktopové aplikaci Termix."
+        "consequence": "Může číst a měnit soubory, spouštět shell a otevírat místní porty na tomto počítači. Pouze v desktopové aplikaci Mrfqy Terminal."
       },
       "users:impersonate": {
         "title": "Jednat jménem jiných uživatelů",
@@ -1382,14 +1382,14 @@
       },
       "secrets:own": {
         "title": "Ukládat vlastní tajné informace",
-        "consequence": "Šifrováno aplikací Termix. Plugin nikdy neobsahuje klíč."
+        "consequence": "Šifrováno aplikací Mrfqy Terminal. Plugin nikdy neobsahuje klíč."
       },
       "config:secrets": {
         "title": "Číst tajné informace, které server uchovává",
-        "consequence": "Proměnné prostředí a soubory na serveru, kromě vlastních klíčů Termixu."
+        "consequence": "Proměnné prostředí a soubory na serveru, kromě vlastních klíčů Mrfqy Terminal."
       },
       "settings:read-core": {
-        "title": "Číst nastavení Termix",
+        "title": "Číst nastavení Mrfqy Terminal",
         "consequence": "Nastavení serveru, nikoliv vaše hostitelé nebo přihlašovací údaje."
       },
       "plugins:read": {
@@ -1524,7 +1524,7 @@
         "minor": "Také přidává vlastní obrazovky a ukládá vlastní data, která jsou oddělena od dat jiných pluginů.",
         "none": "Nežádá o žádný speciální přístup.",
         "uploadTitle": "Nainstalovat {{name}} ze souboru",
-        "uploadWarning": "Tento soubor nebyl Termix registrem ověřen ani podepsán. Nainstalujte jej pouze v případě, že jste jej vytvořili sami nebo důvěřujete autorovi."
+        "uploadWarning": "Tento soubor nebyl Mrfqy Terminal registrem ověřen ani podepsán. Nainstalujte jej pouze v případě, že jste jej vytvořili sami nebo důvěřujete autorovi."
       },
       "confirm": {
         "uninstallTitle": "Odinstalovat {{name}}?",
@@ -1619,11 +1619,11 @@
       "pinHint": "Udrží verzi {{version}} a přeskočí všechny aktualizace, dokud tuto možnost nevypnete.",
       "pinnedTo": "Připnuto k verzi {{version}}",
       "legacy": {
-        "notice_one": "1 plugin byl vytvořen pro starší verzi Termixu a zůstane vypnutý, dokud nebude aktualizován: {{names}}.",
-        "notice_few": "{{count}} pluginů bylo vytvořeno pro starší verzi Termixu a zůstanou vypnuté, dokud nebudou aktualizovány: {{names}}.",
-        "notice_many": "{{count}} pluginů bylo vytvořeno pro starší verzi Termixu a zůstanou vypnuté, dokud nebudou aktualizovány: {{names}}.",
-        "notice_other": "{{count}} pluginů bylo vytvořeno pro starší verzi Termixu a zůstanou vypnuté, dokud nebudou aktualizovány: {{names}}.",
-        "why": "Byly vytvořeny pro plugin API 1, které běželo uvnitř serveru. Termix nyní spouští každý plugin ve vlastním procesu, takže každý potřebuje verzi pro plugin API 2. Oficiální aktualizujte zde a u komunitních pluginů požádejte autora o novou verzi.",
+        "notice_one": "1 plugin byl vytvořen pro starší verzi Mrfqy Terminal a zůstane vypnutý, dokud nebude aktualizován: {{names}}.",
+        "notice_few": "{{count}} pluginů bylo vytvořeno pro starší verzi Mrfqy Terminal a zůstanou vypnuté, dokud nebudou aktualizovány: {{names}}.",
+        "notice_many": "{{count}} pluginů bylo vytvořeno pro starší verzi Mrfqy Terminal a zůstanou vypnuté, dokud nebudou aktualizovány: {{names}}.",
+        "notice_other": "{{count}} pluginů bylo vytvořeno pro starší verzi Mrfqy Terminal a zůstanou vypnuté, dokud nebudou aktualizovány: {{names}}.",
+        "why": "Byly vytvořeny pro plugin API 1, které běželo uvnitř serveru. Mrfqy Terminal nyní spouští každý plugin ve vlastním procesu, takže každý potřebuje verzi pro plugin API 2. Oficiální aktualizujte zde a u komunitních pluginů požádejte autora o novou verzi.",
         "guide": "Jak migrovat pluginy na API 2",
         "update_one": "Aktualizovat nyní",
         "update_few": "Aktualizovat všech {{count}} nyní",
@@ -1632,16 +1632,16 @@
       },
       "provenance": {
         "verified": "Build ověřen",
-        "verifiedHint": "Původ buildu byl podepsán workflowm pro vydání registru Termixu a odpovídá tomuto souboru. Otevře build.",
+        "verifiedHint": "Původ buildu byl podepsán workflowm pro vydání registru Mrfqy Terminal a odpovídá tomuto souboru. Otevře build.",
         "unchecked": "Build neověřen",
         "uncheckedHint": "Původ buildu nebyl možné ověřit při stahování. Jeho podpis v registru byl."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} je k dispozici. 1 plugin zůstane na něm vypnutý, dokud ho neaktualizujete: {{names}}.",
-        "notice_few": "Termix {{version}} je k dispozici. {{count}} pluginů zůstane na něm vypnutých, dokud je neaktualizujete: {{names}}.",
-        "notice_many": "Termix {{version}} je k dispozici. {{count}} pluginů zůstane na něm vypnutých, dokud je neaktualizujete: {{names}}.",
-        "notice_other": "Termix {{version}} je k dispozici. {{count}} pluginů zůstane na něm vypnutých, dokud je neaktualizujete: {{names}}.",
-        "needs": "{{name}} (vyžaduje Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} je k dispozici. 1 plugin zůstane na něm vypnutý, dokud ho neaktualizujete: {{names}}.",
+        "notice_few": "Mrfqy Terminal {{version}} je k dispozici. {{count}} pluginů zůstane na něm vypnutých, dokud je neaktualizujete: {{names}}.",
+        "notice_many": "Mrfqy Terminal {{version}} je k dispozici. {{count}} pluginů zůstane na něm vypnutých, dokud je neaktualizujete: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} je k dispozici. {{count}} pluginů zůstane na něm vypnutých, dokud je neaktualizujete: {{names}}.",
+        "needs": "{{name}} (vyžaduje Mrfqy Terminal {{range}})"
       },
       "version": "Verze",
       "versionPickHint": "Nainstalujte starší vydání místo nejnovějšího. Zůstane na této verzi, dokud ji neodpnete.",
@@ -1665,10 +1665,10 @@
         "security": "Zabezpečení"
       },
       "installedBadge": "Nainstalováno",
-      "incompatible": "Vyžaduje novější verzi Termix",
+      "incompatible": "Vyžaduje novější verzi Mrfqy Terminal",
       "features": "Funkce",
       "whatItCanDo": "Co umí",
-      "addsToTermix": "Přidává do Termix",
+      "addsToTermix": "Přidává do Mrfqy Terminal",
       "addsToTermixHint": "Po odinstalování zmizí všechny tyto funkce.",
       "noServerAccess": "Žádný přístup k vašim serverům",
       "searchInstalled": "Hledat mezi nainstalovanými",
@@ -1686,12 +1686,12 @@
         "hostYourOwn": "Hostovat vlastní rejstřík",
         "add": "Přidat rejstřík",
         "addTitle": "Přidat rejstřík",
-        "addHint": "Vložte odkaz na index.json rejstříku. Termix ho přečte a zobrazí klíč, kterým pluginy podepisuje. Přidávejte pouze rejstříky od lidí, kterým důvěřujete.",
+        "addHint": "Vložte odkaz na index.json rejstříku. Mrfqy Terminal ho přečte a zobrazí klíč, kterým pluginy podepisuje. Přidávejte pouze rejstříky od lidí, kterým důvěřujete.",
         "urlLabel": "URL indexu",
         "check": "Zkontrolovat",
         "addConfirm": "Důvěřovat a přidat",
         "added": "Přidáno {{name}}",
-        "customWarning": "Pluginy z tohoto rejstříku nejsou recenzovány týmem Termix. Pouze vlastník rejstříku rozhoduje o tom, co v něm je. Každé stažení musí být podepsáno výše uvedeným klíčem.",
+        "customWarning": "Pluginy z tohoto rejstříku nejsou recenzovány týmem Mrfqy Terminal. Pouze vlastník rejstříku rozhoduje o tom, co v něm je. Každé stažení musí být podepsáno výše uvedeným klíčem.",
         "keyFingerprint": "Klíč {{keyId}}",
         "pluginCount_one": "{{count}} plugin",
         "pluginCount_few": "{{count}} pluginů",
@@ -1702,12 +1702,12 @@
         "alwaysOn": "Vždy zapnuto",
         "communityHint": "Pluginy vytvořené ostatními lidmi. Každá verze je před zařazením zkontrolována člověkem i automatizovanými kontrolami.",
         "communityConfirmTitle": "Zapnout komunitní pluginy?",
-        "communityConfirmBody": "Komunitní pluginy vytvářejí jiní lidé, ne tým Termix. Každá verze je před zařazením zkontrolována člověkem i automatizovanými kontrolami, ale chyby se mohou stále vyskytnout. Instalujte pouze pluginy, kterým důvěřujete, a zkontrolujte, co každý z nich vyžaduje.",
+        "communityConfirmBody": "Komunitní pluginy vytvářejí jiní lidé, ne tým Mrfqy Terminal. Každá verze je před zařazením zkontrolována člověkem i automatizovanými kontrolami, ale chyby se mohou stále vyskytnout. Instalujte pouze pluginy, kterým důvěřujete, a zkontrolujte, co každý z nich vyžaduje.",
         "communityConfirm": "Zapnout",
         "communityBadge": "Komunitní",
         "communityBadgeHint": "Z komunitního rejstříku. Vytvořeno ostatními lidmi a recenzováno před zařazením.",
         "customBadge": "Vlastní",
-        "customBadgeHint": "Z {{name}}, rejstříku přidaného administrátorem. Nebylo recenzováno týmem Termix.",
+        "customBadgeHint": "Z {{name}}, rejstříku přidaného administrátorem. Nebylo recenzováno týmem Mrfqy Terminal.",
         "remove": "Odebrat",
         "removeTitle": "Odebrat {{name}}?",
         "removeBody": "Jejich pluginy se již nebudou zobrazovat v sekci Prohlížet. Můžete je přidat znovu později.",
@@ -1720,9 +1720,9 @@
         "allRegistries": "Všechny registry",
         "browseHint": "Zapněte komunitní pluginy nebo přidejte vlastní registr na kartě Registry.",
         "looksName": "Komunitní rozložení a motivy",
-        "looksHint": "Umožňuje rozložení a motivy, které nejsou od Termix, běžet mimo sandbox, jako oficiální. Rozložení vykresluje celou aplikaci, takže může vidět a dělat cokoliv, co můžete vy. Nainstalujte pouze ty, kterým důvěřujete. Po změně této nastavení obnovte stránku.",
+        "looksHint": "Umožňuje rozložení a motivy, které nejsou od Mrfqy Terminal, běžet mimo sandbox, jako oficiální. Rozložení vykresluje celou aplikaci, takže může vidět a dělat cokoliv, co můžete vy. Nainstalujte pouze ty, kterým důvěřujete. Po změně této nastavení obnovte stránku.",
         "looksConfirmTitle": "Povolit běh komunitních rozložení mimo sandbox?",
-        "looksConfirmBody": "Komunitní rozložení nebo motiv bude běžet na stránce s plným přístupem k Termix jako přihlášený uživatel. To může být rizikové. Zapněte toto pouze pokud důvěřujete rozložení a motivům, které instalujete.",
+        "looksConfirmBody": "Komunitní rozložení nebo motiv bude běžet na stránce s plným přístupem k Mrfqy Terminal jako přihlášený uživatel. To může být rizikové. Zapněte toto pouze pokud důvěřujete rozložení a motivům, které instalujete.",
         "looksConfirm": "Zapnout",
         "looksSaved": "Uloženo. Obnovte stránku pro aplikaci změn."
       },
@@ -1753,7 +1753,7 @@
         "downloadsHint": "Počet stažení dané verze. Toto není počet instalací."
       },
       "unverified": "Nepotvrzený",
-      "unverifiedHint": "Nainstalováno ze souboru. Termix jej neověřil ani nepodepsal.",
+      "unverifiedHint": "Nainstalováno ze souboru. Mrfqy Terminal jej neověřil ani nepodepsal.",
       "reportIssue": "Nahlásit problém",
       "reportTo": "Nahlásit autorovi {{author}}",
       "requestFeature": "Navrhnout novou funkci",
@@ -1810,17 +1810,17 @@
         "perPage": "{{count}} na stranu",
         "perPageLabel": "Pluginů na stranu"
       },
-      "showUnsupportedHint": "Tyto jsou uvedeny, ale žádná verze zatím na této verzi neběží. Aktualizujte Termix pro jejich instalaci.",
-      "unsupported": "Vyžaduje novější Termix",
-      "unsupportedHint": "Žádná verze tohoto pluginu neběží na této verzi Termix. Aktualizujte Termix pro jeho instalaci.",
-      "needsTermix": "Vyžaduje Termix {{range}}",
+      "showUnsupportedHint": "Tyto jsou uvedeny, ale žádná verze zatím na této verzi neběží. Aktualizujte Mrfqy Terminal pro jejich instalaci.",
+      "unsupported": "Vyžaduje novější Mrfqy Terminal",
+      "unsupportedHint": "Žádná verze tohoto pluginu neběží na této verzi Mrfqy Terminal. Aktualizujte Mrfqy Terminal pro jeho instalaci.",
+      "needsTermix": "Vyžaduje Mrfqy Terminal {{range}}",
       "showUnsupported": "Zobrazit nepodporované ({{count}})",
       "showMore": "Zobrazit {{count}} dalších (zbývá {{total}})",
       "memory": {
         "summary": "Paměť: {{total}} z {{limit}} | pluginy {{plugins}} | {{running}} běžících",
         "summaryContainer": "Paměť: {{total}} z {{limit}} | RSS pluginů {{plugins}}, sdílená paměť započítána u každého | {{running}} spuštěných",
         "lowTitle": "Tento server má málo paměti",
-        "lowBody": "Termix a jeho pluginy používají {{total}} z {{limit}}. Dejte serveru více paměti nebo vypněte pluginy, které nepoužíváte.",
+        "lowBody": "Mrfqy Terminal a jeho pluginy používají {{total}} z {{limit}}. Dejte serveru více paměti nebo vypněte pluginy, které nepoužíváte.",
         "idle": "Nečinný",
         "idleHint": "Nyní neběží. Spustí se, když ho něco potřebuje.",
         "keptOn": "Zůstává běžet: {{reason}}",
@@ -1830,10 +1830,10 @@
     "firstLoad": {
       "title": "Připravování pluginů",
       "progress": "{{done}} z {{total}}",
-      "hint": "Pluginy se spouštějí poprvé. Po této akci se Termix otevře okamžitě.",
+      "hint": "Pluginy se spouštějí poprvé. Po této akci se Mrfqy Terminal otevře okamžitě.",
       "skip": "Pokračovat"
     },
-    "framesBlocked": "Pluginy nemohou načíst své soubory. Pravděpodobně je blokuje login proxy před Termix.",
+    "framesBlocked": "Pluginy nemohou načíst své soubory. Pravděpodobně je blokuje login proxy před Mrfqy Terminal.",
     "framesBlockedHelp": "Jak opravit",
     "framesFailed_one": "{{names}} se nepodařilo načíst, takže jeho části jsou skryty",
     "framesFailed_few": "{{count}} pluginů se nepodařilo načíst, takže jejich části jsou skryty: {{names}}",
@@ -1961,7 +1961,7 @@
     "troubleSigningIn": "Problémy s přihlášením? Vytvořte diagnostickou zprávu",
     "reportTab": "Zpráva",
     "logsTab": "Protokoly serveru",
-    "intro": "Tímto se vytvoří jeden soubor obsahující vše, co Termix potřebuje k vyhledání problému: chyby, protokoly, stavy pluginů a informace o tom, jak požadavky dorazí na server. Stáhněte si jej a přiložte k problému na GitHubu nebo jej odešlete na Discordu.",
+    "intro": "Tímto se vytvoří jeden soubor obsahující vše, co Mrfqy Terminal potřebuje k vyhledání problému: chyby, protokoly, stavy pluginů a informace o tom, jak požadavky dorazí na server. Stáhněte si jej a přiložte k problému na GitHubu nebo jej odešlete na Discordu.",
     "notAdmin": "Pro přístup k protokolům serveru a podrobnostem o serveru je vyžadováno oprávnění správce. Pokud je problém na straně serveru, požádejte správce, aby rovněž vytvořil zprávu.",
     "signedOut": "Nejste přihlášeni, proto je zahrnuta pouze část týkající se prohlížeče.",
     "whatHappened": "Co se stalo",
@@ -2019,8 +2019,8 @@
       "plugins": "Verze a stavy na serveru i v prohlížeči",
       "sections": "Další podrobnosti přidávané spuštěnými pluginy",
       "logs": "Serverový log od spuštění a poslední řádky",
-      "request": "Názvy hlaviček ukazující proxy před Termixem",
-      "probes": "Testy načítání Termixu a souborů pluginů",
+      "request": "Názvy hlaviček ukazující proxy před Mrfqy Terminal",
+      "probes": "Testy načítání Mrfqy Terminal a souborů pluginů",
       "errors": "Nezachycené chyby a zablokované načítání",
       "console": "Poslední řádky konzole ze stránky a pluginů",
       "network": "Poslední požadavky a jejich stav",

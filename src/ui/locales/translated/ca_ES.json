@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Pas {{current}} de {{total}}",
-    "stageLabel": "Configuració de Termix",
+    "stageLabel": "Configuració de Mrfqy Terminal",
     "setupHeading": "Configura el teu espai de treball",
     "partialHeading": "Hi ha algunes coses noves per configurar",
     "signOut": "Tanca la sessió",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Activat",
     "pluginsChoice_disabled": "Desactivat",
     "pluginsChoice_remove": "Elimina",
-    "pluginsConsentTitle": "Ajuda a millorar Termix",
+    "pluginsConsentTitle": "Ajuda a millorar Mrfqy Terminal",
     "pluginsConsentNote": "Pots desactivar-ho en qualsevol moment des de la pestanya de complements.",
     "pluginsApplying": "S'estan aplicant les teves eleccions",
     "pluginsSomeFailed": "No s'han pogut canviar alguns complements. Pots corregir-ho més tard des de la pestanya de complements. Prem Següent per continuar.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Pots canviar el disseny en qualsevol moment a Configuració, sota Aparència. Més dissenys es poden instal·lar més tard des de la pestanya Plugins."
   },
   "desktopTray": {
-    "noticeTitle": "Termix encara s'està executant",
-    "noticeBody": "Tancar la finestra manté Termix en execució a la safata. Per sortir, obriu el menú de la icona de la safata i seleccioneu Sortir. Podeu desactivar aquesta opció a Configuració."
+    "noticeTitle": "Mrfqy Terminal encara s'està executant",
+    "noticeBody": "Tancar la finestra manté Mrfqy Terminal en execució a la safata. Per sortir, obriu el menú de la icona de la safata i seleccioneu Sortir. Podeu desactivar aquesta opció a Configuració."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automàtic",
@@ -244,15 +244,15 @@
     "neverBody": "No comprovis si hi ha actualitzacions. Encara pots comprovar-ho manualment a Configuració.",
     "onboardingTitle": "Actualitzacions de l'aplicació",
     "onboardingBody": "L'aplicació d'escriptori ara es pot actualitzar sola. Tria com vols que arribin les noves versions. Pots canviar-ho més endavant a Configuració, Actualitzacions.",
-    "onboardingManual": "Aquesta còpia de l'aplicació s'ha instal·lat d'una manera que no es pot actualitzar sola, per la qual cosa Termix t'informarà quan hi hagi una nova versió disponible amb un enllaç per descarregar-la.",
+    "onboardingManual": "Aquesta còpia de l'aplicació s'ha instal·lat d'una manera que no es pot actualitzar sola, per la qual cosa Mrfqy Terminal t'informarà quan hi hagi una nova versió disponible amb un enllaç per descarregar-la.",
     "download": "Descarrega",
     "restart": "Reinicia ara",
     "later": "Més tard",
-    "available": "Hi ha disponible Termix {{version}}",
+    "available": "Hi ha disponible Mrfqy Terminal {{version}}",
     "manualHint": "Descarrega-la des de la pàgina de llançaments i instal·la-la sobre aquesta.",
-    "ready": "Termix {{version}} està llest per instal·lar-se",
-    "readyHint": "S'instal·larà la propera vegada que reiniciïs Termix.",
-    "downloading": "S'està baixant Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} està llest per instal·lar-se",
+    "readyHint": "S'instal·larà la propera vegada que reiniciïs Mrfqy Terminal.",
+    "downloading": "S'està baixant Mrfqy Terminal {{version}}",
     "downloadProgress": "Progrés de la baixada",
     "downloadedOf": "{{done}} de {{total}}",
     "speed": "{{speed}}/s",
@@ -415,7 +415,7 @@
     "sshPort": "Port SSH",
     "authMethod": "Mètode d'autenticació",
     "authenticationMethod": "Mètode d'autenticació",
-    "authenticationMethodDesc": "Selecciona l'únic mètode que Termix utilitzarà per autenticar aquesta connexió SSH. No s'intentaran altres mètodes automàticament.",
+    "authenticationMethodDesc": "Selecciona l'únic mètode que Mrfqy Terminal utilitzarà per autenticar aquesta connexió SSH. No s'intentaran altres mètodes automàticament.",
     "storedCredential": "Credencial emmagatzemada",
     "selectACredential": "Selecciona una credencial...",
     "keyTypeLabel": "Tipus de clau",
@@ -431,7 +431,7 @@
     "replaceKey": "Substitueix la clau",
     "docsLink": "Visualitza la documentació",
     "agentLabel": "Agent SSH",
-    "agentDesc": "Autentica utilitzant un agent SSH que s'està executant al servidor Termix (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). L'agent s'ha d'estar executant a la màquina on s'allotja Termix.",
+    "agentDesc": "Autentica utilitzant un agent SSH que s'està executant al servidor Mrfqy Terminal (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). L'agent s'ha d'estar executant a la màquina on s'allotja Mrfqy Terminal.",
     "agentAuthenticationDesc": "Utilitza les claus d'un agent SSH per autenticar aquesta connexió. Deixa el camí del socket buit per utilitzar SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Camí del socket de l'agent",
     "agentSocketPathPlaceholder": "Deixa buit per utilitzar SSH_AUTH_SOCK",
@@ -842,8 +842,8 @@
     "arrangeUnlockedSwitchedToManual": "S'ha canviat a l'ordenació manual perquè la vostra ordre es mantingui",
     "dragToRearrange": "Arrossegueu per reordenar",
     "arrangeUnlocked": "Desbloquejar l'arrossegament per reordenar",
-    "webUiBindHostUnreachable": "El vostre navegador no pot arribar a 127.0.0.1 a la màquina on s'executa Termix, per tant, aquest punt d'accés no es carregarà. Utilitzeu una adreça que aquesta màquina respongui, com ara 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Des d'aquest navegador, la reenviada s'assoliria al mateix nom d'amfitrió des d'on es serveix Termix, de manera que el servei reenviat rebria la vostra sessió de Termix. Les galetes ignoren el port. Aquest punt d'accés es negarà a obrir-se aquí; funciona des de l'aplicació d'escriptori de Termix o quan Termix s'obre a localhost.",
+    "webUiBindHostUnreachable": "El vostre navegador no pot arribar a 127.0.0.1 a la màquina on s'executa Mrfqy Terminal, per tant, aquest punt d'accés no es carregarà. Utilitzeu una adreça que aquesta màquina respongui, com ara 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Des d'aquest navegador, la reenviada s'assoliria al mateix nom d'amfitrió des d'on es serveix Mrfqy Terminal, de manera que el servei reenviat rebria la vostra sessió de Mrfqy Terminal. Les galetes ignoren el port. Aquest punt d'accés es negarà a obrir-se aquí; funciona des de l'aplicació d'escriptori de Mrfqy Terminal o quan Mrfqy Terminal s'obre a localhost.",
     "webUiErrorLabelRequired": "El punt d'accés {{row}} necessita una etiqueta.",
     "webUiErrorLabelDuplicate": "Cada punt d'accés necessita un nom diferent.",
     "webUiErrorPortRange": "El punt d'accés {{row}} necessita un port entre 1 i 65535.",
@@ -869,7 +869,7 @@
     "speedSearchList": "Llista d'hosts. Escriviu o premeu / per cercar.",
     "openFromLink": {
       "title": "Obrir {{name}}?",
-      "description": "Un enllaç ha demanat a Termix que es connecti a aquest host.",
+      "description": "Un enllaç ha demanat a Mrfqy Terminal que es connecti a aquest host.",
       "confirm": "Connectar"
     }
   },
@@ -1013,8 +1013,8 @@
     "retrySecondFactorUI": "Recarrega els mètodes de verificació",
     "localDesktopSignedOut": "S'ha tancat la sessió de l'escriptori local",
     "localDesktopUnavailable": "La sessió de l'escriptori local no està disponible",
-    "localDesktopSignedOutDesc": "Heu tancat la sessió de l'escriptori local. Continueu localment per utilitzar de nou el servidor Termix integrat d'aquest dispositiu.",
-    "localDesktopUnavailableDesc": "Termix no ha pogut iniciar una sessió d'escriptori local. Intenteu-ho de nou en lloc de registrar un nou compte.",
+    "localDesktopSignedOutDesc": "Heu tancat la sessió de l'escriptori local. Continueu localment per utilitzar de nou el servidor Mrfqy Terminal integrat d'aquest dispositiu.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal no ha pogut iniciar una sessió d'escriptori local. Intenteu-ho de nou en lloc de registrar un nou compte.",
     "continueLocalDesktop": "Continua amb l'escriptori local",
     "retryLocalDesktop": "Torna a intentar la sessió de l'escriptori local"
   },
@@ -1033,8 +1033,8 @@
     "acceptNewKey": "Accepta la clau nova i continua"
   },
   "errors": {
-    "databaseConnection": "El servidor de Termix no respon",
-    "embeddedServerFailed": "El servidor local de Termix no ha pogut iniciar-se",
+    "databaseConnection": "El servidor de Mrfqy Terminal no respon",
+    "embeddedServerFailed": "El servidor local de Mrfqy Terminal no ha pogut iniciar-se",
     "unknownError": "Error desconegut",
     "syncedHostMissing": "L'amfitrió sincronitzat no existeix al servidor enllaçat",
     "linkedServerUnreachable": "El servidor enllaçat no és accessible",
@@ -1058,14 +1058,14 @@
     "sessionExpiredLogin": "La sessió ha caducat. Si us plau, inicia sessió de nou."
   },
   "messages": {
-    "registrationDisabled": "Encara no tens un compte de Termix. Demana a un administrador que activi la creació automàtica de comptes externs.",
+    "registrationDisabled": "Encara no tens un compte de Mrfqy Terminal. Demana a un administrador que activi la creació automàtica de comptes externs.",
     "userNotAllowed": "El teu compte no està autoritzat per registrar-se. Si us plau, contacta amb un administrador.",
     "databaseConnectionFailed": "Potser encara s'està iniciant o s'ha aturat. Aquesta pàgina continuarà intentant-ho i es recuperarà automàticament quan el servidor torni a estar disponible.",
-    "embeddedServerPortInUse": "El port {{port}} ja està en ús per un altre programa. Normalment és un contenidor Docker de Termix o un procés de Termix d'una sessió anterior. Tanca'l i reinicia Termix.",
-    "embeddedServerPortInUseUnknownPort": "Un dels ports que necessita Termix ja està en ús per un altre programa. Tanca el que l'està utilitzant i reinicia Termix.",
-    "embeddedServerOldDatabase": "Les dades locals són de Termix 2.8 o anterior i han de passar primer per la versió 2.9. Instal·la Termix 2.9.1, obre-la un cop perquè pugui moure les dades i, a continuació, actualitza a aquesta versió.",
-    "embeddedServerCrashed": "El servidor local s'ha aturat inesperadament. Reinicia Termix. Si continua passant, les línies següents i la carpeta de registres mostren la causa.",
-    "embeddedServerNativeModule": "Una part de Termix no coincideix amb aquesta versió de l'aplicació. Això passa quan s'extreu una aplicació portable nova sobre una antiga. Reinstal·la Termix o extreu l'aplicació portable en una carpeta buida.",
+    "embeddedServerPortInUse": "El port {{port}} ja està en ús per un altre programa. Normalment és un contenidor Docker de Mrfqy Terminal o un procés de Mrfqy Terminal d'una sessió anterior. Tanca'l i reinicia Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Un dels ports que necessita Mrfqy Terminal ja està en ús per un altre programa. Tanca el que l'està utilitzant i reinicia Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Les dades locals són de Mrfqy Terminal 2.8 o anterior i han de passar primer per la versió 2.9. Instal·la Mrfqy Terminal 2.9.1, obre-la un cop perquè pugui moure les dades i, a continuació, actualitza a aquesta versió.",
+    "embeddedServerCrashed": "El servidor local s'ha aturat inesperadament. Reinicia Mrfqy Terminal. Si continua passant, les línies següents i la carpeta de registres mostren la causa.",
+    "embeddedServerNativeModule": "Una part de Mrfqy Terminal no coincideix amb aquesta versió de l'aplicació. Això passa quan s'extreu una aplicació portable nova sobre una antiga. Reinstal·la Mrfqy Terminal o extreu l'aplicació portable en una carpeta buida.",
     "embeddedServerLastLines": "Últimes línies del servidor local",
     "embeddedServerOpenLogFolder": "Obre la carpeta de registres",
     "resetCodeSent": "Codi de restabliment enviat als registres de Docker",
@@ -1196,7 +1196,7 @@
         "missing": "Cap connector instal·lat proporciona aquest disseny.",
         "disabled": "El connector que proporciona aquest disseny està desactivat.",
         "blocked": "El connector que proporciona aquest disseny està esperant alguna cosa que necessita.",
-        "incompatible": "El connector que proporciona aquest disseny no funciona amb aquesta versió de Termix.",
+        "incompatible": "El connector que proporciona aquest disseny no funciona amb aquesta versió de Mrfqy Terminal.",
         "failed": "El disseny no s'ha pogut iniciar.",
         "crashed": "El disseny s'ha bloquejat dues vegades mentre dibuixava l'aplicació."
       },
@@ -1217,7 +1217,7 @@
       },
       "process:spawn": {
         "title": "Executar programes en aquest ordinador",
-        "consequence": "Els programes s'executen al mateix servidor de Termix, no als vostres servidors remots."
+        "consequence": "Els programes s'executen al mateix servidor de Mrfqy Terminal, no als vostres servidors remots."
       },
       "users:write": {
         "title": "Crear i modificar comptes d'usuari",
@@ -1241,11 +1241,11 @@
       },
       "system:tls": {
         "title": "Gestionar certificats",
-        "consequence": "Pot substituir el certificat que Termix serveix per HTTPS i respondre a les comprovacions de domini de les autoritats de certificació."
+        "consequence": "Pot substituir el certificat que Mrfqy Terminal serveix per HTTPS i respondre a les comprovacions de domini de les autoritats de certificació."
       },
       "device:serial": {
         "title": "Accedir a dispositius sèrie i USB",
-        "consequence": "Pot obrir un port sèrie físic a l'ordinador que executa Termix."
+        "consequence": "Pot obrir un port sèrie físic a l'ordinador que executa Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Exporta els hosts amb els seus secrets",
@@ -1269,11 +1269,11 @@
       },
       "network:sockets": {
         "title": "Obre les seves pròpies connexions de xarxa",
-        "consequence": "Pot escoltar ports i connectar-se directament a qualsevol adreça, sense que Termix comprovi cada connexió."
+        "consequence": "Pot escoltar ports i connectar-se directament a qualsevol adreça, sense que Mrfqy Terminal comprovi cada connexió."
       },
       "network:serve": {
         "title": "Acceptar connexions",
-        "consequence": "Obre un port al servidor de Termix."
+        "consequence": "Obre un port al servidor de Mrfqy Terminal."
       },
       "network:broadcast": {
         "title": "Enviar difusions de xarxa",
@@ -1333,11 +1333,11 @@
       },
       "desktop:window": {
         "title": "Obrir finestres d'escriptori",
-        "consequence": "Només a l'aplicació d'escriptori de Termix."
+        "consequence": "Només a l'aplicació d'escriptori de Mrfqy Terminal."
       },
       "desktop:local": {
         "title": "Utilitzar aquest ordinador",
-        "consequence": "Pot llegir i modificar fitxers, executar un shell i obrir ports locals en aquest ordinador. Només a l'aplicació d'escriptori de Termix."
+        "consequence": "Pot llegir i modificar fitxers, executar un shell i obrir ports locals en aquest ordinador. Només a l'aplicació d'escriptori de Mrfqy Terminal."
       },
       "users:impersonate": {
         "title": "Actuar com a altres usuaris",
@@ -1365,14 +1365,14 @@
       },
       "secrets:own": {
         "title": "Emmagatzemar els seus propis secrets",
-        "consequence": "Xifrat per Termix. El plugin mai no té la clau."
+        "consequence": "Xifrat per Mrfqy Terminal. El plugin mai no té la clau."
       },
       "config:secrets": {
         "title": "Llegeix els secrets que guarda el servidor",
-        "consequence": "Variables d'entorn i fitxers al servidor, excepte les pròpies claus de Termix."
+        "consequence": "Variables d'entorn i fitxers al servidor, excepte les pròpies claus de Mrfqy Terminal."
       },
       "settings:read-core": {
-        "title": "Llegir la configuració de Termix",
+        "title": "Llegir la configuració de Mrfqy Terminal",
         "consequence": "Configuració del servidor, no els teus hosts ni credencials."
       },
       "plugins:read": {
@@ -1496,7 +1496,7 @@
         "minor": "També afegeix les seves pròpies pantalles i emmagatzema les seves pròpies dades, mantingudes separades de les d'altres complements.",
         "none": "No demana cap accés especial.",
         "uploadTitle": "Instal·la {{name}} des d'un fitxer",
-        "uploadWarning": "Aquest fitxer no ha estat verificat ni signat pel registre de Termix. Només l'has d'instal·lar si l'has creat tu mateix o si confies en qui l'ha creat."
+        "uploadWarning": "Aquest fitxer no ha estat verificat ni signat pel registre de Mrfqy Terminal. Només l'has d'instal·lar si l'has creat tu mateix o si confies en qui l'ha creat."
       },
       "confirm": {
         "uninstallTitle": "Vols desinstal·lar {{name}}?",
@@ -1585,10 +1585,10 @@
       "pinHint": "Manté la versió {{version}} i ignora totes les actualitzacions fins que desactivis aquesta opció.",
       "pinnedTo": "Fixat a la versió {{version}}",
       "legacy": {
-        "notice_one": "1 connector es va fer per a una versió anterior de Termix i romandrà desactivat fins que s'actualitzi: {{names}}.",
-        "notice_many": "{{count}} connectors es van fer per a una versió anterior de Termix i romandran desactivats fins que s'actualitzin: {{names}}.",
-        "notice_other": "{{count}} connectors es van fer per a una versió anterior de Termix i romandran desactivats fins que s'actualitzin: {{names}}.",
-        "why": "Es van fer per a l'API de connectors 1, que s'executava dins del servidor. Ara Termix executa cada connector en el seu propi procés, per la qual cosa cal una versió feta per a l'API de connectors 2. Actualitza els oficials aquí i demana a l'autor d'un connector de la comunitat que en faciliti una.",
+        "notice_one": "1 connector es va fer per a una versió anterior de Mrfqy Terminal i romandrà desactivat fins que s'actualitzi: {{names}}.",
+        "notice_many": "{{count}} connectors es van fer per a una versió anterior de Mrfqy Terminal i romandran desactivats fins que s'actualitzin: {{names}}.",
+        "notice_other": "{{count}} connectors es van fer per a una versió anterior de Mrfqy Terminal i romandran desactivats fins que s'actualitzin: {{names}}.",
+        "why": "Es van fer per a l'API de connectors 1, que s'executava dins del servidor. Ara Mrfqy Terminal executa cada connector en el seu propi procés, per la qual cosa cal una versió feta per a l'API de connectors 2. Actualitza els oficials aquí i demana a l'autor d'un connector de la comunitat que en faciliti una.",
         "guide": "Com moure els connectors a l'API 2",
         "update_one": "Actualitza-ho ara",
         "update_many": "Actualitza-ho tot ara",
@@ -1596,15 +1596,15 @@
       },
       "provenance": {
         "verified": "Compilació verificada",
-        "verifiedHint": "La seva procedència de compilació va ser signada pel flux de treball de publicació del registre de Termix i coincideix amb aquest fitxer. Obre la compilació.",
+        "verifiedHint": "La seva procedència de compilació va ser signada pel flux de treball de publicació del registre de Mrfqy Terminal i coincideix amb aquest fitxer. Obre la compilació.",
         "unchecked": "Compilació no verificada",
         "uncheckedHint": "No es va poder verificar la seva procedència de compilació quan es va descarregar. Sí que es va verificar la seva signatura del registre."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} ja està disponible. 1 connector romandrà desactivat fins que l'actualitzis: {{names}}.",
-        "notice_many": "Termix {{version}} ja està disponible. {{count}} connectors romandran desactivats fins que els actualitzis: {{names}}.",
-        "notice_other": "Termix {{version}} ja està disponible. {{count}} connectors romandran desactivats fins que els actualitzis: {{names}}.",
-        "needs": "{{name}} (requereix Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} ja està disponible. 1 connector romandrà desactivat fins que l'actualitzis: {{names}}.",
+        "notice_many": "Mrfqy Terminal {{version}} ja està disponible. {{count}} connectors romandran desactivats fins que els actualitzis: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} ja està disponible. {{count}} connectors romandran desactivats fins que els actualitzis: {{names}}.",
+        "needs": "{{name}} (requereix Mrfqy Terminal {{range}})"
       },
       "version": "Versió",
       "versionPickHint": "Instal·la una versió anterior en lloc de la més recent. Es mantindrà en aquesta versió fins que la desfixis.",
@@ -1628,10 +1628,10 @@
         "security": "Seguretat"
       },
       "installedBadge": "Instal·lat",
-      "incompatible": "Requereix una versió més recent de Termix",
+      "incompatible": "Requereix una versió més recent de Mrfqy Terminal",
       "features": "Funcionalitats",
       "whatItCanDo": "Què pot fer",
-      "addsToTermix": "Afegeix a Termix",
+      "addsToTermix": "Afegeix a Mrfqy Terminal",
       "addsToTermixHint": "Si desinstal·les el complement, totes aquestes funcionalitats desapareixeran.",
       "noServerAccess": "Sense accés als teus servidors",
       "searchInstalled": "Cercar entre els instal·lats",
@@ -1649,12 +1649,12 @@
         "hostYourOwn": "Allotja el teu propi registre",
         "add": "Afegeix un registre",
         "addTitle": "Afegeix un registre",
-        "addHint": "Enganxa l'enllaç a l'index.json del registre. Termix el llegeix i mostra la clau amb la qual signa els complements. Només afegeixis registres de persones de confiança.",
+        "addHint": "Enganxa l'enllaç a l'index.json del registre. Mrfqy Terminal el llegeix i mostra la clau amb la qual signa els complements. Només afegeixis registres de persones de confiança.",
         "urlLabel": "URL de l'índex",
         "check": "Comprova",
         "addConfirm": "Confia i afegeix",
         "added": "S'ha afegit {{name}}",
-        "customWarning": "Els complements d'aquest registre no són revisats per l'equip de Termix. Només el propietari del registre decideix què hi ha. Cada descàrrega ha d'estar signada amb la clau anterior.",
+        "customWarning": "Els complements d'aquest registre no són revisats per l'equip de Mrfqy Terminal. Només el propietari del registre decideix què hi ha. Cada descàrrega ha d'estar signada amb la clau anterior.",
         "keyFingerprint": "Clau {{keyId}}",
         "pluginCount_one": "{{count}} complement",
         "pluginCount_many": "{{count}} complements",
@@ -1664,12 +1664,12 @@
         "alwaysOn": "Sempre activat",
         "communityHint": "Complements fets per altres persones. Cada versió és revisada per una persona i per comprovacions automatitzades abans de ser publicada.",
         "communityConfirmTitle": "Vols activar els complements de la comunitat?",
-        "communityConfirmBody": "Els complements de la comunitat són fets per altres persones, no per l'equip de Termix. Cada versió és revisada per una persona i per comprovacions automatitzades abans de ser publicada, però encara poden passar errors. Només instal·lis complements de confiança i comprova què demana cadascun.",
+        "communityConfirmBody": "Els complements de la comunitat són fets per altres persones, no per l'equip de Mrfqy Terminal. Cada versió és revisada per una persona i per comprovacions automatitzades abans de ser publicada, però encara poden passar errors. Només instal·lis complements de confiança i comprova què demana cadascun.",
         "communityConfirm": "Activa",
         "communityBadge": "Comunitat",
         "communityBadgeHint": "Del registre de la comunitat. Fet per altres persones i revisat abans de ser publicat.",
         "customBadge": "Personalitzat",
-        "customBadgeHint": "De {{name}}, un registre afegit per un administrador. No revisat per l'equip de Termix.",
+        "customBadgeHint": "De {{name}}, un registre afegit per un administrador. No revisat per l'equip de Mrfqy Terminal.",
         "remove": "Eliminar",
         "removeTitle": "Vols eliminar {{name}}?",
         "removeBody": "Els seus connectors ja no es mostraran a Explorar. Ho pots tornar a afegir més endavant.",
@@ -1682,9 +1682,9 @@
         "allRegistries": "Tots els registres",
         "browseHint": "Activa els connectors de la comunitat o afegeix el teu propi registre a la pestanya Registres.",
         "looksName": "Disseny i temes de la comunitat",
-        "looksHint": "Permet que els dissenys i temes que no són de Termix s'executin fora del sandbox, com els oficials. Un disseny dibuixa tota l'aplicació, per la qual cosa pot veure i fer tot el que puguis fer tu. Instal·la només els que confiïs. Recarrega la pàgina després de canviar això.",
+        "looksHint": "Permet que els dissenys i temes que no són de Mrfqy Terminal s'executin fora del sandbox, com els oficials. Un disseny dibuixa tota l'aplicació, per la qual cosa pot veure i fer tot el que puguis fer tu. Instal·la només els que confiïs. Recarrega la pàgina després de canviar això.",
         "looksConfirmTitle": "Permetre que els dissenys de la comunitat s'executin fora del sandbox?",
-        "looksConfirmBody": "Un disseny o tema de la comunitat s'executarà a la pàgina amb accés complet a Termix com a l'usuari que ha iniciat sessió. Això pot ser arriscat. Activa-ho només si confiïs en els dissenys i temes que instal·lis.",
+        "looksConfirmBody": "Un disseny o tema de la comunitat s'executarà a la pàgina amb accés complet a Mrfqy Terminal com a l'usuari que ha iniciat sessió. Això pot ser arriscat. Activa-ho només si confiïs en els dissenys i temes que instal·lis.",
         "looksConfirm": "Activar",
         "looksSaved": "Desat. Recarrega la pàgina per aplicar-ho."
       },
@@ -1712,7 +1712,7 @@
         "downloadsHint": "Quant de temps s'ha descarregat una versió. Això no és el nombre d'instal·lacions."
       },
       "unverified": "No verificat",
-      "unverifiedHint": "Instal·lat des d'un fitxer. Termix no l'ha verificat ni signat.",
+      "unverifiedHint": "Instal·lat des d'un fitxer. Mrfqy Terminal no l'ha verificat ni signat.",
       "reportIssue": "Informar d'un problema",
       "reportTo": "Informar a {{author}}",
       "requestFeature": "Sol·licitar una funcionalitat",
@@ -1768,17 +1768,17 @@
         "perPage": "{{count}} per pàgina",
         "perPageLabel": "Complements per pàgina"
       },
-      "showUnsupportedHint": "Aquests es llisten, però encara no hi ha cap versió que s'executi en aquesta versió. Actualitza Termix per instal·lar-los.",
-      "unsupported": "Cal una versió més recent de Termix",
-      "unsupportedHint": "Cap versió d'aquest complement s'executa en aquesta versió de Termix. Actualitza Termix per instal·lar-lo.",
-      "needsTermix": "Cal Termix {{range}}",
+      "showUnsupportedHint": "Aquests es llisten, però encara no hi ha cap versió que s'executi en aquesta versió. Actualitza Mrfqy Terminal per instal·lar-los.",
+      "unsupported": "Cal una versió més recent de Mrfqy Terminal",
+      "unsupportedHint": "Cap versió d'aquest complement s'executa en aquesta versió de Mrfqy Terminal. Actualitza Mrfqy Terminal per instal·lar-lo.",
+      "needsTermix": "Cal Mrfqy Terminal {{range}}",
       "showUnsupported": "Mostrar els no compatibles ({{count}})",
       "showMore": "Mostrar {{count}} més ({{total}} restants)",
       "memory": {
         "summary": "Memòria: {{total}} de {{limit}} | connectors {{plugins}} | {{running}} en execució",
         "summaryContainer": "Memòria: {{total}} de {{limit}} | RSS del complement {{plugins}}, memòria compartida comptada en cadascun | {{running}} en execució",
         "lowTitle": "Aquest servidor té poca memòria",
-        "lowBody": "Termix i els seus connectors utilitzen {{total}} de {{limit}}. Afegeix més memòria al servidor o desactiva els connectors que no facis servir.",
+        "lowBody": "Mrfqy Terminal i els seus connectors utilitzen {{total}} de {{limit}}. Afegeix més memòria al servidor o desactiva els connectors que no facis servir.",
         "idle": "Inactiu",
         "idleHint": "No s'està executant ara. S'inicia quan alguna cosa el necessita.",
         "keptOn": "Romàn en execució: {{reason}}",
@@ -1788,10 +1788,10 @@
     "firstLoad": {
       "title": "Preparant els connectors",
       "progress": "{{done}} de {{total}}",
-      "hint": "Els complements s'estan iniciant per primera vegada. Després d'això, Termix s'obrirà immediatament.",
+      "hint": "Els complements s'estan iniciant per primera vegada. Després d'això, Mrfqy Terminal s'obrirà immediatament.",
       "skip": "Continua"
     },
-    "framesBlocked": "Els complements no poden carregar els seus fitxers. És probable que un proxy d'inici de sessió davant de Termix els estigui bloquejant.",
+    "framesBlocked": "Els complements no poden carregar els seus fitxers. És probable que un proxy d'inici de sessió davant de Mrfqy Terminal els estigui bloquejant.",
     "framesBlockedHelp": "Com solucionar-ho",
     "framesFailed_one": "{{names}} no s'ha pogut carregar, per la qual cosa les seves parts estan ocultes",
     "framesFailed_many": "{{count}} complements no s'han pogut carregar, per la qual cosa les seves parts estan ocultes: {{names}}",
@@ -1911,7 +1911,7 @@
     "troubleSigningIn": "Problemes per iniciar sessió? Genera un informe de diagnòstic",
     "reportTab": "Informe",
     "logsTab": "Registres del servidor",
-    "intro": "Això genera un sol fitxer amb tot el que Termix necessita per trobar un problema: errors, registres, estats dels plugins i com arriben les sol·licituds al servidor. Descarrega'l i adjunta'l a un problema de GitHub o envia'l per Discord.",
+    "intro": "Això genera un sol fitxer amb tot el que Mrfqy Terminal necessita per trobar un problema: errors, registres, estats dels plugins i com arriben les sol·licituds al servidor. Descarrega'l i adjunta'l a un problema de GitHub o envia'l per Discord.",
     "notAdmin": "Els registres del servidor i els detalls del servidor requereixen un administrador. Demana al teu administrador que generi també un informe si el problema és al servidor.",
     "signedOut": "No has iniciat sessió, per tant, només s'inclou la part del navegador.",
     "whatHappened": "Què ha passat",
@@ -1969,8 +1969,8 @@
       "plugins": "Versions i estats al servidor i al navegador",
       "sections": "Detalls addicionals que afegeixen els connectors en execució",
       "logs": "Registre del servidor des de l'inici i les línies recents",
-      "request": "Noms de capçaleres que mostren un proxy davant de Termix",
-      "probes": "Proves que Termix i els fitxers dels connectors es carreguen",
+      "request": "Noms de capçaleres que mostren un proxy davant de Mrfqy Terminal",
+      "probes": "Proves que Mrfqy Terminal i els fitxers dels connectors es carreguen",
       "errors": "Errors no capturats i càrregues bloquejades",
       "console": "Línies recents de la consola de la pàgina i dels connectors",
       "network": "Sol·licituds recents i el seu estat",

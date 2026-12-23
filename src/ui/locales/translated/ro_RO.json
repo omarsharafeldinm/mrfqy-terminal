@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Pasul {{current}} din {{total}}",
-    "stageLabel": "Configurare Termix",
+    "stageLabel": "Configurare Mrfqy Terminal",
     "setupHeading": "Configurează spațiul de lucru",
     "partialHeading": "Câteva lucruri noi de configurat",
     "signOut": "Deconectare",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Activat",
     "pluginsChoice_disabled": "Dezactivat",
     "pluginsChoice_remove": "Elimină",
-    "pluginsConsentTitle": "Ajută la îmbunătățirea Termix",
+    "pluginsConsentTitle": "Ajută la îmbunătățirea Mrfqy Terminal",
     "pluginsConsentNote": "Poți dezactiva această opțiune oricând din fila Plugin-uri.",
     "pluginsApplying": "Se aplică alegerile tale",
     "pluginsSomeFailed": "Unele plugin-uri nu au putut fi modificate. Le poți repara mai târziu din fila Plugin-uri. Apasă Înainte pentru a continua.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Poți schimba structura oricând în Setări, sub Aspect. Mai multe structuri pot fi instalate ulterior din fila Plugin-uri."
   },
   "desktopTray": {
-    "noticeTitle": "Termix rulează încă",
-    "noticeBody": "Închiderea ferestrei păstrează Termix activ în zona de notificări. Pentru a ieși, deschideți meniul din pictograma din zona de notificări și selectați Ieșire. Puteți dezactiva această opțiune în Setări."
+    "noticeTitle": "Mrfqy Terminal rulează încă",
+    "noticeBody": "Închiderea ferestrei păstrează Mrfqy Terminal activ în zona de notificări. Pentru a ieși, deschideți meniul din pictograma din zona de notificări și selectați Ieșire. Puteți dezactiva această opțiune în Setări."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automat",
@@ -244,15 +244,15 @@
     "neverBody": "Nu verifica actualizările. Îți poți verifica manual în Setări.",
     "onboardingTitle": "Actualizări aplicație",
     "onboardingBody": "Aplicația desktop se poate actualiza acum singură. Alege cum vrei să primești versiunile noi. Poți modifica această setare ulterior în Setări, Actualizări.",
-    "onboardingManual": "Această copie a aplicației a fost instalată într-un mod care nu permite actualizarea automată, așa că Termix îți va anunța când apare o versiune nouă, cu un link pentru descărcare.",
+    "onboardingManual": "Această copie a aplicației a fost instalată într-un mod care nu permite actualizarea automată, așa că Mrfqy Terminal îți va anunța când apare o versiune nouă, cu un link pentru descărcare.",
     "download": "Descarcă",
     "restart": "Repornire acum",
     "later": "Mai târziu",
-    "available": "Termix {{version}} este disponibil",
+    "available": "Mrfqy Terminal {{version}} este disponibil",
     "manualHint": "Descarcă-l de pe pagina de lansare și instalează-l peste cel actual.",
-    "ready": "Termix {{version}} este gata de instalare",
-    "readyHint": "Se instalează data viitoare când Termix se repornește.",
-    "downloading": "Se descarcă Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} este gata de instalare",
+    "readyHint": "Se instalează data viitoare când Mrfqy Terminal se repornește.",
+    "downloading": "Se descarcă Mrfqy Terminal {{version}}",
     "downloadProgress": "Progres descărcare",
     "downloadedOf": "{{done}} din {{total}}",
     "speed": "{{speed}}/s",
@@ -415,7 +415,7 @@
     "sshPort": "Port SSH",
     "authMethod": "Metodă de autentificare",
     "authenticationMethod": "Metodă de autentificare",
-    "authenticationMethodDesc": "Selectează metoda pe care Termix o va folosi pentru autentificarea acestei conexiuni SSH. Celelalte metode nu sunt încercate automat.",
+    "authenticationMethodDesc": "Selectează metoda pe care Mrfqy Terminal o va folosi pentru autentificarea acestei conexiuni SSH. Celelalte metode nu sunt încercate automat.",
     "storedCredential": "Credențial stocată",
     "selectACredential": "Selectează o credențială...",
     "keyTypeLabel": "Tip cheie",
@@ -431,7 +431,7 @@
     "replaceKey": "Înlocuiește cheia",
     "docsLink": "Vezi documentația",
     "agentLabel": "Agent SSH",
-    "agentDesc": "Autentifică folosind un agent SSH care rulează pe serverul Termix (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agentul trebuie să ruleze pe mașina unde este găzduit Termix.",
+    "agentDesc": "Autentifică folosind un agent SSH care rulează pe serverul Mrfqy Terminal (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agentul trebuie să ruleze pe mașina unde este găzduit Mrfqy Terminal.",
     "agentAuthenticationDesc": "Folosește cheile dintr-un agent SSH pentru a autentifica această conexiune. Lasă calea socketului goală pentru a folosi SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Calea socketului agentului",
     "agentSocketPathPlaceholder": "Lasă gol pentru a folosi SSH_AUTH_SOCK",
@@ -842,8 +842,8 @@
     "arrangeUnlockedSwitchedToManual": "Comutat la sortare manuală pentru ca ordinea ta să fie păstrată",
     "dragToRearrange": "Trage pentru a rearanja",
     "arrangeUnlocked": "Deblochează tragerea pentru rearanjare",
-    "webUiBindHostUnreachable": "Browserul tău nu poate ajunge la 127.0.0.1 pe mașina care rulează Termix, așa că acest endpoint nu se va încărca. Folosește o adresă la care răspunde mașina, cum ar fi 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Din acest browser, forward-ul ar fi accesat la același nume de gazdă de unde este servit Termix, așa că serviciul tunelat ar primi sesiunea ta Termix. Cookie-urile ignoră portul. Acest endpoint va refuza să se deschidă aici; funcționează din aplicația desktop Termix sau când Termix este deschis la localhost.",
+    "webUiBindHostUnreachable": "Browserul tău nu poate ajunge la 127.0.0.1 pe mașina care rulează Mrfqy Terminal, așa că acest endpoint nu se va încărca. Folosește o adresă la care răspunde mașina, cum ar fi 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Din acest browser, forward-ul ar fi accesat la același nume de gazdă de unde este servit Mrfqy Terminal, așa că serviciul tunelat ar primi sesiunea ta Mrfqy Terminal. Cookie-urile ignoră portul. Acest endpoint va refuza să se deschidă aici; funcționează din aplicația desktop Mrfqy Terminal sau când Mrfqy Terminal este deschis la localhost.",
     "webUiErrorLabelRequired": "Endpoint-ul {{row}} are nevoie de o etichetă.",
     "webUiErrorLabelDuplicate": "Fiecare endpoint are nevoie de un nume diferit.",
     "webUiErrorPortRange": "Endpoint-ul {{row}} are nevoie de un port între 1 și 65535.",
@@ -869,7 +869,7 @@
     "speedSearchList": "Lista de gazde. Tastează sau apasă / pentru căutare.",
     "openFromLink": {
       "title": "Deschid {{name}}?",
-      "description": "Un link a cerut Termix să se conecteze la acest gazdă.",
+      "description": "Un link a cerut Mrfqy Terminal să se conecteze la acest gazdă.",
       "confirm": "Conectare"
     }
   },
@@ -1013,8 +1013,8 @@
     "retrySecondFactorUI": "Reîncarcă metodele de verificare",
     "localDesktopSignedOut": "Sesiunea desktop locală s-a deconectat",
     "localDesktopUnavailable": "Sesiunea desktop locală nu este disponibilă",
-    "localDesktopSignedOutDesc": "V-ați deconectat de la sesiunea desktop locală. Continuați local pentru a utiliza din nou serverul Termix integrat al acestui dispozitiv.",
-    "localDesktopUnavailableDesc": "Termix nu a putut porni o sesiune desktop locală. Încercați din nou în loc să înregistrați un cont nou.",
+    "localDesktopSignedOutDesc": "V-ați deconectat de la sesiunea desktop locală. Continuați local pentru a utiliza din nou serverul Mrfqy Terminal integrat al acestui dispozitiv.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal nu a putut porni o sesiune desktop locală. Încercați din nou în loc să înregistrați un cont nou.",
     "continueLocalDesktop": "Continuă cu desktopul local",
     "retryLocalDesktop": "Reîncearcă sesiunea desktop locală"
   },
@@ -1033,8 +1033,8 @@
     "acceptNewKey": "Acceptă cheia nouă și continuă"
   },
   "errors": {
-    "databaseConnection": "Serverul Termix nu răspunde",
-    "embeddedServerFailed": "Serverul local Termix nu a putut fi pornit",
+    "databaseConnection": "Serverul Mrfqy Terminal nu răspunde",
+    "embeddedServerFailed": "Serverul local Mrfqy Terminal nu a putut fi pornit",
     "unknownError": "Eroare necunoscută",
     "syncedHostMissing": "Gazda sincronizată nu există pe serverul legat",
     "linkedServerUnreachable": "Serverul legat nu este accesibil",
@@ -1058,14 +1058,14 @@
     "sessionExpiredLogin": "Sesiunea a expirat. Vă rugăm să vă autentificați din nou."
   },
   "messages": {
-    "registrationDisabled": "Nu aveți încă un cont Termix. Cereți unui administrator să activeze opțiunea „Auto-create external accounts” (Creare automată conturi externe).",
+    "registrationDisabled": "Nu aveți încă un cont Mrfqy Terminal. Cereți unui administrator să activeze opțiunea „Auto-create external accounts” (Creare automată conturi externe).",
     "userNotAllowed": "Contul dvs. nu este autorizat pentru înregistrare. Vă rugăm să contactați un administrator.",
     "databaseConnectionFailed": "Este posibil să se mai inițializeze sau să fi oprit. Această pagină continuă să încerce și va reveni automat când serverul va fi din nou disponibil.",
-    "embeddedServerPortInUse": "Portul {{port}} este deja utilizat de un alt program. De obicei, acesta este un container Docker Termix sau un proces Termix rămas dintr-o sesiune anterioară. Închideți-l, apoi reporniți Termix.",
-    "embeddedServerPortInUseUnknownPort": "Unul dintre porturile de care are nevoie Termix este deja utilizat de un alt program. Închideți aplicația care îl utilizează, apoi reporniți Termix.",
-    "embeddedServerOldDatabase": "Datele locale sunt din Termix 2.8 sau o versiune anterioară și trebuie să treacă mai întâi prin versiunea 2.9. Instalați Termix 2.9.1, deschideți-l o dată pentru a vă muta datele, apoi actualizați din nou la această versiune.",
-    "embeddedServerCrashed": "Serverul local s-a oprit neașteptat. Repornește Termix. Dacă se întâmplă din nou, liniile de mai jos și folderul de jurnale arată cauza.",
-    "embeddedServerNativeModule": "O parte din Termix nu corespunde acestei versiuni a aplicației. Acest lucru se întâmplă când o aplicație portabilă nouă este extrasă peste una veche. Reinstalează Termix sau extrage aplicația portabilă într-un folder gol.",
+    "embeddedServerPortInUse": "Portul {{port}} este deja utilizat de un alt program. De obicei, acesta este un container Docker Mrfqy Terminal sau un proces Mrfqy Terminal rămas dintr-o sesiune anterioară. Închideți-l, apoi reporniți Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Unul dintre porturile de care are nevoie Mrfqy Terminal este deja utilizat de un alt program. Închideți aplicația care îl utilizează, apoi reporniți Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Datele locale sunt din Mrfqy Terminal 2.8 sau o versiune anterioară și trebuie să treacă mai întâi prin versiunea 2.9. Instalați Mrfqy Terminal 2.9.1, deschideți-l o dată pentru a vă muta datele, apoi actualizați din nou la această versiune.",
+    "embeddedServerCrashed": "Serverul local s-a oprit neașteptat. Repornește Mrfqy Terminal. Dacă se întâmplă din nou, liniile de mai jos și folderul de jurnale arată cauza.",
+    "embeddedServerNativeModule": "O parte din Mrfqy Terminal nu corespunde acestei versiuni a aplicației. Acest lucru se întâmplă când o aplicație portabilă nouă este extrasă peste una veche. Reinstalează Mrfqy Terminal sau extrage aplicația portabilă într-un folder gol.",
     "embeddedServerLastLines": "Ultimele linii de la serverul local",
     "embeddedServerOpenLogFolder": "Deschide folderul de jurnale",
     "resetCodeSent": "Codul de resetare a fost trimis în jurnalul Docker",
@@ -1196,7 +1196,7 @@
         "missing": "Niciun plugin instalat nu oferă acest aspect.",
         "disabled": "Plugin-ul care oferă acest aspect este dezactivat.",
         "blocked": "Plugin-ul care oferă acest aspect așteaptă ceva de care are nevoie.",
-        "incompatible": "Plugin-ul care oferă acest aspect nu funcționează cu această versiune de Termix.",
+        "incompatible": "Plugin-ul care oferă acest aspect nu funcționează cu această versiune de Mrfqy Terminal.",
         "failed": "Aspectul nu a putut fi pornit.",
         "crashed": "Aspectul a eșuat de două ori în timpul randării aplicației."
       },
@@ -1217,7 +1217,7 @@
       },
       "process:spawn": {
         "title": "Execută programe pe acest dispozitiv",
-        "consequence": "Programele rulează pe serverul Termix însuși, nu pe host-urile tale."
+        "consequence": "Programele rulează pe serverul Mrfqy Terminal însuși, nu pe host-urile tale."
       },
       "users:write": {
         "title": "Creează și modifică conturi de utilizator",
@@ -1241,11 +1241,11 @@
       },
       "system:tls": {
         "title": "Gestionează certificatele",
-        "consequence": "Poate înlocui certificatul pe care Termix îl servește prin HTTPS și poate răspunde la verificările de domeniu de la autoritățile de certificare."
+        "consequence": "Poate înlocui certificatul pe care Mrfqy Terminal îl servește prin HTTPS și poate răspunde la verificările de domeniu de la autoritățile de certificare."
       },
       "device:serial": {
         "title": "Accesează dispozitivele seriale și USB",
-        "consequence": "Poate deschide un port serial fizic pe mașina care rulează Termix."
+        "consequence": "Poate deschide un port serial fizic pe mașina care rulează Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Exportă gazdele cu secretele lor",
@@ -1269,11 +1269,11 @@
       },
       "network:sockets": {
         "title": "Deschide conexiuni de rețea proprii",
-        "consequence": "Poate asculta pe porturi și se poate conecta direct la orice adresă, fără ca Termix să verifice fiecare conexiune."
+        "consequence": "Poate asculta pe porturi și se poate conecta direct la orice adresă, fără ca Mrfqy Terminal să verifice fiecare conexiune."
       },
       "network:serve": {
         "title": "Acceptă conexiuni",
-        "consequence": "Deschide un port pe serverul Termix."
+        "consequence": "Deschide un port pe serverul Mrfqy Terminal."
       },
       "network:broadcast": {
         "title": "Trimite broadcast-uri de rețea",
@@ -1333,11 +1333,11 @@
       },
       "desktop:window": {
         "title": "Deschide ferestre desktop",
-        "consequence": "Doar în aplicația desktop Termix."
+        "consequence": "Doar în aplicația desktop Mrfqy Terminal."
       },
       "desktop:local": {
         "title": "Folosește acest calculator",
-        "consequence": "Poate citi și modifica fișiere, rula un shell și deschide porturi locale pe acest calculator. Doar în aplicația desktop Termix."
+        "consequence": "Poate citi și modifica fișiere, rula un shell și deschide porturi locale pe acest calculator. Doar în aplicația desktop Mrfqy Terminal."
       },
       "users:impersonate": {
         "title": "Acționează în numele altor utilizatori",
@@ -1365,14 +1365,14 @@
       },
       "secrets:own": {
         "title": "Să își stocheze propriile secrete",
-        "consequence": "Criptate de Termix. Pluginul nu deține niciodată cheia."
+        "consequence": "Criptate de Mrfqy Terminal. Pluginul nu deține niciodată cheia."
       },
       "config:secrets": {
         "title": "Citește secretele deținute de server",
-        "consequence": "Variabile de mediu și fișiere de pe server, cu excepția cheilor proprii ale Termix."
+        "consequence": "Variabile de mediu și fișiere de pe server, cu excepția cheilor proprii ale Mrfqy Terminal."
       },
       "settings:read-core": {
-        "title": "Să citească setările Termix",
+        "title": "Să citească setările Mrfqy Terminal",
         "consequence": "Setări ale serverului, nu ale gazdelor sau a acreditărilor tale."
       },
       "plugins:read": {
@@ -1496,7 +1496,7 @@
         "minor": "Adaugă propriile ecrane și stochează propriile date, separate de cele ale altor plugin-uri.",
         "none": "Nu solicită acces special.",
         "uploadTitle": "Instalează {{name}} dintr-un fișier",
-        "uploadWarning": "Acest fișier nu a fost verificat sau semnat de registrul Termix. Instalează-l doar dacă l-ai creat tu însuți sau dacă ai încredere în persoana care l-a creat."
+        "uploadWarning": "Acest fișier nu a fost verificat sau semnat de registrul Mrfqy Terminal. Instalează-l doar dacă l-ai creat tu însuți sau dacă ai încredere în persoana care l-a creat."
       },
       "confirm": {
         "uninstallTitle": "Dezinstalezi {{name}}?",
@@ -1585,10 +1585,10 @@
       "pinHint": "Păstrează {{version}} și ignoră toate actualizările până dezactivezi această opțiune.",
       "pinnedTo": "Fixat la {{version}}",
       "legacy": {
-        "notice_one": "1 plugin a fost creat pentru o versiune mai veche de Termix și rămâne oprit până este actualizat: {{names}}.",
-        "notice_few": "{{count}} pluginuri au fost create pentru o versiune mai veche de Termix și rămân oprite până sunt actualizate: {{names}}.",
-        "notice_other": "{{count}} pluginuri au fost create pentru o versiune mai veche de Termix și rămân oprite până sunt actualizate: {{names}}.",
-        "why": "Au fost create pentru API-ul de pluginuri v1, care rula în interiorul serverului. Termix rulează acum fiecare plugin într-un proces separat, așa că fiecare are nevoie de o versiune creată pentru API-ul de pluginuri v2. Actualizează cele oficiale aici și cere autorului unui plugin comunitar o versiune compatibilă.",
+        "notice_one": "1 plugin a fost creat pentru o versiune mai veche de Mrfqy Terminal și rămâne oprit până este actualizat: {{names}}.",
+        "notice_few": "{{count}} pluginuri au fost create pentru o versiune mai veche de Mrfqy Terminal și rămân oprite până sunt actualizate: {{names}}.",
+        "notice_other": "{{count}} pluginuri au fost create pentru o versiune mai veche de Mrfqy Terminal și rămân oprite până sunt actualizate: {{names}}.",
+        "why": "Au fost create pentru API-ul de pluginuri v1, care rula în interiorul serverului. Mrfqy Terminal rulează acum fiecare plugin într-un proces separat, așa că fiecare are nevoie de o versiune creată pentru API-ul de pluginuri v2. Actualizează cele oficiale aici și cere autorului unui plugin comunitar o versiune compatibilă.",
         "guide": "Cum se migrează pluginurile la API v2",
         "update_one": "Actualizează-l acum",
         "update_few": "Actualizează toate cele {{count}} acum",
@@ -1596,15 +1596,15 @@
       },
       "provenance": {
         "verified": "Construcție verificată",
-        "verifiedHint": "Proveniența construcției a fost semnată de fluxul de lansare al registrului Termix și se potrivește cu acest fișier. Deschide construcția.",
+        "verifiedHint": "Proveniența construcției a fost semnată de fluxul de lansare al registrului Mrfqy Terminal și se potrivește cu acest fișier. Deschide construcția.",
         "unchecked": "Construcție neverificată",
         "uncheckedHint": "Proveniența construcției nu a putut fi verificată la descărcare. Semnătura din registru a fost verificată."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} este disponibil. 1 plugin va rămâne oprit până îl actualizezi: {{names}}.",
-        "notice_few": "Termix {{version}} este disponibil. {{count}} pluginuri vor rămâne oprite până le actualizezi: {{names}}.",
-        "notice_other": "Termix {{version}} este disponibil. {{count}} pluginuri vor rămâne oprite până le actualizezi: {{names}}.",
-        "needs": "{{name}} (necesită Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} este disponibil. 1 plugin va rămâne oprit până îl actualizezi: {{names}}.",
+        "notice_few": "Mrfqy Terminal {{version}} este disponibil. {{count}} pluginuri vor rămâne oprite până le actualizezi: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} este disponibil. {{count}} pluginuri vor rămâne oprite până le actualizezi: {{names}}.",
+        "needs": "{{name}} (necesită Mrfqy Terminal {{range}})"
       },
       "version": "Versiune",
       "versionPickHint": "Instalează o versiune anterioară în loc de cea mai recentă. Va rămâne la această versiune până o deblochezi.",
@@ -1628,10 +1628,10 @@
         "security": "Securitate"
       },
       "installedBadge": "Instalat",
-      "incompatible": "Necesită o versiune mai nouă de Termix",
+      "incompatible": "Necesită o versiune mai nouă de Mrfqy Terminal",
       "features": "Funcționalități",
       "whatItCanDo": "Ce poate face",
-      "addsToTermix": "Adaugă în Termix",
+      "addsToTermix": "Adaugă în Mrfqy Terminal",
       "addsToTermixHint": "Dezinstalarea va elimina toate acestea.",
       "noServerAccess": "Fără acces la serverele tale",
       "searchInstalled": "Caută în instalate",
@@ -1649,12 +1649,12 @@
         "hostYourOwn": "Găzduiește-ți propriul registru",
         "add": "Adaugă registru",
         "addTitle": "Adaugă un registru",
-        "addHint": "Lipește link-ul către index.json al registrului. Termix îl citește și afișează cheia cu care semnează pluginurile. Adaugă doar registre de la surse de încredere.",
+        "addHint": "Lipește link-ul către index.json al registrului. Mrfqy Terminal îl citește și afișează cheia cu care semnează pluginurile. Adaugă doar registre de la surse de încredere.",
         "urlLabel": "URL index",
         "check": "Verifică",
         "addConfirm": "Aprobă și adaugă",
         "added": "Adăugat {{name}}",
-        "customWarning": "Pluginurile din acest registru nu sunt verificate de echipa Termix. Doar proprietarul registrului decide ce conține. Fiecare descărcare trebuie semnată cu cheia de mai sus.",
+        "customWarning": "Pluginurile din acest registru nu sunt verificate de echipa Mrfqy Terminal. Doar proprietarul registrului decide ce conține. Fiecare descărcare trebuie semnată cu cheia de mai sus.",
         "keyFingerprint": "Cheia {{keyId}}",
         "pluginCount_one": "{{count}} plugin",
         "pluginCount_few": "{{count}} pluginuri",
@@ -1664,12 +1664,12 @@
         "alwaysOn": "Mereu activat",
         "communityHint": "Pluginuri create de alte persoane. Fiecare versiune este verificată de o persoană și prin verificări automate înainte de a fi listată.",
         "communityConfirmTitle": "Activezi pluginurile comunității?",
-        "communityConfirmBody": "Pluginurile comunității sunt create de alte persoane, nu de echipa Termix. Fiecare versiune este verificată de o persoană și prin verificări automate înainte de a fi listată, dar pot trece totuși erori. Instalează doar pluginuri de care ai încredere și verifică ce solicită fiecare.",
+        "communityConfirmBody": "Pluginurile comunității sunt create de alte persoane, nu de echipa Mrfqy Terminal. Fiecare versiune este verificată de o persoană și prin verificări automate înainte de a fi listată, dar pot trece totuși erori. Instalează doar pluginuri de care ai încredere și verifică ce solicită fiecare.",
         "communityConfirm": "Activează",
         "communityBadge": "Comunitate",
         "communityBadgeHint": "Din registrul comunității. Creat de alte persoane și verificat înainte de listare.",
         "customBadge": "Personalizat",
-        "customBadgeHint": "Din {{name}}, un registru adăugat de un administrator. Nu este verificat de echipa Termix.",
+        "customBadgeHint": "Din {{name}}, un registru adăugat de un administrator. Nu este verificat de echipa Mrfqy Terminal.",
         "remove": "Elimină",
         "removeTitle": "Elimină {{name}}?",
         "removeBody": "Plugin-urile sale nu vor mai apărea în secțiunea Browse. Le poți adăuga din nou mai târziu.",
@@ -1682,9 +1682,9 @@
         "allRegistries": "Toate registrele",
         "browseHint": "Activează plugin-urile comunitare sau adaugă propriul registru în fila Registries.",
         "looksName": "Aspecte și teme comunitare",
-        "looksHint": "Permite aspectelor și temelor care nu sunt de la Termix să ruleze în afara sandbox-ului, ca cele oficiale. Un aspect desenează întreaga aplicație, așa că poate vedea și face orice poți face tu. Instalează doar cele în care ai încredere. Reîncarcă pagina după ce modifici această setare.",
+        "looksHint": "Permite aspectelor și temelor care nu sunt de la Mrfqy Terminal să ruleze în afara sandbox-ului, ca cele oficiale. Un aspect desenează întreaga aplicație, așa că poate vedea și face orice poți face tu. Instalează doar cele în care ai încredere. Reîncarcă pagina după ce modifici această setare.",
         "looksConfirmTitle": "Permiți aspectelor comunitare să ruleze în afara sandbox-ului?",
-        "looksConfirmBody": "Un aspect sau temă comunitară va rula în pagină cu acces complet la Termix ca persoana conectată. Acest lucru poate fi riscant. Activează această opțiune doar dacă ai încredere în aspectele și temele pe care le instalezi.",
+        "looksConfirmBody": "Un aspect sau temă comunitară va rula în pagină cu acces complet la Mrfqy Terminal ca persoana conectată. Acest lucru poate fi riscant. Activează această opțiune doar dacă ai încredere în aspectele și temele pe care le instalezi.",
         "looksConfirm": "Activează",
         "looksSaved": "Salvat. Reîncarcă pagina pentru a aplica modificările."
       },
@@ -1712,7 +1712,7 @@
         "downloadsHint": "De câte ori a fost descărcată o versiune. Acesta nu este numărul de instalări."
       },
       "unverified": "Nevalidat",
-      "unverifiedHint": "Instalat dintr-un fișier. Termix nu l-a verificat sau semnat.",
+      "unverifiedHint": "Instalat dintr-un fișier. Mrfqy Terminal nu l-a verificat sau semnat.",
       "reportIssue": "Semnalează o problemă",
       "reportTo": "Semnalează către {{author}}",
       "requestFeature": "Solicită o funcționalitate",
@@ -1768,17 +1768,17 @@
         "perPage": "{{count}} per pagină",
         "perPageLabel": "Pluginuri per pagină"
       },
-      "showUnsupportedHint": "Acestea sunt listate, dar nicio versiune nu rulează încă pe această versiune. Actualizează Termix pentru a le instala.",
-      "unsupported": "Necesită o versiune mai nouă de Termix",
-      "unsupportedHint": "Nicio versiune a acestui plugin nu rulează pe această versiune de Termix. Actualizează Termix pentru a-l instala.",
-      "needsTermix": "Necesită Termix {{range}}",
+      "showUnsupportedHint": "Acestea sunt listate, dar nicio versiune nu rulează încă pe această versiune. Actualizează Mrfqy Terminal pentru a le instala.",
+      "unsupported": "Necesită o versiune mai nouă de Mrfqy Terminal",
+      "unsupportedHint": "Nicio versiune a acestui plugin nu rulează pe această versiune de Mrfqy Terminal. Actualizează Mrfqy Terminal pentru a-l instala.",
+      "needsTermix": "Necesită Mrfqy Terminal {{range}}",
       "showUnsupported": "Afișează nesuportate ({{count}})",
       "showMore": "Afișează încă {{count}} (mai rămân {{total}})",
       "memory": {
         "summary": "Memorie: {{total}} din {{limit}} | pluginuri {{plugins}} | {{running}} active",
         "summaryContainer": "Memorie: {{total}} din {{limit}} | RSS plugin {{plugins}}, memoria partajată este calculată pentru fiecare | {{running}} în execuție",
         "lowTitle": "Acest server are memorie insuficientă",
-        "lowBody": "Termix și pluginurile sale folosesc {{total}} din {{limit}}. Adaugă mai multă memorie serverului sau dezactivează pluginurile pe care nu le folosești.",
+        "lowBody": "Mrfqy Terminal și pluginurile sale folosesc {{total}} din {{limit}}. Adaugă mai multă memorie serverului sau dezactivează pluginurile pe care nu le folosești.",
         "idle": "Inactiv",
         "idleHint": "Nu rulează acum. Se pornește când este necesar.",
         "keptOn": "Rămâne activ: {{reason}}",
@@ -1788,10 +1788,10 @@
     "firstLoad": {
       "title": "Pregătirea pluginurilor",
       "progress": "{{done}} din {{total}}",
-      "hint": "Plugin-urile se pornesc pentru prima dată. După aceasta, Termix se deschide imediat.",
+      "hint": "Plugin-urile se pornesc pentru prima dată. După aceasta, Mrfqy Terminal se deschide imediat.",
       "skip": "Continuă"
     },
-    "framesBlocked": "Plugin-urile nu își pot încărca fișierele. Un proxy de autentificare în fața Termix probabil le blochează.",
+    "framesBlocked": "Plugin-urile nu își pot încărca fișierele. Un proxy de autentificare în fața Mrfqy Terminal probabil le blochează.",
     "framesBlockedHelp": "Cum se rezolvă",
     "framesFailed_one": "{{names}} nu a putut fi încărcat, așa că componentele sale sunt ascunse",
     "framesFailed_few": "{{count}} plugin-uri nu au putut fi încărcate, așa că componentele lor sunt ascunse: {{names}}",
@@ -1911,7 +1911,7 @@
     "troubleSigningIn": "Probleme la autentificare? Generează un raport de diagnosticare",
     "reportTab": "Raport",
     "logsTab": "Jurnale server",
-    "intro": "Aceasta creează un fișier cu informațiile de care Termix are nevoie pentru a identifica o problemă: erori, jurnale, stări plugin-uri și modul în care cererile ajung la server. Descarcă-l și atașează-l la o problemă GitHub sau trimite-l pe Discord.",
+    "intro": "Aceasta creează un fișier cu informațiile de care Mrfqy Terminal are nevoie pentru a identifica o problemă: erori, jurnale, stări plugin-uri și modul în care cererile ajung la server. Descarcă-l și atașează-l la o problemă GitHub sau trimite-l pe Discord.",
     "notAdmin": "Jurnalele serverului și detaliile serverului necesită un administrator. Cere administratorului tău să genereze și el un raport dacă problema este pe server.",
     "signedOut": "Nu ești autentificat, așa că doar partea din browser este inclusă.",
     "whatHappened": "Ce s-a întâmplat",
@@ -1969,8 +1969,8 @@
       "plugins": "Versiuni și stări pe server și în browser",
       "sections": "Detalii suplimentare adăugate de pluginurile active",
       "logs": "Jurnal server de la pornire și linii recente",
-      "request": "Numele antetelor care indică un proxy în fața Termix",
-      "probes": "Teste pentru încărcarea Termix și a fișierelor pluginurilor",
+      "request": "Numele antetelor care indică un proxy în fața Mrfqy Terminal",
+      "probes": "Teste pentru încărcarea Mrfqy Terminal și a fișierelor pluginurilor",
       "errors": "Erori neprinite și încărcări blocate",
       "console": "Linii recente din consolă de la pagină și pluginuri",
       "network": "Solicitări recente și starea lor",

@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Samm {{current}}/{{total}}",
-    "stageLabel": "Termixi seadistamine",
+    "stageLabel": "Mrfqy Terminal seadistamine",
     "setupHeading": "Töökeskkonna seadistamine",
     "partialHeading": "Mõned uued asjad seadistada",
     "signOut": "Logi välja",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Sees",
     "pluginsChoice_disabled": "Väljas",
     "pluginsChoice_remove": "Eemalda",
-    "pluginsConsentTitle": "Aita Termixit parandada",
+    "pluginsConsentTitle": "Aita Mrfqy Terminal parandada",
     "pluginsConsentNote": "Saad selle igal ajal lisamoodulite vahelehelt välja lülitada.",
     "pluginsApplying": "Sinu valikute rakendamine",
     "pluginsSomeFailed": "Mõnda lisamoodulit ei õnnestunud muuta. Saad neid hiljem lisamoodulite vahelehelt parandada. Vajuta Edasi, et jätkata.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Saad paigutust igal ajal muuta Seadistustes jaotises Välimus. Rohkem paigutusi saab hiljem paigaldada pistikprogrammide vahekaardilt."
   },
   "desktopTray": {
-    "noticeTitle": "Termix töötab endiselt",
-    "noticeBody": "Akna sulgemisel jätkab Termix töötamist teatealal. Väljumiseks avage teateala ikooni menüü ja valige Välju. Selle saate seadistustes välja lülitada."
+    "noticeTitle": "Mrfqy Terminal töötab endiselt",
+    "noticeBody": "Akna sulgemisel jätkab Mrfqy Terminal töötamist teatealal. Väljumiseks avage teateala ikooni menüü ja valige Välju. Selle saate seadistustes välja lülitada."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automaatne",
@@ -244,15 +244,15 @@
     "neverBody": "Ärge otsige uuendusi. Saate ikkagi käsitsi Sätetes kontrollida.",
     "onboardingTitle": "Rakenduse uuendused",
     "onboardingBody": "Töölauarakendus saab nüüd ennast uuendada. Vali, kuidas soovid uusi versioone saada. Seda saad hiljem muuta Sätetes, Uuendused.",
-    "onboardingManual": "See rakenduse koopia on paigaldatud viisil, mis ei võimalda eneseuuendamist, seega teatab Termix sulle uue versiooni saadavusest koos allalaadimise lingiga.",
+    "onboardingManual": "See rakenduse koopia on paigaldatud viisil, mis ei võimalda eneseuuendamist, seega teatab Mrfqy Terminal sulle uue versiooni saadavusest koos allalaadimise lingiga.",
     "download": "Laadi alla",
     "restart": "Taaskäivita nüüd",
     "later": "Hiljem",
-    "available": "Termix {{version}} on saadaval",
+    "available": "Mrfqy Terminal {{version}} on saadaval",
     "manualHint": "Laadi see vabastusleheküljelt alla ja paigalda see selle peale.",
-    "ready": "Termix {{version}} on paigaldamiseks valmis",
-    "readyHint": "See paigaldatakse järgmisel Termixi taaskäivitamisel.",
-    "downloading": "Laaditakse alla Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} on paigaldamiseks valmis",
+    "readyHint": "See paigaldatakse järgmisel Mrfqy Terminal taaskäivitamisel.",
+    "downloading": "Laaditakse alla Mrfqy Terminal {{version}}",
     "downloadProgress": "Allalaadimise edenemine",
     "downloadedOf": "{{done}} / {{total}}",
     "speed": "{{speed}}/s",
@@ -411,7 +411,7 @@
     "sshPort": "SSH port",
     "authMethod": "Autentimismeetod",
     "authenticationMethod": "Autentimismeetod",
-    "authenticationMethodDesc": "Valige üks meetod, mida Termix kasutab selle SSH-ühenduse autentimiseks. Muid meetodeid ei proovita automaatselt.",
+    "authenticationMethodDesc": "Valige üks meetod, mida Mrfqy Terminal kasutab selle SSH-ühenduse autentimiseks. Muid meetodeid ei proovita automaatselt.",
     "storedCredential": "Salvestatud autentimisandmed",
     "selectACredential": "Vali autentimisandmed...",
     "keyTypeLabel": "Võtme tüüp",
@@ -427,7 +427,7 @@
     "replaceKey": "Asenda võti",
     "docsLink": "Vaata dokumentatsiooni",
     "agentLabel": "SSH Agent",
-    "agentDesc": "Autentige SSH-agenti abil, mis töötab Termix serveril (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent peab töölema masinal, kus Termix on majutatud.",
+    "agentDesc": "Autentige SSH-agenti abil, mis töötab Mrfqy Terminal serveril (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent peab töölema masinal, kus Mrfqy Terminal on majutatud.",
     "agentAuthenticationDesc": "Kasutage SSH-agenti võtmeid selle ühenduse autentimiseks. Jäta sokli tee tühjaks, et kasutada SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Agenti sokli tee",
     "agentSocketPathPlaceholder": "Jäta tühjaks, et kasutada SSH_AUTH_SOCK",
@@ -830,8 +830,8 @@
     "arrangeUnlockedSwitchedToManual": "Lülituti käsitsi sortimisele, et sinu järjekord säiliks",
     "dragToRearrange": "Lohtle ümberpaigutamiseks",
     "arrangeUnlocked": "Lukusta lahti lohtlemiseks ümberpaigutamiseks",
-    "webUiBindHostUnreachable": "Sinu brauser ei saa jõuda aadressile 127.0.0.1 masinal, kus Termix töötab, seetõttu see lõpp-punkt ei lae. Kasuta aadressi, millele see masin vastab, näiteks 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Sellest brauserist oleks edasiandmine saadaval samal hostinimel, kust Termix serveeritakse, seega saaks tunneldatud teenus sinu Termixi sessiooni. Küpsised ignoreerivad porti. See lõpp-punkt keeldub siin avamast; see töötab Termixi lauaarvuti rakenduses või kui Termix avatakse localhostist.",
+    "webUiBindHostUnreachable": "Sinu brauser ei saa jõuda aadressile 127.0.0.1 masinal, kus Mrfqy Terminal töötab, seetõttu see lõpp-punkt ei lae. Kasuta aadressi, millele see masin vastab, näiteks 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Sellest brauserist oleks edasiandmine saadaval samal hostinimel, kust Mrfqy Terminal serveeritakse, seega saaks tunneldatud teenus sinu Mrfqy Terminal sessiooni. Küpsised ignoreerivad porti. See lõpp-punkt keeldub siin avamast; see töötab Mrfqy Terminal lauaarvuti rakenduses või kui Mrfqy Terminal avatakse localhostist.",
     "webUiErrorLabelRequired": "Lõpp-punkt {{row}} vajab silti.",
     "webUiErrorLabelDuplicate": "Igal lõpp-punktil peab olema erinev nimi.",
     "webUiErrorPortRange": "Lõpp-punkt {{row}} vajab porti vahemikus 1–65535.",
@@ -857,7 +857,7 @@
     "speedSearchList": "Hostide loend. Tüüpi või vajuta / otsimiseks.",
     "openFromLink": {
       "title": "Avada {{name}}?",
-      "description": "Ühenduslink palus Termixil sellele hostiga ühendust võtta.",
+      "description": "Ühenduslink palus Mrfqy Terminal sellele hostiga ühendust võtta.",
       "confirm": "Ühendu"
     }
   },
@@ -1000,8 +1000,8 @@
     "retrySecondFactorUI": "Laadi kinnitamisviisid uuesti",
     "localDesktopSignedOut": "Kohalikust töölauast välja logitud",
     "localDesktopUnavailable": "Kohalik töölaua seanss pole saadaval",
-    "localDesktopSignedOutDesc": "Te logisite välja kohalikust töölaua seanssist. Jätkake kohalikult, et kasutada uuesti selle seadme sisseehitatud Termix serverit.",
-    "localDesktopUnavailableDesc": "Termix ei suutnud käivitada kohalikku töölaua seanssi. Proovige seda uuesti, mitte registreerida uut kontot.",
+    "localDesktopSignedOutDesc": "Te logisite välja kohalikust töölaua seanssist. Jätkake kohalikult, et kasutada uuesti selle seadme sisseehitatud Mrfqy Terminal serverit.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal ei suutnud käivitada kohalikku töölaua seanssi. Proovige seda uuesti, mitte registreerida uut kontot.",
     "continueLocalDesktop": "Jätkamine kohaliku töölauaga",
     "retryLocalDesktop": "Proovi kohalikku töölaua seanssi uuesti"
   },
@@ -1020,8 +1020,8 @@
     "acceptNewKey": "Nõustu uue võtmega ja jätkamine"
   },
   "errors": {
-    "databaseConnection": "Termixi server ei vasta",
-    "embeddedServerFailed": "Termixi kohalik server ei suutnud käivituda",
+    "databaseConnection": "Mrfqy Terminal server ei vasta",
+    "embeddedServerFailed": "Mrfqy Terminal kohalik server ei suutnud käivituda",
     "unknownError": "Tundmatu viga",
     "syncedHostMissing": "Sünkroonitud hosti ei eksisteeri linkitud serveris",
     "linkedServerUnreachable": "Linkitud server ei ole saadaval",
@@ -1045,14 +1045,14 @@
     "sessionExpiredLogin": "Seanss on aegunud. Palun logi uuesti sisse."
   },
   "messages": {
-    "registrationDisabled": "Sul puudub Termixi konto. Palu administraatoril lubada väliskontode automaatne loomine.",
+    "registrationDisabled": "Sul puudub Mrfqy Terminal konto. Palu administraatoril lubada väliskontode automaatne loomine.",
     "userNotAllowed": "Sinu kontol pole registreerumiseks õigusi. Palun võta ühendust administraatoriga.",
     "databaseConnectionFailed": "Server võib veel käivituda või olla peatunud. See leht proovib pidevalt uuesti ja jätkab tööd automaatselt, kui server on tagasi.",
-    "embeddedServerPortInUse": "Porti {{port}} kasutab juba teine programm. Tavaliselt on tegemist Termixi Docker-i konteineriga või eelmisest seansist allesjäänud Termixi protsessiga. Sulge see ja käivita Termix uuesti.",
-    "embeddedServerPortInUseUnknownPort": "Üht Termixi jaoks vajalikust portidest kasutab juba teine programm. Sulge see programm ja käivita Termix uuesti.",
-    "embeddedServerOldDatabase": "Teie kohalikud andmed pärinevad Termixi versioonist 2.8 või vanemast ja tuleb esmalt läbida versioon 2.9. Paigaldage Termix 2.9.1, avage see üks kord, et andmed saaksid ümber paigutada, ja uuendage seejärel uuesti sellele versioonile.",
-    "embeddedServerCrashed": "Kohalik server peatus ootamatult. Taaskäivitage Termix. Kui see kordub, näitavad alloleavad read ja logikaust põhjust.",
-    "embeddedServerNativeModule": "Termixi osa ei sobi selle rakenduse versiooniga. See juhtub, kui uus kaasaskantav rakendustik avatakse vana peale. Paigaldage Termix uuesti või pakkege kaasaskantav rakendustik tühja kausta.",
+    "embeddedServerPortInUse": "Porti {{port}} kasutab juba teine programm. Tavaliselt on tegemist Mrfqy Terminal Docker-i konteineriga või eelmisest seansist allesjäänud Mrfqy Terminal protsessiga. Sulge see ja käivita Mrfqy Terminal uuesti.",
+    "embeddedServerPortInUseUnknownPort": "Üht Mrfqy Terminal jaoks vajalikust portidest kasutab juba teine programm. Sulge see programm ja käivita Mrfqy Terminal uuesti.",
+    "embeddedServerOldDatabase": "Teie kohalikud andmed pärinevad Mrfqy Terminal versioonist 2.8 või vanemast ja tuleb esmalt läbida versioon 2.9. Paigaldage Mrfqy Terminal 2.9.1, avage see üks kord, et andmed saaksid ümber paigutada, ja uuendage seejärel uuesti sellele versioonile.",
+    "embeddedServerCrashed": "Kohalik server peatus ootamatult. Taaskäivitage Mrfqy Terminal. Kui see kordub, näitavad alloleavad read ja logikaust põhjust.",
+    "embeddedServerNativeModule": "Mrfqy Terminal osa ei sobi selle rakenduse versiooniga. See juhtub, kui uus kaasaskantav rakendustik avatakse vana peale. Paigaldage Mrfqy Terminal uuesti või pakkege kaasaskantav rakendustik tühja kausta.",
     "embeddedServerLastLines": "Kohaliku serveri viimased read",
     "embeddedServerOpenLogFolder": "Ava logikaust",
     "resetCodeSent": "Lähtestuskood saadetud Docker-i logidesse",
@@ -1179,7 +1179,7 @@
         "missing": "Ükski paigaldatud pistikprogramm ei paku seda paigutust.",
         "disabled": "Pistikprogramm, mis seda paigutust pakub, on välja lülitatud.",
         "blocked": "Pistikprogramm, mis seda paigutust pakub, ootab midagi, mida ta vajab.",
-        "incompatible": "Pistikprogramm, mis seda paigutust pakub, ei tööta selle Termixi versiooniga.",
+        "incompatible": "Pistikprogramm, mis seda paigutust pakub, ei tööta selle Mrfqy Terminal versiooniga.",
         "failed": "Paigutus ei suutnud käivituda.",
         "crashed": "Paigutus kukkus kokku kaks korda rakenduse joonistamisel."
       },
@@ -1200,7 +1200,7 @@
       },
       "process:spawn": {
         "title": "Programmide käivitamine selles masinas",
-        "consequence": "Programmid käivitatakse Termix serveris endas, mitte sinu hostidel."
+        "consequence": "Programmid käivitatakse Mrfqy Terminal serveris endas, mitte sinu hostidel."
       },
       "users:write": {
         "title": "Kasutajakontode loomine ja muutmine",
@@ -1224,11 +1224,11 @@
       },
       "system:tls": {
         "title": "Sertifikaatide haldamine",
-        "consequence": "See saab asendada Termixi HTTPS-i kaudu teenindatavat sertifikaati ja vastata sertifikaadi väljastajate domeenikontrollidele."
+        "consequence": "See saab asendada Mrfqy Terminal HTTPS-i kaudu teenindatavat sertifikaati ja vastata sertifikaadi väljastajate domeenikontrollidele."
       },
       "device:serial": {
         "title": "Jada- ja USB-seadmete kasutamine",
-        "consequence": "See saab avada füüsilise jadasideme Termixi käitavas masinas."
+        "consequence": "See saab avada füüsilise jadasideme Mrfqy Terminal käitavas masinas."
       },
       "hosts:export": {
         "title": "Ekspordi peremeasarvutid koos nende saladustega",
@@ -1252,11 +1252,11 @@
       },
       "network:sockets": {
         "title": "Ava oma võrguühendused",
-        "consequence": "See saab kuulata porti ja ühenduda mis tahes aadressiga otse, ilma et Termix kontrolliks iga ühendust."
+        "consequence": "See saab kuulata porti ja ühenduda mis tahes aadressiga otse, ilma et Mrfqy Terminal kontrolliks iga ühendust."
       },
       "network:serve": {
         "title": "Ühenduste vastuvõtmine",
-        "consequence": "See avab poordi Termixi serveris."
+        "consequence": "See avab poordi Mrfqy Terminal serveris."
       },
       "network:broadcast": {
         "title": "Võrgulaialisaatide saatmine",
@@ -1316,11 +1316,11 @@
       },
       "desktop:window": {
         "title": "Töölaua akende avamine",
-        "consequence": "Ainult Termixi töölauarakenduses."
+        "consequence": "Ainult Mrfqy Terminal töölauarakenduses."
       },
       "desktop:local": {
         "title": "Kasuta seda arvutit",
-        "consequence": "Sellel arvutil saab lugeda ja muuta faile, käivitada käsurea ning avada kohalikke porte. Ainult Termixi lauaarvuti rakenduses."
+        "consequence": "Sellel arvutil saab lugeda ja muuta faile, käivitada käsurea ning avada kohalikke porte. Ainult Mrfqy Terminal lauaarvuti rakenduses."
       },
       "users:impersonate": {
         "title": "Teiste kasutajate nimel tegutsemine",
@@ -1348,14 +1348,14 @@
       },
       "secrets:own": {
         "title": "Salvesta oma saladused",
-        "consequence": "Krüpteeritud Termixi poolt. Pistikprogramm ei hoia võtit kunagi."
+        "consequence": "Krüpteeritud Mrfqy Terminal poolt. Pistikprogramm ei hoia võtit kunagi."
       },
       "config:secrets": {
         "title": "Loe serveri hoiustatud saladusi",
-        "consequence": "Keskkonnamuutujad ja failid serveril, välja arvatud Termixi enda võtmed."
+        "consequence": "Keskkonnamuutujad ja failid serveril, välja arvatud Mrfqy Terminal enda võtmed."
       },
       "settings:read-core": {
-        "title": "Loe Termixi seadeid",
+        "title": "Loe Mrfqy Terminal seadeid",
         "consequence": "Serveri seaded, mitte sinu hostid ega sisselogimisandmed."
       },
       "plugins:read": {
@@ -1468,7 +1468,7 @@
         "minor": "See lisab ka oma ekraane ja salvestab oma andmeid, mis on eraldatud teistest pistikprogrammidest.",
         "none": "See ei küsi erijuurdepääsu.",
         "uploadTitle": "Paigalda {{name}} failist",
-        "uploadWarning": "Seda faili ei kontrollitud ega allkirjastatud Termixi registris. Paigalda see ainult siis, kui sa selle ise koostasid või usaldad selle koostajat."
+        "uploadWarning": "Seda faili ei kontrollitud ega allkirjastatud Mrfqy Terminal registris. Paigalda see ainult siis, kui sa selle ise koostasid või usaldad selle koostajat."
       },
       "confirm": {
         "uninstallTitle": "Kas eemaldada {{name}}?",
@@ -1551,23 +1551,23 @@
       "pinHint": "Hoiab versiooni {{version}} ja jätab uuendused vahele, kuni lülitate selle välja.",
       "pinnedTo": "Fikseeritud versioonile {{version}}",
       "legacy": {
-        "notice_one": "1 plugin on loodud vanema Termixi jaoks ja jääb välja, kuni see on uuendatud: {{names}}.",
-        "notice_other": "{{count}} pluginat on loodud vanema Termixi jaoks ja jäävad välja, kuni need on uuendatud: {{names}}.",
-        "why": "Need on loodud plugin API 1 jaoks, mis töötas serveri sees. Termix käitab nüüd iga pluginat oma protsessis, seega vajab igaüks versiooni, mis on loodud plugin API 2 jaoks. Uuenda ametlikke pluginasid siin ja küsi kogukonna pluginate autorilt uus versioon.",
+        "notice_one": "1 plugin on loodud vanema Mrfqy Terminal jaoks ja jääb välja, kuni see on uuendatud: {{names}}.",
+        "notice_other": "{{count}} pluginat on loodud vanema Mrfqy Terminal jaoks ja jäävad välja, kuni need on uuendatud: {{names}}.",
+        "why": "Need on loodud plugin API 1 jaoks, mis töötas serveri sees. Mrfqy Terminal käitab nüüd iga pluginat oma protsessis, seega vajab igaüks versiooni, mis on loodud plugin API 2 jaoks. Uuenda ametlikke pluginasid siin ja küsi kogukonna pluginate autorilt uus versioon.",
         "guide": "Kuidas pluginad liiguvad API 2-le",
         "update_one": "Uuenda see kohe",
         "update_other": "Uuenda kõik {{count}} kohe"
       },
       "provenance": {
         "verified": "Ehitus kontrollitud",
-        "verifiedHint": "Selle ehituse päritolu on alla kirjutatud Termixi registriväljalaske töövooga ja see vastab sellele failile. Avab ehituse.",
+        "verifiedHint": "Selle ehituse päritolu on alla kirjutatud Mrfqy Terminal registriväljalaske töövooga ja see vastab sellele failile. Avab ehituse.",
         "unchecked": "Ehitust ei kontrollitud",
         "uncheckedHint": "Selle ehituse päritolu ei õnnestunud allalaadimisel kontrollida. Selle registrisignatuur oli kontrollitud."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} on välja antud. 1 plugin jääb sellel välja, kuni sa selle uuendad: {{names}}.",
-        "notice_other": "Termix {{version}} on välja antud. {{count}} pluginat jäävad sellel välja, kuni sa need uuendad: {{names}}.",
-        "needs": "{{name}} (vajab Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} on välja antud. 1 plugin jääb sellel välja, kuni sa selle uuendad: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} on välja antud. {{count}} pluginat jäävad sellel välja, kuni sa need uuendad: {{names}}.",
+        "needs": "{{name}} (vajab Mrfqy Terminal {{range}})"
       },
       "version": "Versioon",
       "versionPickHint": "Paigalda vanem versioon uusima asemel. See jääb sellele versioonile, kuni fikseerimine eemaldatakse.",
@@ -1591,10 +1591,10 @@
         "security": "Turvalisus"
       },
       "installedBadge": "Paigaldatud",
-      "incompatible": "Nõuab uuemat Termixi",
+      "incompatible": "Nõuab uuemat Mrfqy Terminal",
       "features": "Funktsioonid",
       "whatItCanDo": "Mida see oskab",
-      "addsToTermix": "Lisab Termixile",
+      "addsToTermix": "Lisab Mrfqy Terminal",
       "addsToTermixHint": "Kui eemaldada paigaldus, kaovad kõik need funktsioonid.",
       "noServerAccess": "Puudub ligipääs teie serveritele",
       "searchInstalled": "Otsi paigaldatud",
@@ -1612,12 +1612,12 @@
         "hostYourOwn": "Hosti oma registrit",
         "add": "Lisa register",
         "addTitle": "Lisa register",
-        "addHint": "Kleepi registri index.json-i link. Termix loeb selle ja kuvab võtme, millega ta plugineid allkirjastab. Lisa ainult registreid inimestelt, kellele usaldad.",
+        "addHint": "Kleepi registri index.json-i link. Mrfqy Terminal loeb selle ja kuvab võtme, millega ta plugineid allkirjastab. Lisa ainult registreid inimestelt, kellele usaldad.",
         "urlLabel": "Indeksi URL",
         "check": "Kontrolli",
         "addConfirm": "Usalda ja lisa",
         "added": "Lisatud {{name}}",
-        "customWarning": "Selle registri plugineid ei kontrolli Termixi meeskond. Ainult registri omanik otsustab, mis selles on. Iga allalaadimine peab olema ülaloleva võtmega allkirjastatud.",
+        "customWarning": "Selle registri plugineid ei kontrolli Mrfqy Terminal meeskond. Ainult registri omanik otsustab, mis selles on. Iga allalaadimine peab olema ülaloleva võtmega allkirjastatud.",
         "keyFingerprint": "Võti {{keyId}}",
         "pluginCount_one": "{{count}} plugin",
         "pluginCount_other": "{{count}} pluginit",
@@ -1626,12 +1626,12 @@
         "alwaysOn": "Alati sees",
         "communityHint": "Teiste inimeste poolt loodud plugined. Iga versioon kontrollitakse enne loetellu panemist inimese ja automatiseeritud kontrollide poolt.",
         "communityConfirmTitle": "Lülita kogukonna plugined sisse?",
-        "communityConfirmBody": "Kogukonna plugined on loodud teiste inimeste poolt, mitte Termixi meeskonna poolt. Iga versioon kontrollitakse enne loetellu panemist inimese ja automatiseeritud kontrollide poolt, kuid vigu võib ikkagi läbi libiseda. Paigalda ainult plugineid, millele usaldad, ja kontrolli, mida igaüks küsib.",
+        "communityConfirmBody": "Kogukonna plugined on loodud teiste inimeste poolt, mitte Mrfqy Terminal meeskonna poolt. Iga versioon kontrollitakse enne loetellu panemist inimese ja automatiseeritud kontrollide poolt, kuid vigu võib ikkagi läbi libiseda. Paigalda ainult plugineid, millele usaldad, ja kontrolli, mida igaüks küsib.",
         "communityConfirm": "Lülita sisse",
         "communityBadge": "Kogukond",
         "communityBadgeHint": "Kogukonna registrilt. Loodud teiste inimeste poolt ja enne loetellu panemist kontrollitud.",
         "customBadge": "Kohandatud",
-        "customBadgeHint": "Registrilt {{name}}, mille administraator on lisanud. Ei ole Termixi meeskonna poolt kontrollitud.",
+        "customBadgeHint": "Registrilt {{name}}, mille administraator on lisanud. Ei ole Mrfqy Terminal meeskonna poolt kontrollitud.",
         "remove": "Eemalda",
         "removeTitle": "Kas eemaldada {{name}}?",
         "removeBody": "Selle registri pluginad ei ilmu enam brauseris. Saate selle hiljem uuesti lisada.",
@@ -1644,9 +1644,9 @@
         "allRegistries": "Kõik registrid",
         "browseHint": "Lülitage sisse kogukonna pluginad või lisage oma registri Registrid-kaardil.",
         "looksName": "Kogukonna paigutused ja teemad",
-        "looksHint": "Lubab Termixist mitte pärit paigutustel ja teemadel töötada väljaspool liivakasti, nagu ametlikud. Paigutus joonistab kogu rakenduse, seega näeb ja teeb kõike, mida sina saad. Paigalda ainult neid, kellele usaldad. Muudatuse rakendamiseks laadi leht uuesti.",
+        "looksHint": "Lubab Mrfqy Terminal mitte pärit paigutustel ja teemadel töötada väljaspool liivakasti, nagu ametlikud. Paigutus joonistab kogu rakenduse, seega näeb ja teeb kõike, mida sina saad. Paigalda ainult neid, kellele usaldad. Muudatuse rakendamiseks laadi leht uuesti.",
         "looksConfirmTitle": "Lubada kogukonna paigutustel töötada väljaspool liivakasti?",
-        "looksConfirmBody": "Kogukonna paigutus või teema töötab lehel täieliku ligipääsuga Termixile sisseloginud kasutajana. See võib olla riskantne. Lülita see sisse ainult siis, kui usaldad paigaldatavaid paigutusi ja teemasid.",
+        "looksConfirmBody": "Kogukonna paigutus või teema töötab lehel täieliku ligipääsuga Mrfqy Terminal sisseloginud kasutajana. See võib olla riskantne. Lülita see sisse ainult siis, kui usaldad paigaldatavaid paigutusi ja teemasid.",
         "looksConfirm": "Lülita sisse",
         "looksSaved": "Salvestatud. Rakendamiseks laadi leht uuesti."
       },
@@ -1671,7 +1671,7 @@
         "downloadsHint": "Kui mitu korda on väljaanne alla laaditud. See ei ole installide arv."
       },
       "unverified": "Kontrollimata",
-      "unverifiedHint": "Installitud failist. Termix ei kontrollinud ega allkirjastanud seda.",
+      "unverifiedHint": "Installitud failist. Mrfqy Terminal ei kontrollinud ega allkirjastanud seda.",
       "reportIssue": "Teata probleemist",
       "reportTo": "Teata autorile {{author}}",
       "requestFeature": "Palu uut funktsiooni",
@@ -1726,17 +1726,17 @@
         "perPage": "{{count}} leheküljel",
         "perPageLabel": "Pluginaid leheküljel"
       },
-      "showUnsupportedHint": "Need on loetletud, kuid sellel versioonil ei tööta veel ühtegi väljaannet. Uuenda Termixit, et need installida.",
-      "unsupported": "Nõuab uuemat Termixit",
-      "unsupportedHint": "Sellel Termixi versioonil ei tööta selle plugina ühtegi väljaannet. Uuenda Termixit, et see installida.",
-      "needsTermix": "Nõuab Termixit {{range}}",
+      "showUnsupportedHint": "Need on loetletud, kuid sellel versioonil ei tööta veel ühtegi väljaannet. Uuenda Mrfqy Terminal, et need installida.",
+      "unsupported": "Nõuab uuemat Mrfqy Terminal",
+      "unsupportedHint": "Sellel Mrfqy Terminal versioonil ei tööta selle plugina ühtegi väljaannet. Uuenda Mrfqy Terminal, et see installida.",
+      "needsTermix": "Nõuab Mrfqy Terminal {{range}}",
       "showUnsupported": "Kuva mittetoetatud ({{count}})",
       "showMore": "Kuva {{count}} rohkem (jäänud {{total}})",
       "memory": {
         "summary": "Mälu: {{total}} / {{limit}} | pluginad {{plugins}} | {{running}} töötab",
         "summaryContainer": "Mälu: {{total}} / {{limit}} | plugin RSS {{plugins}}, jagatud mälu arvestatud igas | {{running}} käimas",
         "lowTitle": "Sellel serveril on vähe mälu",
-        "lowBody": "Termix ja selle pluginad kasutavad {{total}} / {{limit}}. Anna serverile rohkem mälu või lülita välja pluginad, mida sa ei kasuta.",
+        "lowBody": "Mrfqy Terminal ja selle pluginad kasutavad {{total}} / {{limit}}. Anna serverile rohkem mälu või lülita välja pluginad, mida sa ei kasuta.",
         "idle": "Ootel",
         "idleHint": "Praegu ei tööta. See käivitub, kui midagi seda vajab.",
         "keptOn": "Jätkab tööd: {{reason}}",
@@ -1746,10 +1746,10 @@
     "firstLoad": {
       "title": "Pluginade ettevalmistamine",
       "progress": "{{done}} / {{total}}",
-      "hint": "Pistikud käivituvad esimest korda. Pärast seda avaneb Termix kohe.",
+      "hint": "Pistikud käivituvad esimest korda. Pärast seda avaneb Mrfqy Terminal kohe.",
       "skip": "Jätka"
     },
-    "framesBlocked": "Pistikud ei saa oma faile laadida. Termixi ees olev sisselogimisproksi tõenäoliselt blokeerib neid.",
+    "framesBlocked": "Pistikud ei saa oma faile laadida. Mrfqy Terminal ees olev sisselogimisproksi tõenäoliselt blokeerib neid.",
     "framesBlockedHelp": "Kuidas parandada",
     "framesFailed_one": "{{names}} ei saanud laadida, seega on selle osad peidetud",
     "framesFailed_other": "{{count}} pistikut ei saanud laadida, seega on nende osad peidetud: {{names}}",
@@ -1861,7 +1861,7 @@
     "troubleSigningIn": "Kas sisselogimisega on probleeme? Loo diagnostikaaruanne",
     "reportTab": "Aruanne",
     "logsTab": "Serveri logid",
-    "intro": "See loob ühe faili, mis sisaldab Termixile probleemi leidmiseks vajalikku teavet: vigu, logisid, pistikprogrammide olekut ja päringute jõudmise viisi serverisse. Laadi see alla ja lisa see GitHubi probleemipõhisele teatekirjale või saada see Discordis.",
+    "intro": "See loob ühe faili, mis sisaldab Mrfqy Terminal probleemi leidmiseks vajalikku teavet: vigu, logisid, pistikprogrammide olekut ja päringute jõudmise viisi serverisse. Laadi see alla ja lisa see GitHubi probleemipõhisele teatekirjale või saada see Discordis.",
     "notAdmin": "Serveri logide ja serveri üksikasjade vaatamiseks on vaja halduri õigusi. Kui probleem on serveris, palu oma halduril luua ka aruanne.",
     "signedOut": "Sa ei ole sisse logitud, seega sisaldab aruanne ainult brauseri osa.",
     "whatHappened": "Mis juhtus",
@@ -1919,8 +1919,8 @@
       "plugins": "Versioonid ja olekud serveris ning brauseris",
       "sections": "Lisandmoodulite poolt lisatavad täiendavad üksikasjad",
       "logs": "Serveri logi käivitamisest alates ja viimased read",
-      "request": "Päise nimed, mis näitavad Termixi ees olevat proksit",
-      "probes": "Testid, et Termixi ja lisandmoodulite failid laaduvad",
+      "request": "Päise nimed, mis näitavad Mrfqy Terminal ees olevat proksit",
+      "probes": "Testid, et Mrfqy Terminal ja lisandmoodulite failid laaduvad",
       "errors": "Püüdmata vead ja blokeeritud laadimised",
       "console": "Viimased konsooli read lehelt ja lisandmoodulitest",
       "network": "Viimased päringud ja nende olek",

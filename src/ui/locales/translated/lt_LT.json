@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Žingsnis {{current}} iš {{total}}",
-    "stageLabel": "Termix nustatymas",
+    "stageLabel": "Mrfqy Terminal nustatymas",
     "setupHeading": "Sukurkite savo darbo aplinką",
     "partialHeading": "Keletas naujų dalykų, kuriuos reikia nustatyti",
     "signOut": "Atsijungti",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Įjungta",
     "pluginsChoice_disabled": "Išjungta",
     "pluginsChoice_remove": "Pašalinti",
-    "pluginsConsentTitle": "Padėkite tobulinti Termix",
+    "pluginsConsentTitle": "Padėkite tobulinti Mrfqy Terminal",
     "pluginsConsentNote": "Tai galite išjungti bet kuriuo metu iš skirtuko „Priedai“.",
     "pluginsApplying": "Taikomi jūsų pasirinkimai",
     "pluginsSomeFailed": "Kai kurių priedų pakeisti nepavyko. Juos galite sutvarkyti vėliau iš skirtuko „Priedai“. Paspauskite „Toliau“, kad tęstumėte.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Išdėstymą bet kada galite pakeisti Nustatymuose skiltyje Išvaizda. Vėliau daugiau išdėstymų galima įdiegti iš Priedų kortelės."
   },
   "desktopTray": {
-    "noticeTitle": "Termix vis dar veikia",
-    "noticeBody": "Uždarius langą, Termix toliau veikia sistemos dėkle. Norėdami visiškai užbaigti veikimą, atidarykite sistemos dėkle esančio piktogramos meniu ir pasirinkite „Išeiti“. Šią funkciją galite išjungti nustatymuose."
+    "noticeTitle": "Mrfqy Terminal vis dar veikia",
+    "noticeBody": "Uždarius langą, Mrfqy Terminal toliau veikia sistemos dėkle. Norėdami visiškai užbaigti veikimą, atidarykite sistemos dėkle esančio piktogramos meniu ir pasirinkite „Išeiti“. Šią funkciją galite išjungti nustatymuose."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automatiškai",
@@ -244,15 +244,15 @@
     "neverBody": "Neieškoti atnaujinimų. Visada galite patikrinti rankiniu būdu skiltyje Nustatymai.",
     "onboardingTitle": "Programėlės atnaujinimai",
     "onboardingBody": "Dabar darbalaukio programėlė gali atnaujinti pati. Pasirinkite, kaip norite gauti naujas versijas. Vėliau tai galite pakeisti skiltyje Nustatymai, Atnaujinimai.",
-    "onboardingManual": "Ši programėlės kopija buvo įdiegta taip, kad negali atnaujinti pati, todėl Termix praneš, kai bus išleista nauja versija, ir pateiks nuorodą ją atsisiųsti.",
+    "onboardingManual": "Ši programėlės kopija buvo įdiegta taip, kad negali atnaujinti pati, todėl Mrfqy Terminal praneš, kai bus išleista nauja versija, ir pateiks nuorodą ją atsisiųsti.",
     "download": "Atsisiųsti",
     "restart": "Paleisti iš naujo dabar",
     "later": "Vėliau",
-    "available": "Prieinama Termix {{version}}",
+    "available": "Prieinama Mrfqy Terminal {{version}}",
     "manualHint": "Atsisiųskite iš išleidimų puslapio ir įdiekite virš šios versijos.",
-    "ready": "Termix {{version}} paruošta įdiegimui",
-    "readyHint": "Ji bus įdiegta kitą kartą paleidus Termix iš naujo.",
-    "downloading": "Atsisiunčiamas Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} paruošta įdiegimui",
+    "readyHint": "Ji bus įdiegta kitą kartą paleidus Mrfqy Terminal iš naujo.",
+    "downloading": "Atsisiunčiamas Mrfqy Terminal {{version}}",
     "downloadProgress": "Atsisiuntimo eiga",
     "downloadedOf": "{{done}} iš {{total}}",
     "speed": "{{speed}}/s",
@@ -419,7 +419,7 @@
     "sshPort": "SSH portas",
     "authMethod": "Autentifikavimo būdas",
     "authenticationMethod": "Autentifikavimo būdas",
-    "authenticationMethodDesc": "Pasirinkite vieną būdą, kurį Termix naudos šiam SSH ryšiui autentifikuoti. Kiti būdai automatiškai nėra bandomi.",
+    "authenticationMethodDesc": "Pasirinkite vieną būdą, kurį Mrfqy Terminal naudos šiam SSH ryšiui autentifikuoti. Kiti būdai automatiškai nėra bandomi.",
     "storedCredential": "Išsaugota prisijungimo informacija",
     "selectACredential": "Pasirinkite prisijungimo informaciją...",
     "keyTypeLabel": "Rakto tipas",
@@ -435,7 +435,7 @@
     "replaceKey": "Pakeisti raktą",
     "docsLink": "Peržiūrėti dokumentaciją",
     "agentLabel": "SSH Agent",
-    "agentDesc": "Autentifikuokite naudodami SSH agentą, veikiančią Termix serveryje (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agentas turi veikti mašinoje, kurioje veikia Termix.",
+    "agentDesc": "Autentifikuokite naudodami SSH agentą, veikiančią Mrfqy Terminal serveryje (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agentas turi veikti mašinoje, kurioje veikia Mrfqy Terminal.",
     "agentAuthenticationDesc": "Naudokite raktais iš SSH agento šiam ryšiui autentifikuoti. Palikite lizdo kelią tuščią, kad naudotumėte SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Agento lizdo kelias",
     "agentSocketPathPlaceholder": "Palikite tuščią, kad naudotumėte SSH_AUTH_SOCK",
@@ -854,8 +854,8 @@
     "arrangeUnlockedSwitchedToManual": "Perjungta į rankinę rūšiavimą, kad jūsų tvarka išliktų",
     "dragToRearrange": "Vilkite, kad pakeistumėte tvarką",
     "arrangeUnlocked": "Atrakinti vilkimą, kad pakeistumėte tvarką",
-    "webUiBindHostUnreachable": "Jūsų naršyklė negali pasiekti 127.0.0.1 mašinoje, kurioje veikia Termix, todėl šis galinis taškas neįkels. Naudokite adresą, kurį ta mašina atsako, pvz., 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Iš šios naršyklės persiuntimas būtų pasiekiamas tuo pačiu pavadinimu, iš kurio teikiamas Termix, todėl tunelinė paslauga gautų jūsų Termix sesiją. Slapukai ignoruoja prievadą. Šis galinis taškas atsisakys atidaryti čia; jis veikia iš Termix darbalaukio programos arba kai Termix atidaromas localhost.",
+    "webUiBindHostUnreachable": "Jūsų naršyklė negali pasiekti 127.0.0.1 mašinoje, kurioje veikia Mrfqy Terminal, todėl šis galinis taškas neįkels. Naudokite adresą, kurį ta mašina atsako, pvz., 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Iš šios naršyklės persiuntimas būtų pasiekiamas tuo pačiu pavadinimu, iš kurio teikiamas Mrfqy Terminal, todėl tunelinė paslauga gautų jūsų Mrfqy Terminal sesiją. Slapukai ignoruoja prievadą. Šis galinis taškas atsisakys atidaryti čia; jis veikia iš Mrfqy Terminal darbalaukio programos arba kai Mrfqy Terminal atidaromas localhost.",
     "webUiErrorLabelRequired": "Galiniam taškui {{row}} reikia etiketės.",
     "webUiErrorLabelDuplicate": "Kiekvienas galinis taškas turi turėti skirtingą pavadinimą.",
     "webUiErrorPortRange": "Galiniam taškui {{row}} reikia prievado nuo 1 iki 65535.",
@@ -881,7 +881,7 @@
     "speedSearchList": "Serverių sąrašas. Rašykite arba paspauskite /, kad ieškotumėte.",
     "openFromLink": {
       "title": "Atidaryti „{{name}}“?",
-      "description": "Nuoroda paprašė „Termix“ prisijungti prie šio serverio.",
+      "description": "Nuoroda paprašė „Mrfqy Terminal“ prisijungti prie šio serverio.",
       "confirm": "Prisijungti"
     }
   },
@@ -1026,8 +1026,8 @@
     "retrySecondFactorUI": "Perkrauti patvirtinimo būdus",
     "localDesktopSignedOut": "Vietinė darbalaukio sesija baigta",
     "localDesktopUnavailable": "Vietinė darbalaukio sesija nepasiekiama",
-    "localDesktopSignedOutDesc": "Atsijungėte nuo vietinės darbalaukio sesijos. Tęskite vietinai, kad vėl naudotumėte šio įrenginio integruotą Termix serverį.",
-    "localDesktopUnavailableDesc": "Termix nepavyko paleisti vietinės darbalaukio sesijos. Pabandykite dar kartą, o ne registruoti naują paskyrą.",
+    "localDesktopSignedOutDesc": "Atsijungėte nuo vietinės darbalaukio sesijos. Tęskite vietinai, kad vėl naudotumėte šio įrenginio integruotą Mrfqy Terminal serverį.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal nepavyko paleisti vietinės darbalaukio sesijos. Pabandykite dar kartą, o ne registruoti naują paskyrą.",
     "continueLocalDesktop": "Tęsti su vietiniu darbalaukiu",
     "retryLocalDesktop": "Pabandyti vietinę darbalaukio sesiją dar kartą"
   },
@@ -1046,8 +1046,8 @@
     "acceptNewKey": "Priimti naują raktą ir tęsti"
   },
   "errors": {
-    "databaseConnection": "Termix serveris neatsako",
-    "embeddedServerFailed": "Nepavyko paleisti Termix vietinio serverio",
+    "databaseConnection": "Mrfqy Terminal serveris neatsako",
+    "embeddedServerFailed": "Nepavyko paleisti Mrfqy Terminal vietinio serverio",
     "unknownError": "Nežinoma klaida",
     "syncedHostMissing": "Sinchronizuotas serveris nesusietame serveryje neegzistuoja",
     "linkedServerUnreachable": "Susietas serveris nepasiekiamas",
@@ -1071,14 +1071,14 @@
     "sessionExpiredLogin": "Sesija pasibaigė. Prisijunkite iš naujo."
   },
   "messages": {
-    "registrationDisabled": "Dar neturite Termix paskyros. Paprašykite administratoriaus įjungti funkciją „Automatiškai kurti išorines paskyras“.",
+    "registrationDisabled": "Dar neturite Mrfqy Terminal paskyros. Paprašykite administratoriaus įjungti funkciją „Automatiškai kurti išorines paskyras“.",
     "userNotAllowed": "Jūsų paskyra neturi teisės registruotis. Susisiekite su administratoriumi.",
     "databaseConnectionFailed": "Jis gali vis dar paleidžiamas arba sustojo. Šis puslapis nuolat bando prisijungti ir automatiškai atsinaujins, kai serveris vėl bus pasiekiamas.",
-    "embeddedServerPortInUse": "Prievadas {{port}} jau naudojamas kitos programos. Dažniausiai tai yra Termix Docker konteineris arba ankstesnės sesijos Termix procesas. Uždarykite jį ir paleiskite Termix iš naujo.",
-    "embeddedServerPortInUseUnknownPort": "Viena iš prievadų, kurių Termix reikia, jau naudojama kitos programos. Uždarykite programą, kurią naudoja, ir paleiskite Termix iš naujo.",
-    "embeddedServerOldDatabase": "Jūsų vietiniai duomenys yra iš Termix 2.8 arba senesnės versijos, todėl pirmiausia juos reikia atnaujinti per 2.9 versiją. Įdiekite Termix 2.9.1, atidarykite ją vieną kartą, kad duomenys būtų perkelti, tada vėl atnaujinkite į šią versiją.",
-    "embeddedServerCrashed": "Vietinis serveris netikėtai sustojo. Paleiskite Termix iš naujo. Jei problema kartosis, žemiau pateiktos eilutės ir žurnalų aplankas parodys priežastį.",
-    "embeddedServerNativeModule": "Termix dalis neatitinka šios programos versijos. Tai įvyksta, kai nauja nešiojama programa išpakuoja senąją. Įdiekite Termix iš naujo arba išpaknuokite nešiojamą programą į tuščią aplanką.",
+    "embeddedServerPortInUse": "Prievadas {{port}} jau naudojamas kitos programos. Dažniausiai tai yra Mrfqy Terminal Docker konteineris arba ankstesnės sesijos Mrfqy Terminal procesas. Uždarykite jį ir paleiskite Mrfqy Terminal iš naujo.",
+    "embeddedServerPortInUseUnknownPort": "Viena iš prievadų, kurių Mrfqy Terminal reikia, jau naudojama kitos programos. Uždarykite programą, kurią naudoja, ir paleiskite Mrfqy Terminal iš naujo.",
+    "embeddedServerOldDatabase": "Jūsų vietiniai duomenys yra iš Mrfqy Terminal 2.8 arba senesnės versijos, todėl pirmiausia juos reikia atnaujinti per 2.9 versiją. Įdiekite Mrfqy Terminal 2.9.1, atidarykite ją vieną kartą, kad duomenys būtų perkelti, tada vėl atnaujinkite į šią versiją.",
+    "embeddedServerCrashed": "Vietinis serveris netikėtai sustojo. Paleiskite Mrfqy Terminal iš naujo. Jei problema kartosis, žemiau pateiktos eilutės ir žurnalų aplankas parodys priežastį.",
+    "embeddedServerNativeModule": "Mrfqy Terminal dalis neatitinka šios programos versijos. Tai įvyksta, kai nauja nešiojama programa išpakuoja senąją. Įdiekite Mrfqy Terminal iš naujo arba išpaknuokite nešiojamą programą į tuščią aplanką.",
     "embeddedServerLastLines": "Paskutinės vietinio serverio eilutės",
     "embeddedServerOpenLogFolder": "Atidaryti žurnalų aplanką",
     "resetCodeSent": "Atstatymo kodas išsiųstas į Docker žurnalus",
@@ -1213,7 +1213,7 @@
         "missing": "Nėra įdiegto priedo, kuris teiktų šį išdėstymą.",
         "disabled": "Priedas, teikiantis šį išdėstymą, yra išjungtas.",
         "blocked": "Priedas, teikiantis šį išdėstymą, laukia kažko, ko jam reikia.",
-        "incompatible": "Priedas, teikiantis šį išdėstymą, neveikia su šia Termix versija.",
+        "incompatible": "Priedas, teikiantis šį išdėstymą, neveikia su šia Mrfqy Terminal versija.",
         "failed": "Išdėstymui nepavyko paleisti.",
         "crashed": "Išdėstymas sugedo du kartus piešiant programą."
       },
@@ -1234,7 +1234,7 @@
       },
       "process:spawn": {
         "title": "Vykdyti programas šiame kompiuteryje",
-        "consequence": "Programos vykdomos pačiame Termix serveryje, o ne jūsų serveriuose."
+        "consequence": "Programos vykdomos pačiame Mrfqy Terminal serveryje, o ne jūsų serveriuose."
       },
       "users:write": {
         "title": "Kurti ir keisti vartotojų paskyras",
@@ -1258,11 +1258,11 @@
       },
       "system:tls": {
         "title": "Valdyti sertifikatus",
-        "consequence": "Jis gali pakeisti sertifikatą, kurį Termix naudoja HTTPS ryšiams, ir atsakyti į domenų patikrinimus iš sertifikavimo institucijų."
+        "consequence": "Jis gali pakeisti sertifikatą, kurį Mrfqy Terminal naudoja HTTPS ryšiams, ir atsakyti į domenų patikrinimus iš sertifikavimo institucijų."
       },
       "device:serial": {
         "title": "Prieiga prie serijinių ir USB įrenginių",
-        "consequence": "Jis gali atidaryti fizinį serijinį prievadą kompiuteryje, kuriame veikia Termix."
+        "consequence": "Jis gali atidaryti fizinį serijinį prievadą kompiuteryje, kuriame veikia Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Eksportuoti serverius su jų slaptais",
@@ -1286,11 +1286,11 @@
       },
       "network:sockets": {
         "title": "Atidaryti savo tinklo ryšius",
-        "consequence": "Jis gali klausytis prievadų ir tiesiogiai jungtis prie bet kurios adreso, nereikalaujant, kad Termix tikrintų kiekvieną ryšį."
+        "consequence": "Jis gali klausytis prievadų ir tiesiogiai jungtis prie bet kurios adreso, nereikalaujant, kad Mrfqy Terminal tikrintų kiekvieną ryšį."
       },
       "network:serve": {
         "title": "Priimti ryšius",
-        "consequence": "Jis atidaro prievadą Termix serveryje."
+        "consequence": "Jis atidaro prievadą Mrfqy Terminal serveryje."
       },
       "network:broadcast": {
         "title": "Siųsti tinklo transliacijas",
@@ -1350,11 +1350,11 @@
       },
       "desktop:window": {
         "title": "Atidaryti darbalaukio langus",
-        "consequence": "Tik Termix darbalaukio programoje."
+        "consequence": "Tik Mrfqy Terminal darbalaukio programoje."
       },
       "desktop:local": {
         "title": "Naudoti šį kompiuterį",
-        "consequence": "Gali skaityti ir keisti failus, vykdyti komandas bei atidaryti vietinius prievadus šiame kompiuteryje. Tik Termix darbalaukio programoje."
+        "consequence": "Gali skaityti ir keisti failus, vykdyti komandas bei atidaryti vietinius prievadus šiame kompiuteryje. Tik Mrfqy Terminal darbalaukio programoje."
       },
       "users:impersonate": {
         "title": "Veikti kaip kiti vartotojai",
@@ -1382,14 +1382,14 @@
       },
       "secrets:own": {
         "title": "Saugoti savo slaptažodžius",
-        "consequence": "Šifruojama Termix. Priedas niekada neturi rakto."
+        "consequence": "Šifruojama Mrfqy Terminal. Priedas niekada neturi rakto."
       },
       "config:secrets": {
         "title": "Skaityti serverio saugomas paslaptis",
-        "consequence": "Aplinkos kintamieji ir failai serveryje, išskyrus Termix pačių raktus."
+        "consequence": "Aplinkos kintamieji ir failai serveryje, išskyrus Mrfqy Terminal pačių raktus."
       },
       "settings:read-core": {
-        "title": "Skaityti Termix nustatymus",
+        "title": "Skaityti Mrfqy Terminal nustatymus",
         "consequence": "Serverio nustatymai, ne jūsų serveriai ar prisijungimo duomenys."
       },
       "plugins:read": {
@@ -1524,7 +1524,7 @@
         "minor": "Ji taip pat turi savo ekranus ir saugo savo duomenis, kurie yra atskirti nuo kitų priedų.",
         "none": "Ji nereikalauja jokių specialių prieigos teisių.",
         "uploadTitle": "Įdiegti „{{name}}“ iš failo",
-        "uploadWarning": "Šis failas nebuvo patikrintas ar pasirašytas „Termix“ registro. Įdiekite jį tik jei sukūrėte patys arba pasitikite jo kūrėju."
+        "uploadWarning": "Šis failas nebuvo patikrintas ar pasirašytas „Mrfqy Terminal“ registro. Įdiekite jį tik jei sukūrėte patys arba pasitikite jo kūrėju."
       },
       "confirm": {
         "uninstallTitle": "Pašalinti „{{name}}“?",
@@ -1619,11 +1619,11 @@
       "pinHint": "Laikosi {{version}} ir ignoruoja visus naujinimus, kol tai išjungsite.",
       "pinnedTo": "Pritvirtinta prie {{version}}",
       "legacy": {
-        "notice_one": "1 papildinys sukurtas senesnei Termix versijai ir lieka išjungtas, kol bus atnaujintas: {{names}}.",
-        "notice_few": "{{count}} papildiniai sukurti senesnei Termix versijai ir lieka išjungti, kol bus atnaujinti: {{names}}.",
-        "notice_many": "{{count}} papildinių sukurti senesnei Termix versijai ir lieka išjungti, kol bus atnaujinti: {{names}}.",
-        "notice_other": "{{count}} papildinių sukurti senesnei Termix versijai ir lieka išjungti, kol bus atnaujinti: {{names}}.",
-        "why": "Jie sukurti papildinių API 1, kuri veikė serveryje. Dabar Termix vykdo kiekvieną papildinį atskiru procesu, todėl kiekvienam reikia versijos, skirtos papildinių API 2. Atnaujinkite oficialius čia, o bendruomenės papildiniui paprašykite autoriaus.",
+        "notice_one": "1 papildinys sukurtas senesnei Mrfqy Terminal versijai ir lieka išjungtas, kol bus atnaujintas: {{names}}.",
+        "notice_few": "{{count}} papildiniai sukurti senesnei Mrfqy Terminal versijai ir lieka išjungti, kol bus atnaujinti: {{names}}.",
+        "notice_many": "{{count}} papildinių sukurti senesnei Mrfqy Terminal versijai ir lieka išjungti, kol bus atnaujinti: {{names}}.",
+        "notice_other": "{{count}} papildinių sukurti senesnei Mrfqy Terminal versijai ir lieka išjungti, kol bus atnaujinti: {{names}}.",
+        "why": "Jie sukurti papildinių API 1, kuri veikė serveryje. Dabar Mrfqy Terminal vykdo kiekvieną papildinį atskiru procesu, todėl kiekvienam reikia versijos, skirtos papildinių API 2. Atnaujinkite oficialius čia, o bendruomenės papildiniui paprašykite autoriaus.",
         "guide": "Kaip papildiniai pereina prie API 2",
         "update_one": "Atnaujinti dabar",
         "update_few": "Atnaujinti visus {{count}} dabar",
@@ -1632,16 +1632,16 @@
       },
       "provenance": {
         "verified": "Sukompiliuota patikrinta",
-        "verifiedHint": "Jos sukompiliavimo kilmė pasirašyta Termix registro išleidimo darbo srautu ir atitinka šį failą. Atidaro sukompiliavimą.",
+        "verifiedHint": "Jos sukompiliavimo kilmė pasirašyta Mrfqy Terminal registro išleidimo darbo srautu ir atitinka šį failą. Atidaro sukompiliavimą.",
         "unchecked": "Sukompiliuota nepatikrinta",
         "uncheckedHint": "Jos sukompiliavimo kilmės nebuvo galima patikrinti atsisiunčiant. Jos registro parašas buvo patikrintas."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} jau išleista. 1 papildinys liks išjungtas, kol jį atnaujinsite: {{names}}.",
-        "notice_few": "Termix {{version}} jau išleista. {{count}} papildiniai liks išjungti, kol juos atnaujinsite: {{names}}.",
-        "notice_many": "Termix {{version}} jau išleista. {{count}} papildinių liks išjungti, kol juos atnaujinsite: {{names}}.",
-        "notice_other": "Termix {{version}} jau išleista. {{count}} papildinių liks išjungti, kol juos atnaujinsite: {{names}}.",
-        "needs": "{{name}} (reikia Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} jau išleista. 1 papildinys liks išjungtas, kol jį atnaujinsite: {{names}}.",
+        "notice_few": "Mrfqy Terminal {{version}} jau išleista. {{count}} papildiniai liks išjungti, kol juos atnaujinsite: {{names}}.",
+        "notice_many": "Mrfqy Terminal {{version}} jau išleista. {{count}} papildinių liks išjungti, kol juos atnaujinsite: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} jau išleista. {{count}} papildinių liks išjungti, kol juos atnaujinsite: {{names}}.",
+        "needs": "{{name}} (reikia Mrfqy Terminal {{range}})"
       },
       "version": "Versija",
       "versionPickHint": "Įdiekite senesnę versiją vietoj naujausios. Ji išliks šioje versijoje, kol ją atjungsite.",
@@ -1665,10 +1665,10 @@
         "security": "Saugumas"
       },
       "installedBadge": "Įdiegta",
-      "incompatible": "Reikia naujesnės Termix versijos",
+      "incompatible": "Reikia naujesnės Mrfqy Terminal versijos",
       "features": "Funkcijos",
       "whatItCanDo": "Ką ji gali",
-      "addsToTermix": "Prideda prie Termix",
+      "addsToTermix": "Prideda prie Mrfqy Terminal",
       "addsToTermixHint": "Atsisiuntus, visos šios funkcijos bus pašalintos.",
       "noServerAccess": "Nėra prieigos prie jūsų serverių",
       "searchInstalled": "Ieškoti įdiegtų",
@@ -1686,12 +1686,12 @@
         "hostYourOwn": "Sukurkite savo registratūrą",
         "add": "Pridėti registratūrą",
         "addTitle": "Pridėti registratūrą",
-        "addHint": "Įklijuokite nuorodą į registratūros index.json. Termix ją perskaitys ir parodys raktą, kuriuo pasirašomi priedai. Pridėkite tik registratūras, kurioms pasitikite.",
+        "addHint": "Įklijuokite nuorodą į registratūros index.json. Mrfqy Terminal ją perskaitys ir parodys raktą, kuriuo pasirašomi priedai. Pridėkite tik registratūras, kurioms pasitikite.",
         "urlLabel": "Indekso URL",
         "check": "Patikrinti",
         "addConfirm": "Pasitikėti ir pridėti",
         "added": "Pridėta {{name}}",
-        "customWarning": "Šios registratūros priedai nėra peržiūrėti Termix komandos. Tik registratūros savininkas nusprendžia, kas joje bus. Kiekvienas atsisiuntimas turi būti pasirašytas aukščiau nurodytu raktu.",
+        "customWarning": "Šios registratūros priedai nėra peržiūrėti Mrfqy Terminal komandos. Tik registratūros savininkas nusprendžia, kas joje bus. Kiekvienas atsisiuntimas turi būti pasirašytas aukščiau nurodytu raktu.",
         "keyFingerprint": "Raktas {{keyId}}",
         "pluginCount_one": "{{count}} priedas",
         "pluginCount_few": "{{count}} priedai",
@@ -1702,12 +1702,12 @@
         "alwaysOn": "Visada įjungta",
         "communityHint": "Priedus sukūrė kiti žmonės. Kiekviena versija patikrinama žmogaus ir automatinių tikrinimų prieš ją įtraukiant į sąrašą.",
         "communityConfirmTitle": "Įjungti bendruomenės priedus?",
-        "communityConfirmBody": "Bendruomenės priedus sukūrė kiti žmonės, ne Termix komanda. Kiekviena versija patikrinama žmogaus ir automatinių tikrinimų prieš ją įtraukiant į sąrašą, tačiau klaidos vis tiek gali prasiskverbti. Įdiekite tik priedus, kuriems pasitikite, ir patikrinkite, ko kiekvienas prašo.",
+        "communityConfirmBody": "Bendruomenės priedus sukūrė kiti žmonės, ne Mrfqy Terminal komanda. Kiekviena versija patikrinama žmogaus ir automatinių tikrinimų prieš ją įtraukiant į sąrašą, tačiau klaidos vis tiek gali prasiskverbti. Įdiekite tik priedus, kuriems pasitikite, ir patikrinkite, ko kiekvienas prašo.",
         "communityConfirm": "Įjungti",
         "communityBadge": "Bendruomenė",
         "communityBadgeHint": "Iš bendruomenės registratūros. Sukūrė kiti žmonės ir buvo peržiūrėta prieš įtraukiant į sąrašą.",
         "customBadge": "Nestandartinė",
-        "customBadgeHint": "Iš {{name}}, registratūros, kurią pridėjo administratorius. Neperžiūrėta Termix komandos.",
+        "customBadgeHint": "Iš {{name}}, registratūros, kurią pridėjo administratorius. Neperžiūrėta Mrfqy Terminal komandos.",
         "remove": "Pašalinti",
         "removeTitle": "Pašalinti „{{name}}“?",
         "removeBody": "Jo priedai nebebus rodomi skiltyje „Naršyti“. Vėliau galėsite jį pridėti iš naujo.",
@@ -1720,9 +1720,9 @@
         "allRegistries": "Visi registrai",
         "browseHint": "Įjunkite bendruomenės priedus arba pridėkite savo registrą skirtuke „Registrai“.",
         "looksName": "Bendruomenės išdėstymai ir temos",
-        "looksHint": "Leidžia išdėstymams ir temoms, kurios nėra iš „Termix“, veikti už smėlio dėžės ribų, kaip ir oficialiems. Išdėstymas piešia visą programą, todėl gali matyti ir daryti viską, ką galite ir jūs. Įdiekite tik tas, kurioms pasitikite. Pakeitus tai, perkraukite puslapį.",
+        "looksHint": "Leidžia išdėstymams ir temoms, kurios nėra iš „Mrfqy Terminal“, veikti už smėlio dėžės ribų, kaip ir oficialiems. Išdėstymas piešia visą programą, todėl gali matyti ir daryti viską, ką galite ir jūs. Įdiekite tik tas, kurioms pasitikite. Pakeitus tai, perkraukite puslapį.",
         "looksConfirmTitle": "Leisti bendruomenės išdėstymams veikti už smėlio dėžės ribų?",
-        "looksConfirmBody": "Bendruomenės išdėstymas arba tema veiks puslapyje su pilna prieiga prie „Termix“ kaip prisijungęs vartotojas. Tai gali būti rizikinga. Įjunkite tai tik tada, jei pasitikite įdiegtais išdėstymais ir temomis.",
+        "looksConfirmBody": "Bendruomenės išdėstymas arba tema veiks puslapyje su pilna prieiga prie „Mrfqy Terminal“ kaip prisijungęs vartotojas. Tai gali būti rizikinga. Įjunkite tai tik tada, jei pasitikite įdiegtais išdėstymais ir temomis.",
         "looksConfirm": "Įjungti",
         "looksSaved": "Išsaugota. Perkraukite puslapį, kad pritaikytumėte."
       },
@@ -1753,7 +1753,7 @@
         "downloadsHint": "Kiek kartų išleidimas buvo atsisiųstas. Tai nėra diegimų skaičius."
       },
       "unverified": "Patvirtintas",
-      "unverifiedHint": "Įdiegta iš failo. Termix jo nepatikrino ir nepasirašė.",
+      "unverifiedHint": "Įdiegta iš failo. Mrfqy Terminal jo nepatikrino ir nepasirašė.",
       "reportIssue": "Pranešti apie problemą",
       "reportTo": "Pranešti {{author}}",
       "requestFeature": "Prašyti funkcijos",
@@ -1810,17 +1810,17 @@
         "perPage": "{{count}} puslapyje",
         "perPageLabel": "Priedų skaičius puslapyje"
       },
-      "showUnsupportedHint": "Šie yra išvardyti, tačiau šiai versijai dar nėra išleista. Atnaujinkite Termix, kad galėtumėte juos įdiegti.",
-      "unsupported": "Reikia naujesnės Termix versijos",
-      "unsupportedHint": "Šio priedo nėra išleista šiai Termix versijai. Atnaujinkite Termix, kad galėtumėte jį įdiegti.",
-      "needsTermix": "Reikia Termix {{range}}",
+      "showUnsupportedHint": "Šie yra išvardyti, tačiau šiai versijai dar nėra išleista. Atnaujinkite Mrfqy Terminal, kad galėtumėte juos įdiegti.",
+      "unsupported": "Reikia naujesnės Mrfqy Terminal versijos",
+      "unsupportedHint": "Šio priedo nėra išleista šiai Mrfqy Terminal versijai. Atnaujinkite Mrfqy Terminal, kad galėtumėte jį įdiegti.",
+      "needsTermix": "Reikia Mrfqy Terminal {{range}}",
       "showUnsupported": "Rodyti nepalaikomus ({{count}})",
       "showMore": "Rodyti dar {{count}} (liko {{total}})",
       "memory": {
         "summary": "Atmintis: {{total}} iš {{limit}} | papildiniai {{plugins}} | {{running}} veikia",
         "summaryContainer": "Atmintis: {{total}} iš {{limit}} | įskiepio RSS {{plugins}}, bendra atmintis skaičiuojama kiekvienoje | {{running}} vykdoma",
         "lowTitle": "Šiame serveryje trūksta atminties",
-        "lowBody": "Termix ir jo papildiniai naudoja {{total}} iš {{limit}}. Pridėkite daugiau atminties serveriui arba išjunkite papildinius, kurių nenaudojate.",
+        "lowBody": "Mrfqy Terminal ir jo papildiniai naudoja {{total}} iš {{limit}}. Pridėkite daugiau atminties serveriui arba išjunkite papildinius, kurių nenaudojate.",
         "idle": "Nenaudojamas",
         "idleHint": "Dabar neveikia. Jis paleidžiamas, kai kažkas jo reikia.",
         "keptOn": "Lieka veikiantis: {{reason}}",
@@ -1830,10 +1830,10 @@
     "firstLoad": {
       "title": "Ruošiami papildiniai",
       "progress": "{{done}} iš {{total}}",
-      "hint": "Priedai paleidžiami pirmą kartą. Po to „Termix“ atsidarys iškart.",
+      "hint": "Priedai paleidžiami pirmą kartą. Po to „Mrfqy Terminal“ atsidarys iškart.",
       "skip": "Tęsti"
     },
-    "framesBlocked": "Priedai negali įkelti savo failų. Tikėtina, kad prisijungimo tarpinis serveris prieš „Termix“ juos blokuoja.",
+    "framesBlocked": "Priedai negali įkelti savo failų. Tikėtina, kad prisijungimo tarpinis serveris prieš „Mrfqy Terminal“ juos blokuoja.",
     "framesBlockedHelp": "Kaip išspręsti",
     "framesFailed_one": "Nepavyko įkelti „{{names}}“, todėl jo dalys paslėptos",
     "framesFailed_few": "Nepavyko įkelti {{count}} priedų, todėl jų dalys paslėptos: {{names}}",
@@ -1961,7 +1961,7 @@
     "troubleSigningIn": "Kyla problemų prisijungiant? Sukurkite diagnostikos ataskaitą",
     "reportTab": "Ataskaita",
     "logsTab": "Serverio žurnalai",
-    "intro": "Tai sukuria vieną failą su viskuo, ko Termix reikia norint nustatyti problemą: klaidomis, žurnalais, priedų būsenomis ir užklausų maršrutais iki serverio. Atsisiųskite jį ir pridėkite prie GitHub problemos arba išsiųskite per Discord.",
+    "intro": "Tai sukuria vieną failą su viskuo, ko Mrfqy Terminal reikia norint nustatyti problemą: klaidomis, žurnalais, priedų būsenomis ir užklausų maršrutais iki serverio. Atsisiųskite jį ir pridėkite prie GitHub problemos arba išsiųskite per Discord.",
     "notAdmin": "Serverio žurnalams ir serverio duomenims reikia administratoriaus teisių. Jei problema yra serveryje, paprašykite administratoriaus taip pat sukurti ataskaitą.",
     "signedOut": "Jūs nesate prisijungęs, todėl įtraukiami tik naršyklės duomenys.",
     "whatHappened": "Kas įvyko",
@@ -2019,8 +2019,8 @@
       "plugins": "Versijos ir būsenos serveryje bei naršyklėje",
       "sections": "Papildoma informacija, kurią prideda veikianti priedai",
       "logs": "Serverio žurnalas nuo paleidimo ir naujausios eilutės",
-      "request": "Antraščių pavadinimai, rodantys, kad prieš Termix yra tarpinis serveris",
-      "probes": "Testai, ar Termix ir priedų failai įkeliami",
+      "request": "Antraščių pavadinimai, rodantys, kad prieš Mrfqy Terminal yra tarpinis serveris",
+      "probes": "Testai, ar Mrfqy Terminal ir priedų failai įkeliami",
       "errors": "Neapdorotos klaidos ir blokuojami įkėlimai",
       "console": "Naujausios konsolės eilutės iš puslapio ir priedų",
       "network": "Naujausi užklausos ir jų būsena",

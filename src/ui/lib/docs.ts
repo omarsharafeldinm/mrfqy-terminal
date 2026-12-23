@@ -1,6 +1,7 @@
 import DOCS_PAGES from "./docs-pages.json";
 
-export const DOCS_URL = "https://docs.termix.site";
+/** Mrfqy Terminal: help links open the Mrfqy guide, one section per page key. */
+export const DOCS_URL = "https://mrfqy.com/terminal/guide";
 
 /**
  * Every core docs page the app links to. The docs site checks each one
@@ -10,8 +11,7 @@ export type DocsPage = keyof typeof DOCS_PAGES;
 
 /** Full URL of a core docs page. */
 export function docsUrl(page: DocsPage = "home"): string {
-  const path = DOCS_PAGES[page] ?? "";
-  return path ? `${DOCS_URL}/${path}` : `${DOCS_URL}/`;
+  return page === "home" || !DOCS_PAGES[page] ? DOCS_URL : `${DOCS_URL}#${page}`;
 }
 
 export { DOCS_PAGES };

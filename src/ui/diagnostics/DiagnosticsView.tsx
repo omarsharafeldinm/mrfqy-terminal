@@ -26,7 +26,6 @@ import { copyToClipboard } from "@/lib/clipboard";
 import { docsUrl } from "@/lib/docs";
 import {
   buildIssueUrl,
-  CORE_REPO_URL,
   normalizeGitHubRepo,
 } from "@/lib/issue-url";
 import { getStoredAuth } from "@/auth/Auth";
@@ -184,7 +183,12 @@ export function DiagnosticsView({
   const openIssue = () => {
     if (!report || !data) return;
     download();
-    const url = buildIssueUrl(focusRepo ?? CORE_REPO_URL, {
+    // Mrfqy Terminal: problems with the app itself go to Mrfqy support.
+    if (!focusRepo) {
+      window.open("https://mrfqy.com/support", "_blank", "noopener,noreferrer");
+      return;
+    }
+    const url = buildIssueUrl(focusRepo, {
       template: "bug_report.yml",
       fields: {
         "termix-version": data.version ?? undefined,

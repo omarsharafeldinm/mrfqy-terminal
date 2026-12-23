@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Solis {{current}} no {{total}}",
-    "stageLabel": "Termix iestatīšana",
+    "stageLabel": "Mrfqy Terminal iestatīšana",
     "setupHeading": "Iestatiet savu darbvietu",
     "partialHeading": "Daži jauni iestatījumi",
     "signOut": "Izrakstīties",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Ieslēgts",
     "pluginsChoice_disabled": "Izslēgts",
     "pluginsChoice_remove": "Noņemt",
-    "pluginsConsentTitle": "Palīdzēt uzlabot Termix",
+    "pluginsConsentTitle": "Palīdzēt uzlabot Mrfqy Terminal",
     "pluginsConsentNote": "Jūs varat jebkurā laikā to atslēgt no cilnes Spraudņi.",
     "pluginsApplying": "Jūsu izvēles piemērošana",
     "pluginsSomeFailed": "Dažus spraudņus neizdevās mainīt. Jūs varat tos labot vēlāk no cilnes Spraudņi. Nospiediet Tālāk, lai turpinātu.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Izkārtojumu varat mainīt jebkurā laikā Iestatījumos sadaļā Izskats. Vēlāk papildu izkārtojumus var instalēt no spraudņu cilnes."
   },
   "desktopTray": {
-    "noticeTitle": "Termix joprojām darbojas",
-    "noticeBody": "Aizverot logu, Termix turpina darboties sistēmas joslas ikonā. Lai izslēgtu programmu, atveriet sistēmas joslas ikonas izvēlni un izvēlieties Iziet. Šo funkciju var atspējot Iestatījumos."
+    "noticeTitle": "Mrfqy Terminal joprojām darbojas",
+    "noticeBody": "Aizverot logu, Mrfqy Terminal turpina darboties sistēmas joslas ikonā. Lai izslēgtu programmu, atveriet sistēmas joslas ikonas izvēlni un izvēlieties Iziet. Šo funkciju var atspējot Iestatījumos."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automātiski",
@@ -244,15 +244,15 @@
     "neverBody": "Neizpildīt atjauninājumu pārbaudi. Jūs joprojām varat pārbaudīt manuāli Iestatījumos.",
     "onboardingTitle": "Lietotnes atjauninājumi",
     "onboardingBody": "Tagad darbvirsmas lietotne var atjaunināt pati. Izvēlieties, kā vēlaties saņemt jaunās versijas. To varat mainīt vēlāk Iestatījumos, sadaļā Atjauninājumi.",
-    "onboardingManual": "Šī lietotnes kopija tika instalēta tā, ka to nevar atjaunināt pati, tāpēc Termix paziņos, kad ir iznākusi jauna versija, ar saiti tās lejupielādei.",
+    "onboardingManual": "Šī lietotnes kopija tika instalēta tā, ka to nevar atjaunināt pati, tāpēc Mrfqy Terminal paziņos, kad ir iznākusi jauna versija, ar saiti tās lejupielādei.",
     "download": "Lejupielādēt",
     "restart": "Restartēt tagad",
     "later": "Vēlāk",
-    "available": "Ir pieejams Termix {{version}}",
+    "available": "Ir pieejams Mrfqy Terminal {{version}}",
     "manualHint": "Lejupielādējiet to no izlaišanas lapas un instalējiet virs šīs versijas.",
-    "ready": "Termix {{version}} ir gatavs instalēšanai",
-    "readyHint": "Tas tiks instalēts nākamajā reizi, kad Termix tiks restartēts.",
-    "downloading": "Notiek Termix {{version}} lejupielāde",
+    "ready": "Mrfqy Terminal {{version}} ir gatavs instalēšanai",
+    "readyHint": "Tas tiks instalēts nākamajā reizi, kad Mrfqy Terminal tiks restartēts.",
+    "downloading": "Notiek Mrfqy Terminal {{version}} lejupielāde",
     "downloadProgress": "Lejupielādes gaita",
     "downloadedOf": "{{done}} no {{total}}",
     "speed": "{{speed}}/s",
@@ -415,7 +415,7 @@
     "sshPort": "SSH ports",
     "authMethod": "Autentifikācijas metode",
     "authenticationMethod": "Autentifikācijas metode",
-    "authenticationMethodDesc": "Izvēlieties vienu metodi, ko Termix izmantos šī SSH savienojuma autentifikācijai. Citas metodes netiek mēģinātas automātiski.",
+    "authenticationMethodDesc": "Izvēlieties vienu metodi, ko Mrfqy Terminal izmantos šī SSH savienojuma autentifikācijai. Citas metodes netiek mēģinātas automātiski.",
     "storedCredential": "Saglabātie pieteikšanās dati",
     "selectACredential": "Izvēlieties pieteikšanās datus...",
     "keyTypeLabel": "Atslēgas tips",
@@ -431,7 +431,7 @@
     "replaceKey": "Aizvietot atslēgu",
     "docsLink": "Apskatīt dokumentāciju",
     "agentLabel": "SSH aģents",
-    "agentDesc": "Autentificēties, izmantojot SSH aģentu, kas darbojas Termix serverī (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Aģentam ir jādarbojas mašīnā, kurā ir hostēts Termix.",
+    "agentDesc": "Autentificēties, izmantojot SSH aģentu, kas darbojas Mrfqy Terminal serverī (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Aģentam ir jādarbojas mašīnā, kurā ir hostēts Mrfqy Terminal.",
     "agentAuthenticationDesc": "Izmantot atslēgas no SSH aģenta, lai autentificētu šo savienojumu. Atstājiet ligzdas ceļu tukšu, lai izmantotu SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Aģenta ligzdas ceļš",
     "agentSocketPathPlaceholder": "Atstājiet tukšu, lai izmantotu SSH_AUTH_SOCK",
@@ -842,8 +842,8 @@
     "arrangeUnlockedSwitchedToManual": "Pārslēgts uz manuālo kārtošanu, lai jūsu secība tiktu saglabāta",
     "dragToRearrange": "Velciet, lai pārkārtotu",
     "arrangeUnlocked": "Atbloķēt vilkšanu pārkārtošanai",
-    "webUiBindHostUnreachable": "Jūsu pārlūks nevar sasniegt 127.0.0.1 datorā, kur darbojas Termix, tāpēc šis galapunkts neielādēsies. Izmantojiet adresi, uz kuru šis dators atbild, piemēram, 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "No šī pārlūka uz priekšu virzītais savienojums būtu sasniedzams tajā pašā hosta nosaukumā, no kura tiek apkalpots Termix, tāpēc tunelētajai pakalpojumu saņemtu jūsu Termix sesiju. Sīkdatnes ignorē portu. Šis galapunkts atteiksies atvērties šeit; tas darbojas no Termix desktop lietotnes vai kad Termix tiek atvērts vietnē localhost.",
+    "webUiBindHostUnreachable": "Jūsu pārlūks nevar sasniegt 127.0.0.1 datorā, kur darbojas Mrfqy Terminal, tāpēc šis galapunkts neielādēsies. Izmantojiet adresi, uz kuru šis dators atbild, piemēram, 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "No šī pārlūka uz priekšu virzītais savienojums būtu sasniedzams tajā pašā hosta nosaukumā, no kura tiek apkalpots Mrfqy Terminal, tāpēc tunelētajai pakalpojumu saņemtu jūsu Mrfqy Terminal sesiju. Sīkdatnes ignorē portu. Šis galapunkts atteiksies atvērties šeit; tas darbojas no Mrfqy Terminal desktop lietotnes vai kad Mrfqy Terminal tiek atvērts vietnē localhost.",
     "webUiErrorLabelRequired": "Galapunktam {{row}} ir nepieciešama etiķete.",
     "webUiErrorLabelDuplicate": "Katram galapunktam ir jābūt unikālam nosaukumam.",
     "webUiErrorPortRange": "Galapunktam {{row}} ir nepieciešams ports no 1 līdz 65535.",
@@ -869,7 +869,7 @@
     "speedSearchList": "Hostu saraksts. Rakstiet vai nospiediet /, lai meklētu.",
     "openFromLink": {
       "title": "Atvērt {{name}}?",
-      "description": "Saite lūdza Termix izveidot savienojumu ar šo serveri.",
+      "description": "Saite lūdza Mrfqy Terminal izveidot savienojumu ar šo serveri.",
       "confirm": "Savienoties"
     }
   },
@@ -1013,8 +1013,8 @@
     "retrySecondFactorUI": "Pārlādēt verifikācijas metodes",
     "localDesktopSignedOut": "Vietējā darbvirsmas sesija izbeigta",
     "localDesktopUnavailable": "Vietējā darbvirsmas sesija nav pieejama",
-    "localDesktopSignedOutDesc": "Jūs izrakstījāties no vietējās darbvirsmas sesijas. Turpiniet lokāli, lai atkal izmantotu šīs ierīces iebūvēto Termix serveri.",
-    "localDesktopUnavailableDesc": "Termix nevarēja uzsākt vietējo darbvirsmas sesiju. Mēģiniet to vēlreiz, nevis reģistrējiet jaunu kontu.",
+    "localDesktopSignedOutDesc": "Jūs izrakstījāties no vietējās darbvirsmas sesijas. Turpiniet lokāli, lai atkal izmantotu šīs ierīces iebūvēto Mrfqy Terminal serveri.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal nevarēja uzsākt vietējo darbvirsmas sesiju. Mēģiniet to vēlreiz, nevis reģistrējiet jaunu kontu.",
     "continueLocalDesktop": "Turpināt ar vietējo darbvirsmu",
     "retryLocalDesktop": "Mēģināt vēlreiz ar vietējo darbvirsmas sesiju"
   },
@@ -1033,8 +1033,8 @@
     "acceptNewKey": "Pieņemt jauno atslēgu un turpināt"
   },
   "errors": {
-    "databaseConnection": "Termix serveris neatbild",
-    "embeddedServerFailed": "Termix vietējais serveris nevarēja palaisties",
+    "databaseConnection": "Mrfqy Terminal serveris neatbild",
+    "embeddedServerFailed": "Mrfqy Terminal vietējais serveris nevarēja palaisties",
     "unknownError": "Nezināma kļūda",
     "syncedHostMissing": "Sinhronizētais mezgls neeksistē saistītajā serverī",
     "linkedServerUnreachable": "Saistītais serveris nav sasniedzams",
@@ -1058,14 +1058,14 @@
     "sessionExpiredLogin": "Sesija ir beigusies. Lūdzu, pieteikties vēlreiz."
   },
   "messages": {
-    "registrationDisabled": "Jums vēl nav Termix konta. Lūdziet administratoru ieslēgt automātisko ārējo kontu izveidi.",
+    "registrationDisabled": "Jums vēl nav Mrfqy Terminal konta. Lūdziet administratoru ieslēgt automātisko ārējo kontu izveidi.",
     "userNotAllowed": "Jūsu kontam nav atļauts reģistrēties. Lūdzu, sazinieties ar administratoru.",
     "databaseConnectionFailed": "Tas varētu vēl sākties vai ir apstājies. Šī lapa turpina mēģināt un automātiski atsāks darbu, kad serveris būs pieejams.",
-    "embeddedServerPortInUse": "Ports {{port}} jau tiek izmantots citā programmā. Parasti tas ir Termix Docker konteineris vai iepriekšējās sesijas Termix process. Aizveriet to un restartējiet Termix.",
-    "embeddedServerPortInUseUnknownPort": "Viens no portiem, kurus Termix nepieciešams, jau tiek izmantots citā programmā. Aizveriet to, kas to izmanto, un restartējiet Termix.",
-    "embeddedServerOldDatabase": "Jūsu vietējie dati ir no Termix 2.8 vai vecākas versijas, un tiem vispirms ir jāiziet cauri 2.9 versijai. Instalējiet Termix 2.9.1, atveriet to vienu reizi, lai tas pārvietotu jūsu datus, pēc tam atkal atjauniniet uz šo versiju.",
-    "embeddedServerCrashed": "Vietējais serveris negaidīti apstājās. Restartējiet Termix. Ja tas turpinās atkārtoties, zemāk redzamās rindas un žurnāla (log) mape parāda iemeslu.",
-    "embeddedServerNativeModule": "Termix daļa neatbilst šai lietotnes versijai. Tas notiek, kad jauna pārnēsājama lietotne tiek izpakota virs vecās. Pārinstalējiet Termix vai izpakojiet pārnēsājamo lietotni tukšā mapē.",
+    "embeddedServerPortInUse": "Ports {{port}} jau tiek izmantots citā programmā. Parasti tas ir Mrfqy Terminal Docker konteineris vai iepriekšējās sesijas Mrfqy Terminal process. Aizveriet to un restartējiet Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Viens no portiem, kurus Mrfqy Terminal nepieciešams, jau tiek izmantots citā programmā. Aizveriet to, kas to izmanto, un restartējiet Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Jūsu vietējie dati ir no Mrfqy Terminal 2.8 vai vecākas versijas, un tiem vispirms ir jāiziet cauri 2.9 versijai. Instalējiet Mrfqy Terminal 2.9.1, atveriet to vienu reizi, lai tas pārvietotu jūsu datus, pēc tam atkal atjauniniet uz šo versiju.",
+    "embeddedServerCrashed": "Vietējais serveris negaidīti apstājās. Restartējiet Mrfqy Terminal. Ja tas turpinās atkārtoties, zemāk redzamās rindas un žurnāla (log) mape parāda iemeslu.",
+    "embeddedServerNativeModule": "Mrfqy Terminal daļa neatbilst šai lietotnes versijai. Tas notiek, kad jauna pārnēsājama lietotne tiek izpakota virs vecās. Pārinstalējiet Mrfqy Terminal vai izpakojiet pārnēsājamo lietotni tukšā mapē.",
     "embeddedServerLastLines": "Pēdējās rindas no vietējā servera",
     "embeddedServerOpenLogFolder": "Atvērt žurnāla mapi",
     "resetCodeSent": "Atiestatīšanas kods nosūtīts uz Docker žurnāliem",
@@ -1196,7 +1196,7 @@
         "missing": "Neviens instalēts spraudnis nepiedāvā šo izkārtojumu.",
         "disabled": "Spraudnis, kas piedāvā šo izkārtojumu, ir izslēgts.",
         "blocked": "Spraudnis, kas piedāvā šo izkārtojumu, gaida kaut ko, kas tam nepieciešams.",
-        "incompatible": "Spraudnis, kas piedāvā šo izkārtojumu, nestrādā ar šo Termix versiju.",
+        "incompatible": "Spraudnis, kas piedāvā šo izkārtojumu, nestrādā ar šo Mrfqy Terminal versiju.",
         "failed": "Izkārtojums neizdevās palaist.",
         "crashed": "Izkārtojums divas reizes sabruka, zīmējot lietotni."
       },
@@ -1217,7 +1217,7 @@
       },
       "process:spawn": {
         "title": "Palaikt programmas šajā datorā",
-        "consequence": "Programmas tiek palaistas pašā Termix serverī, nevis jūsu serveros."
+        "consequence": "Programmas tiek palaistas pašā Mrfqy Terminal serverī, nevis jūsu serveros."
       },
       "users:write": {
         "title": "Izveidot un mainīt lietotāju kontus",
@@ -1241,11 +1241,11 @@
       },
       "system:tls": {
         "title": "Pārvaldīt sertifikātus",
-        "consequence": "Tas var aizstāt sertifikātu, ko Termix izmanto HTTPS, un atbildēt uz domēna pārbaudēm no sertifikātu izsniedzējiem."
+        "consequence": "Tas var aizstāt sertifikātu, ko Mrfqy Terminal izmanto HTTPS, un atbildēt uz domēna pārbaudēm no sertifikātu izsniedzējiem."
       },
       "device:serial": {
         "title": "Piekļūt sērijveida un USB ierīcēm",
-        "consequence": "Tas var atvērt fizisku sērijveida portu datorā, kurā darbojas Termix."
+        "consequence": "Tas var atvērt fizisku sērijveida portu datorā, kurā darbojas Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Eksportēt hostus ar to noslēpumiem",
@@ -1269,11 +1269,11 @@
       },
       "network:sockets": {
         "title": "Atvērt savus tīkla savienojumus",
-        "consequence": "Tas var klausīties uz portiem un tieši savienoties ar jebkuru adresi, neļaujot Termix pārbaudīt katru savienojumu."
+        "consequence": "Tas var klausīties uz portiem un tieši savienoties ar jebkuru adresi, neļaujot Mrfqy Terminal pārbaudīt katru savienojumu."
       },
       "network:serve": {
         "title": "Pieņemt savienojumus",
-        "consequence": "Tas atver portu Termix serverī."
+        "consequence": "Tas atver portu Mrfqy Terminal serverī."
       },
       "network:broadcast": {
         "title": "Nosūtīt tīkla plašsaziņas ziņojumus",
@@ -1333,11 +1333,11 @@
       },
       "desktop:window": {
         "title": "Atvērt darbvirsmas logus",
-        "consequence": "Tikai Termix darbvirsmas lietotnē."
+        "consequence": "Tikai Mrfqy Terminal darbvirsmas lietotnē."
       },
       "desktop:local": {
         "title": "Izmantot šo datoru",
-        "consequence": "Var lasīt un mainīt failus, palaist komandrindu un atvērt lokālus portus šajā datorā. Tikai Termix darbvirsmas lietotnē."
+        "consequence": "Var lasīt un mainīt failus, palaist komandrindu un atvērt lokālus portus šajā datorā. Tikai Mrfqy Terminal darbvirsmas lietotnē."
       },
       "users:impersonate": {
         "title": "Rīkoties kā citi lietotāji",
@@ -1365,14 +1365,14 @@
       },
       "secrets:own": {
         "title": "Glabāt savus noslēpumus",
-        "consequence": "Šifrēts ar Termix. Spraudnis nekad nesatur atslēgu."
+        "consequence": "Šifrēts ar Mrfqy Terminal. Spraudnis nekad nesatur atslēgu."
       },
       "config:secrets": {
         "title": "Lasīt servera glabātos noslēpumus",
-        "consequence": "Vides mainīgie un faili uz servera, izņemot Termix paša atslēgas."
+        "consequence": "Vides mainīgie un faili uz servera, izņemot Mrfqy Terminal paša atslēgas."
       },
       "settings:read-core": {
-        "title": "Lasīt Termix iestatījumus",
+        "title": "Lasīt Mrfqy Terminal iestatījumus",
         "consequence": "Servera iestatījumi, nevis jūsu hosti vai pieteikšanās dati."
       },
       "plugins:read": {
@@ -1496,7 +1496,7 @@
         "minor": "Tāpat tas pievieno savus ekrānus un glabā savus datus, kas ir atdalīti no citiem spraudņiem.",
         "none": "Tas neprasa nekādu īpašu piekļuvi.",
         "uploadTitle": "Instalēt {{name}} no faila",
-        "uploadWarning": "Šo failu nav pārbaudījis vai parakstījis Termix reģistrs. Instalējiet to tikai tad, ja to esat izveidojis pats vai uzticieties tam, kurš to ir izveidojis."
+        "uploadWarning": "Šo failu nav pārbaudījis vai parakstījis Mrfqy Terminal reģistrs. Instalējiet to tikai tad, ja to esat izveidojis pats vai uzticieties tam, kurš to ir izveidojis."
       },
       "confirm": {
         "uninstallTitle": "Atinstalēt {{name}}?",
@@ -1585,10 +1585,10 @@
       "pinHint": "Saglabā {{version}} un izlaiž visus atjauninājumus, līdz šī opcija tiek izslēgta.",
       "pinnedTo": "Fiksēts uz {{version}}",
       "legacy": {
-        "notice_zero": "0 spraudņi tika izveidoti vecākai Termix versijai un paliek izslēgti, līdz tie tiek atjaunināti: {{names}}.",
-        "notice_one": "1 spraudnis tika izveidots vecākai Termix versijai un paliek izslēgts, līdz tas tiek atjaunināts: {{names}}.",
-        "notice_other": "{{count}} spraudņi tika izveidoti vecākai Termix versijai un paliek izslēgti, līdz tie tiek atjaunināti: {{names}}.",
-        "why": "Tie tika izveidoti spraudņu API 1, kas darbojās servera iekšienē. Tagad Termix palaiž katru spraudni savā procesā, tāpēc katram ir nepieciešama versija, kas izveidota spraudņu API 2. Atjauniniet oficiālos šeit un lūdziet kopienas spraudņa autoram jaunu versiju.",
+        "notice_zero": "0 spraudņi tika izveidoti vecākai Mrfqy Terminal versijai un paliek izslēgti, līdz tie tiek atjaunināti: {{names}}.",
+        "notice_one": "1 spraudnis tika izveidots vecākai Mrfqy Terminal versijai un paliek izslēgts, līdz tas tiek atjaunināts: {{names}}.",
+        "notice_other": "{{count}} spraudņi tika izveidoti vecākai Mrfqy Terminal versijai un paliek izslēgti, līdz tie tiek atjaunināti: {{names}}.",
+        "why": "Tie tika izveidoti spraudņu API 1, kas darbojās servera iekšienē. Tagad Mrfqy Terminal palaiž katru spraudni savā procesā, tāpēc katram ir nepieciešama versija, kas izveidota spraudņu API 2. Atjauniniet oficiālos šeit un lūdziet kopienas spraudņa autoram jaunu versiju.",
         "guide": "Kā spraudņi pāriet uz API 2",
         "update_zero": "Atjaunināt visus {{count}} tagad",
         "update_one": "Atjaunināt to tagad",
@@ -1596,15 +1596,15 @@
       },
       "provenance": {
         "verified": "Veidošana pārbaudīta",
-        "verifiedHint": "Tā veidošanas izcelsme ir parakstīta ar Termix reģistra izlaišanas darbplūsmu un atbilst šim failam. Atver veidošanu.",
+        "verifiedHint": "Tā veidošanas izcelsme ir parakstīta ar Mrfqy Terminal reģistra izlaišanas darbplūsmu un atbilst šim failam. Atver veidošanu.",
         "unchecked": "Veidošana nepārbaudīta",
         "uncheckedHint": "Tā veidošanas izcelsmi nevarēja pārbaudīt lejupielādes laikā. Tā reģistra paraksts bija."
       },
       "updateCheck": {
-        "notice_zero": "Termix {{version}} ir pieejams. 0 spraudņi paliks izslēgti, līdz tos atjaunināsit: {{names}}.",
-        "notice_one": "Termix {{version}} ir pieejams. 1 spraudnis paliks izslēgts, līdz to atjaunināsit: {{names}}.",
-        "notice_other": "Termix {{version}} ir pieejams. {{count}} spraudņi paliks izslēgti, līdz tos atjaunināsit: {{names}}.",
-        "needs": "{{name}} (nepieciešama Termix {{range}})"
+        "notice_zero": "Mrfqy Terminal {{version}} ir pieejams. 0 spraudņi paliks izslēgti, līdz tos atjaunināsit: {{names}}.",
+        "notice_one": "Mrfqy Terminal {{version}} ir pieejams. 1 spraudnis paliks izslēgts, līdz to atjaunināsit: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} ir pieejams. {{count}} spraudņi paliks izslēgti, līdz tos atjaunināsit: {{names}}.",
+        "needs": "{{name}} (nepieciešama Mrfqy Terminal {{range}})"
       },
       "version": "Versija",
       "versionPickHint": "Uzstādīt vecāku izlaidumu nevis jaunāko. Tas paliks šajā versijā, līdz tā tiks atfiksēta.",
@@ -1628,10 +1628,10 @@
         "security": "Drošība"
       },
       "installedBadge": "Uzstādīts",
-      "incompatible": "Nepieciešams jaunāks Termix",
+      "incompatible": "Nepieciešams jaunāks Mrfqy Terminal",
       "features": "Funkcijas",
       "whatItCanDo": "Ko tas spēj",
-      "addsToTermix": "Pievieno Termix",
+      "addsToTermix": "Pievieno Mrfqy Terminal",
       "addsToTermixHint": "Ja noņem uzstādījumu, visas šīs funkcijas pazudīs.",
       "noServerAccess": "Nav piekļuves jūsu serveriem",
       "searchInstalled": "Meklēt uzstādītos",
@@ -1649,12 +1649,12 @@
         "hostYourOwn": "Izvietojiet savu reģistru",
         "add": "Pievienot reģistru",
         "addTitle": "Pievienot reģistru",
-        "addHint": "Ielīmējiet saiti uz reģistra index.json. Termix to nolasīs un parādīs atslēgu, ar kuru tas paraksta spraudņus. Pievienojiet tikai reģistrus no cilvēkiem, kam uzticat.",
+        "addHint": "Ielīmējiet saiti uz reģistra index.json. Mrfqy Terminal to nolasīs un parādīs atslēgu, ar kuru tas paraksta spraudņus. Pievienojiet tikai reģistrus no cilvēkiem, kam uzticat.",
         "urlLabel": "Indeksa URL",
         "check": "Pārbaudīt",
         "addConfirm": "Uzticēties un pievienot",
         "added": "Pievienots {{name}}",
-        "customWarning": "Spraudņi no šī reģistra netiek pārskatīti Termix komandas. Tikai reģistra īpašnieks nosaka, kas tajā atrodas. Katrai lejupielādei ir jābūt parakstītai ar augstāk minēto atslēgu.",
+        "customWarning": "Spraudņi no šī reģistra netiek pārskatīti Mrfqy Terminal komandas. Tikai reģistra īpašnieks nosaka, kas tajā atrodas. Katrai lejupielādei ir jābūt parakstītai ar augstāk minēto atslēgu.",
         "keyFingerprint": "Atslēga {{keyId}}",
         "pluginCount_zero": "0 spraudņi",
         "pluginCount_one": "{{count}} spraudnis",
@@ -1664,12 +1664,12 @@
         "alwaysOn": "Vienmēr ieslēgts",
         "communityHint": "Spraudņus izstrādājuši citi cilvēki. Katru versiju pirms iekļaušanas sarakstā pārbauda cilvēks un automatizētie pārbaudes.",
         "communityConfirmTitle": "Ieslēgt kopienas spraudņus?",
-        "communityConfirmBody": "Kopienas spraudņus izstrādājuši citi cilvēki, nevis Termix komanda. Katru versiju pirms iekļaušanas sarakstā pārbauda cilvēks un automatizētie pārbaudes, taču kļūdas var tikt cauri. Instalējiet tikai spraudņus, kam uzticat, un pārbaudiet, ko katrs no tiem pieprasa.",
+        "communityConfirmBody": "Kopienas spraudņus izstrādājuši citi cilvēki, nevis Mrfqy Terminal komanda. Katru versiju pirms iekļaušanas sarakstā pārbauda cilvēks un automatizētie pārbaudes, taču kļūdas var tikt cauri. Instalējiet tikai spraudņus, kam uzticat, un pārbaudiet, ko katrs no tiem pieprasa.",
         "communityConfirm": "Ieslēgt",
         "communityBadge": "Kopiena",
         "communityBadgeHint": "No kopienas reģistra. Izstrādājis cits cilvēks un pārskatīts pirms iekļaušanas sarakstā.",
         "customBadge": "Pielāgots",
-        "customBadgeHint": "No {{name}}, reģistra, ko pievienoja administrators. Nepārskatīts Termix komandas.",
+        "customBadgeHint": "No {{name}}, reģistra, ko pievienoja administrators. Nepārskatīts Mrfqy Terminal komandas.",
         "remove": "Noņemt",
         "removeTitle": "Noņemt {{name}}?",
         "removeBody": "Tā spraudņi vairs neparādīsies sadaļā „Pārlūkot”. To varat pievienot vēlāk.",
@@ -1682,9 +1682,9 @@
         "allRegistries": "Visi reģistri",
         "browseHint": "Ieslēdziet kopienas spraudņus vai pievienojiet savu reģistru cilnē „Reģistri”.",
         "looksName": "Kopienas izkārtojumi un temas",
-        "looksHint": "Ļauj izkārtojumiem un temām, kas nav no Termix, darboties ārpus drošības vides, tāpat kā oficiālajiem. Izkārtojums zīmē visu lietotni, tāpēc tam ir piekļuve un iespējas, kas ir arī jums. Instalējiet tikai tos, kam uzticat. Pēc šīs izmaiņas pārlādējiet lapu.",
+        "looksHint": "Ļauj izkārtojumiem un temām, kas nav no Mrfqy Terminal, darboties ārpus drošības vides, tāpat kā oficiālajiem. Izkārtojums zīmē visu lietotni, tāpēc tam ir piekļuve un iespējas, kas ir arī jums. Instalējiet tikai tos, kam uzticat. Pēc šīs izmaiņas pārlādējiet lapu.",
         "looksConfirmTitle": "Ļaut kopienas izkārtojumiem darboties ārpus drošības vides?",
-        "looksConfirmBody": "Kopienas izkārtojums vai tēma darbosies lapā ar pilnu piekļuvi Termix kā pašlaik pieteikušajam lietotājam. Tas var būt riskanti. Ieslēdziet šo opciju tikai tad, ja uzticat instalētajiem izkārtojumiem un temām.",
+        "looksConfirmBody": "Kopienas izkārtojums vai tēma darbosies lapā ar pilnu piekļuvi Mrfqy Terminal kā pašlaik pieteikušajam lietotājam. Tas var būt riskanti. Ieslēdziet šo opciju tikai tad, ja uzticat instalētajiem izkārtojumiem un temām.",
         "looksConfirm": "Ieslēgt",
         "looksSaved": "Saglabāts. Pārlādējiet lapu, lai izmaiņas stāsp spēkā."
       },
@@ -1712,7 +1712,7 @@
         "downloadsHint": "Cik reižu izlaidums tika lejupielādēts. Tas nav instalāciju skaits."
       },
       "unverified": "Nav verificēts",
-      "unverifiedHint": "Instalēts no faila. Termix to nav pārbaudījis vai parakstījis.",
+      "unverifiedHint": "Instalēts no faila. Mrfqy Terminal to nav pārbaudījis vai parakstījis.",
       "reportIssue": "Ziņot par problēmu",
       "reportTo": "Ziņot {{author}}",
       "requestFeature": "Pieprasīt funkciju",
@@ -1768,17 +1768,17 @@
         "perPage": "{{count}} lapā",
         "perPageLabel": "Spraudņi lapā"
       },
-      "showUnsupportedHint": "Šie ir uzskaitīti, bet šajā versijā vēl nav pieejams neviens izlaidums. Atjauniniet Termix, lai tos instalētu.",
-      "unsupported": "Nepieciešams jaunāks Termix",
-      "unsupportedHint": "Šī spraudņa izlaidums nestrādā šajā Termix versijā. Atjauniniet Termix, lai to instalētu.",
-      "needsTermix": "Nepieciešams Termix {{range}}",
+      "showUnsupportedHint": "Šie ir uzskaitīti, bet šajā versijā vēl nav pieejams neviens izlaidums. Atjauniniet Mrfqy Terminal, lai tos instalētu.",
+      "unsupported": "Nepieciešams jaunāks Mrfqy Terminal",
+      "unsupportedHint": "Šī spraudņa izlaidums nestrādā šajā Mrfqy Terminal versijā. Atjauniniet Mrfqy Terminal, lai to instalētu.",
+      "needsTermix": "Nepieciešams Mrfqy Terminal {{range}}",
       "showUnsupported": "Rādīt neatbalstītos ({{count}})",
       "showMore": "Rādīt vēl {{count}} (atlicis {{total}})",
       "memory": {
         "summary": "Atmiņa: {{total}} no {{limit}} | spraudņi {{plugins}} | {{running}} darbojas",
         "summaryContainer": "Atmiņa: {{total}} no {{limit}} | spraudņa RSS {{plugins}}, kopīgo atmiņu ieskaita katrā | {{running}} darbojas",
         "lowTitle": "Šim serverim ir maz atmiņas",
-        "lowBody": "Termix un tā spraudņi izmanto {{total}} no {{limit}}. Piešķiriet serverim vairāk atmiņas vai izslēdziet spraudņus, kurus neizmantojat.",
+        "lowBody": "Mrfqy Terminal un tā spraudņi izmanto {{total}} no {{limit}}. Piešķiriet serverim vairāk atmiņas vai izslēdziet spraudņus, kurus neizmantojat.",
         "idle": "Dīkstāvē",
         "idleHint": "Pašlaik nedarbojas. Tas sākas, kad kaut kas to nepieciešams.",
         "keptOn": "Paliek darboties: {{reason}}",
@@ -1788,10 +1788,10 @@
     "firstLoad": {
       "title": "Sagatavo spraudņus",
       "progress": "{{done}} no {{total}}",
-      "hint": "Papildinājumi tiek palaisti pirmo reizi. Pēc šī procesa Termix atvērsies uzreiz.",
+      "hint": "Papildinājumi tiek palaisti pirmo reizi. Pēc šī procesa Mrfqy Terminal atvērsies uzreiz.",
       "skip": "Turpināt"
     },
-    "framesBlocked": "Papildinājumi nevar ielādēt savus failus. Iespējams, Termix priekšā esošs pieteikšanās starpniekserveris tos bloķē.",
+    "framesBlocked": "Papildinājumi nevar ielādēt savus failus. Iespējams, Mrfqy Terminal priekšā esošs pieteikšanās starpniekserveris tos bloķē.",
     "framesBlockedHelp": "Kā novērst",
     "framesFailed_zero": "Papildinājumi nevarēja ielādēties, tāpēc to elementi ir paslēpti: {{names}}",
     "framesFailed_one": "{{names}} nevarēja ielādēties, tāpēc tā elementi ir paslēpti",
@@ -1911,7 +1911,7 @@
     "troubleSigningIn": "Grūtības pieteikties? Izveidojiet diagnostikas ziņojumu",
     "reportTab": "Ziņojums",
     "logsTab": "Servera žurnāli",
-    "intro": "Tiek izveidota viena faila ar informāciju, kas Termix nepieciešama problēmas noteikšanai: kļūdas, žurnāli, spraudņu stāvokļi un pieprasījumu ceļš uz serveri. Atvelciet to un pievienojiet GitHub problēmai vai nosūtiet Discord.",
+    "intro": "Tiek izveidota viena faila ar informāciju, kas Mrfqy Terminal nepieciešama problēmas noteikšanai: kļūdas, žurnāli, spraudņu stāvokļi un pieprasījumu ceļš uz serveri. Atvelciet to un pievienojiet GitHub problēmai vai nosūtiet Discord.",
     "notAdmin": "Servera žurnāli un servera detaļas prasa administratora tiesības. Ja problēma ir serverī, lūdziet administratoru izveidot ziņojumu arī viņam.",
     "signedOut": "Jūs neesat pieteicies, tāpēc tiek iekļauta tikai pārlūkprogrammas daļa.",
     "whatHappened": "Kas notika",
@@ -1969,8 +1969,8 @@
       "plugins": "Versijas un stāvokļi serverī un pārlūkprogrammā",
       "sections": "Papildinformācija, ko pievieno aktivizētie spraudņi",
       "logs": "Servera žurnāls kopš palaišanas un jaunākās rindas",
-      "request": "Virsrakstu nosaukumi, kas norāda uz proxy priekšā Termix",
-      "probes": "Pārbaudes, kas nosaka, vai Termix un spraudņu faili ielādējas",
+      "request": "Virsrakstu nosaukumi, kas norāda uz proxy priekšā Mrfqy Terminal",
+      "probes": "Pārbaudes, kas nosaka, vai Mrfqy Terminal un spraudņu faili ielādējas",
       "errors": "Neapstrādātas kļūdas un bloķētas ielādes",
       "console": "Jaunākās konsoles rindas no lapas un spraudņiem",
       "network": "Jaunākie pieprasījumi un to statusi",

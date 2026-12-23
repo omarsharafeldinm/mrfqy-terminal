@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Vaihe {{current}} / {{total}}",
-    "stageLabel": "Termix-asetukset",
+    "stageLabel": "Mrfqy Terminal-asetukset",
     "setupHeading": "Työtilan määritys",
     "partialHeading": "Muutama uusi asia määritettävänä",
     "signOut": "Kirjaudu ulos",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Käytössä",
     "pluginsChoice_disabled": "Pois käytöstä",
     "pluginsChoice_remove": "Poista",
-    "pluginsConsentTitle": "Auta parantamaan Termixiä",
+    "pluginsConsentTitle": "Auta parantamaan Mrfqy Terminal",
     "pluginsConsentNote": "Voit poistaa tämän käytöstä milloin tahansa Lisäosat-välilehdeltä.",
     "pluginsApplying": "Valintojesi soveltaminen",
     "pluginsSomeFailed": "Joitakin lisäosia ei voitu muuttaa. Voit korjata ne myöhemmin Lisäosat-välilehdeltä. Paina Seuraava jatkaaksesi.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Voit muuttaa asettelua milloin tahansa Asetukset-kohtaan Ulkonäkö. Lisää asetteluja voidaan asentaa myöhemmin Lisäosat-välilehdeltä."
   },
   "desktopTray": {
-    "noticeTitle": "Termix on edelleen käynnissä",
-    "noticeBody": "Ikkunan sulkeminen pitää Termixin käynnissä ilmoitusalueella. Lopettaaksesi ohjelman, avaa ilmoitusalueen kuvakkeen valikko ja valitse Lopeta. Voit poistaa tämän toiminnon käytöstä Asetuksissa."
+    "noticeTitle": "Mrfqy Terminal on edelleen käynnissä",
+    "noticeBody": "Ikkunan sulkeminen pitää Mrfqy Terminal käynnissä ilmoitusalueella. Lopettaaksesi ohjelman, avaa ilmoitusalueen kuvakkeen valikko ja valitse Lopeta. Voit poistaa tämän toiminnon käytöstä Asetuksissa."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automaattinen",
@@ -244,15 +244,15 @@
     "neverBody": "Älä tarkista päivityksiä. Voit silti tarkistaa päivitykset manuaalisesti Asetuksista.",
     "onboardingTitle": "Sovelluspäivitykset",
     "onboardingBody": "Työpöytäsovellus voi nyt päivittää itsensä. Valitse, miten haluat uusien versioiden tulevan. Voit muuttaa tätä myöhemmin Asetukset > Päivitykset -kohdasta.",
-    "onboardingManual": "Tämä sovelluksen kopio on asennettu tavalla, joka ei tue automaattista päivitystä, joten Termix ilmoittaa, kun uusi versio on saatavilla, ja antaa linkin sen lataamiseen.",
+    "onboardingManual": "Tämä sovelluksen kopio on asennettu tavalla, joka ei tue automaattista päivitystä, joten Mrfqy Terminal ilmoittaa, kun uusi versio on saatavilla, ja antaa linkin sen lataamiseen.",
     "download": "Lataa",
     "restart": "Käynnistä uudelleen nyt",
     "later": "Myöhemmin",
-    "available": "Termix {{version}} on saatavilla",
+    "available": "Mrfqy Terminal {{version}} on saatavilla",
     "manualHint": "Lataa se julkaisusivulta ja asenna se tämän päälle.",
-    "ready": "Termix {{version}} on valmis asennettavaksi",
-    "readyHint": "Se asennetaan seuraavan kerran, kun Termix käynnistetään uudelleen.",
-    "downloading": "Ladataan Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} on valmis asennettavaksi",
+    "readyHint": "Se asennetaan seuraavan kerran, kun Mrfqy Terminal käynnistetään uudelleen.",
+    "downloading": "Ladataan Mrfqy Terminal {{version}}",
     "downloadProgress": "Latauksen edistyminen",
     "downloadedOf": "{{done}} / {{total}}",
     "speed": "{{speed}}/s",
@@ -411,7 +411,7 @@
     "sshPort": "SSH-portti",
     "authMethod": "Todennustapa",
     "authenticationMethod": "Todennustapa",
-    "authenticationMethodDesc": "Valitse yksi tapa, jota Termix käyttää tämän SSH-yhteyden todentamiseen. Muita tapoja ei kokeilla automaattisesti.",
+    "authenticationMethodDesc": "Valitse yksi tapa, jota Mrfqy Terminal käyttää tämän SSH-yhteyden todentamiseen. Muita tapoja ei kokeilla automaattisesti.",
     "storedCredential": "Tallennettu tunnistetieto",
     "selectACredential": "Valitse tunnistetieto...",
     "keyTypeLabel": "Avaimen tyyppi",
@@ -427,7 +427,7 @@
     "replaceKey": "Korvaa avain",
     "docsLink": "Näytä dokumentaatio",
     "agentLabel": "SSH Agent",
-    "agentDesc": "Todenna SSH-agentin avulla, joka on käynnissä Termix-palvelimella (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agentin on oltava käynnissä koneella, jossa Termix on isännöity.",
+    "agentDesc": "Todenna SSH-agentin avulla, joka on käynnissä Mrfqy Terminal-palvelimella (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agentin on oltava käynnissä koneella, jossa Mrfqy Terminal on isännöity.",
     "agentAuthenticationDesc": "Käytä SSH-agentin avaimia tämän yhteyden todentamiseen. Jätä socket-polku tyhjäksi käyttääksesi SSH_AUTH_SOCKia.",
     "agentSocketPathLabel": "Agentin socket-polku",
     "agentSocketPathPlaceholder": "Jätä tyhjäksi käyttääksesi SSH_AUTH_SOCKia",
@@ -831,7 +831,7 @@
     "dragToRearrange": "Vedä järjestääksesi uudelleen",
     "arrangeUnlocked": "Avaa lukitus vedon avulla uudelleenjärjestelyyn",
     "webUiBindHostUnreachable": "Selaimesi ei pääse yhteyteen osoitteeseen 127.0.0.1 Termiä ajavalla koneella, joten tämä päätepiste ei lataudu. Käytä osoitetta, johon kone vastaa, kuten 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Tästä selaimesta eteenpäin ohjattava palvelu olisi saavutettavissa samassa isäntänimessä, josta Termix palvelee, joten tunneloitunut palvelu saisi Termix-istuntosi. Evästeet eivät huomioi porttia. Tämä päätepiste kieltäytyy avaamasta täällä; se toimii Termix-työpöytäsovelluksessa tai kun Termix avataan localhost-osoitteesta.",
+    "webUiBindHostSharesSessionCookie": "Tästä selaimesta eteenpäin ohjattava palvelu olisi saavutettavissa samassa isäntänimessä, josta Mrfqy Terminal palvelee, joten tunneloitunut palvelu saisi Mrfqy Terminal-istuntosi. Evästeet eivät huomioi porttia. Tämä päätepiste kieltäytyy avaamasta täällä; se toimii Mrfqy Terminal-työpöytäsovelluksessa tai kun Mrfqy Terminal avataan localhost-osoitteesta.",
     "webUiErrorLabelRequired": "Päätepisteen {{row}} tarvitsee nimen.",
     "webUiErrorLabelDuplicate": "Jokaisen päätepisteen tarvitsee eri nimen.",
     "webUiErrorPortRange": "Päätepisteen {{row}} tarvitsee portin väliltä 1–65535.",
@@ -857,7 +857,7 @@
     "speedSearchList": "Isäntäkoneiden lista. Kirjoita tai paina / hakuun.",
     "openFromLink": {
       "title": "Avataanko {{name}}?",
-      "description": "Linkki pyysi Termixiä yhdistämään tähän isäntään.",
+      "description": "Linkki pyysi Mrfqy Terminal yhdistämään tähän isäntään.",
       "confirm": "Yhdistä"
     }
   },
@@ -1000,8 +1000,8 @@
     "retrySecondFactorUI": "Lataa vahvistustavat uudelleen",
     "localDesktopSignedOut": "Paikallisesta työpöydältä kirjautuminen ulos",
     "localDesktopUnavailable": "Paikallinen työpöytäistunto ei ole saatavilla",
-    "localDesktopSignedOutDesc": "Kirjauduit ulos paikallisesta työpöytäistunnosta. Jatka paikallisesti käyttääksesi tämän laitteen sisäänrakennettua Termix-palvelinta uudelleen.",
-    "localDesktopUnavailableDesc": "Termix ei voinut aloittaa paikallista työpöytäistuntoa. Yritä uudelleen sen sijaan, että rekisteröisit uuden tilin.",
+    "localDesktopSignedOutDesc": "Kirjauduit ulos paikallisesta työpöytäistunnosta. Jatka paikallisesti käyttääksesi tämän laitteen sisäänrakennettua Mrfqy Terminal-palvelinta uudelleen.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal ei voinut aloittaa paikallista työpöytäistuntoa. Yritä uudelleen sen sijaan, että rekisteröisit uuden tilin.",
     "continueLocalDesktop": "Jatka paikallisella työpöydällä",
     "retryLocalDesktop": "Yritä paikallista työpöytäistuntoa uudelleen"
   },
@@ -1020,8 +1020,8 @@
     "acceptNewKey": "Hyväksy uusi avain ja jatka"
   },
   "errors": {
-    "databaseConnection": "Termix-palvelin ei vastaa",
-    "embeddedServerFailed": "Termixin paikallinen palvelin ei voinut käynnistyä",
+    "databaseConnection": "Mrfqy Terminal-palvelin ei vastaa",
+    "embeddedServerFailed": "Mrfqy Terminal paikallinen palvelin ei voinut käynnistyä",
     "unknownError": "Tuntematon virhe",
     "syncedHostMissing": "Synkronoitu palvelin ei ole olemassa linkitettyä palvelinta",
     "linkedServerUnreachable": "Linkitettyä palvelinta ei voida saavuttaa",
@@ -1045,14 +1045,14 @@
     "sessionExpiredLogin": "Istunto on vanhentunut. Kirjaudu sisään uudelleen."
   },
   "messages": {
-    "registrationDisabled": "Sinulla ei vielä ole Termix-tiliä. Pyydä järjestelmänvalvojaa ottamaan käyttöön ulkoisten tilien automaattinen luonti.",
+    "registrationDisabled": "Sinulla ei vielä ole Mrfqy Terminal-tiliä. Pyydä järjestelmänvalvojaa ottamaan käyttöön ulkoisten tilien automaattinen luonti.",
     "userNotAllowed": "Tiliäsi ei ole valtuutettu rekisteröitymään. Ota yhteyttä järjestelmänvalvojaan.",
     "databaseConnectionFailed": "Se saattaa olla vielä käynnistymässä tai se on pysähtynyt. Tämä sivu yrittää uudelleen ja jatkaa automaattisesti, kun palvelin on takaisin.",
-    "embeddedServerPortInUse": "Porttia {{port}} käyttää jo toinen ohjelma. Kyseessä on yleensä Termixin Docker-kontti tai edellisestä istunnosta jäänyt Termix-prosessi. Sulje se ja käynnistä Termix uudelleen.",
-    "embeddedServerPortInUseUnknownPort": "Termixin tarvitsema portti on jo toisen ohjelman käytössä. Sulje porttia käyttävä ohjelma ja käynnistä Termix uudelleen.",
-    "embeddedServerOldDatabase": "Paikalliset tietosi ovat peräisin Termix 2.8 tai vanhemmasta versiosta, ja niiden on käyty ensin versiota 2.9. Asenna Termix 2.9.1, avaa se kerran, jotta se voi siirtää tietosi, ja päivitä sitten uudelleen tähän versioon.",
-    "embeddedServerCrashed": "Paikallinen palvelin pysähtyi odottamatta. Käynnistä Termix uudelleen. Jos ongelma toistuu, alla olevat rivit ja lokikansio kertovat syyn.",
-    "embeddedServerNativeModule": "Termixin osa ei vastaa tämän sovellusversion kanssa. Tämä tapahtuu, kun uusi siirrettävä sovellus pakataan vanhan päälle. Asenna Termix uudelleen tai pura siirrettävä sovellus tyhjään kansioon.",
+    "embeddedServerPortInUse": "Porttia {{port}} käyttää jo toinen ohjelma. Kyseessä on yleensä Mrfqy Terminal Docker-kontti tai edellisestä istunnosta jäänyt Mrfqy Terminal-prosessi. Sulje se ja käynnistä Mrfqy Terminal uudelleen.",
+    "embeddedServerPortInUseUnknownPort": "Mrfqy Terminal tarvitsema portti on jo toisen ohjelman käytössä. Sulje porttia käyttävä ohjelma ja käynnistä Mrfqy Terminal uudelleen.",
+    "embeddedServerOldDatabase": "Paikalliset tietosi ovat peräisin Mrfqy Terminal 2.8 tai vanhemmasta versiosta, ja niiden on käyty ensin versiota 2.9. Asenna Mrfqy Terminal 2.9.1, avaa se kerran, jotta se voi siirtää tietosi, ja päivitä sitten uudelleen tähän versioon.",
+    "embeddedServerCrashed": "Paikallinen palvelin pysähtyi odottamatta. Käynnistä Mrfqy Terminal uudelleen. Jos ongelma toistuu, alla olevat rivit ja lokikansio kertovat syyn.",
+    "embeddedServerNativeModule": "Mrfqy Terminal osa ei vastaa tämän sovellusversion kanssa. Tämä tapahtuu, kun uusi siirrettävä sovellus pakataan vanhan päälle. Asenna Mrfqy Terminal uudelleen tai pura siirrettävä sovellus tyhjään kansioon.",
     "embeddedServerLastLines": "Paikallisen palvelimen viimeiset rivit",
     "embeddedServerOpenLogFolder": "Avaa lokikansio",
     "resetCodeSent": "Palautuskoodi lähetetty Docker-lokeihin",
@@ -1179,7 +1179,7 @@
         "missing": "Yksikään asennettu lisäosa ei tarjoa tätä asettelua.",
         "disabled": "Tätä asettelua tarjoava lisäosa on sammutettu.",
         "blocked": "Tätä asettelua tarjoava lisäosa odottaa jotain, mitä se tarvitsee.",
-        "incompatible": "Tätä asettelua tarjoava lisäosa ei toimi tämän Termix-version kanssa.",
+        "incompatible": "Tätä asettelua tarjoava lisäosa ei toimi tämän Mrfqy Terminal-version kanssa.",
         "failed": "Asettelun käynnistyminen epäonnistui.",
         "crashed": "Asettelo kaatui kaksi kertaa sovellusta piirtäessä."
       },
@@ -1200,7 +1200,7 @@
       },
       "process:spawn": {
         "title": "Suorittaa ohjelmia tässä laitteessa",
-        "consequence": "Ohjelmat suoritetaan Termix-palvelimella itsessään, ei isäntäpalvelimillasi."
+        "consequence": "Ohjelmat suoritetaan Mrfqy Terminal-palvelimella itsessään, ei isäntäpalvelimillasi."
       },
       "users:write": {
         "title": "Luoda ja muuttaa käyttäjätiliä",
@@ -1224,11 +1224,11 @@
       },
       "system:tls": {
         "title": "Hallita sertifikaatteja",
-        "consequence": "Se voi korvata Termixin HTTPS-yhteyksissä käyttämän sertifikaatin ja vastata sertifikaattiviranomaisten verkkotunnustarkistuksiin."
+        "consequence": "Se voi korvata Mrfqy Terminal HTTPS-yhteyksissä käyttämän sertifikaatin ja vastata sertifikaattiviranomaisten verkkotunnustarkistuksiin."
       },
       "device:serial": {
         "title": "Päästä käsiksi sarja- ja USB-laitteisiin",
-        "consequence": "Se voi avata fyysisen sarjaportin Termixin suorittavassa laitteessa."
+        "consequence": "Se voi avata fyysisen sarjaportin Mrfqy Terminal suorittavassa laitteessa."
       },
       "hosts:export": {
         "title": "Vie isännät niiden salaisuuksineen",
@@ -1252,11 +1252,11 @@
       },
       "network:sockets": {
         "title": "Avaa omia verkkoyhteyksiä",
-        "consequence": "Se voi kuunnella portteja ja muodostaa suoria yhteyksiä mihin tahansa osoitteeseen ilman, että Termix tarkistaa jokaista yhteyttä."
+        "consequence": "Se voi kuunnella portteja ja muodostaa suoria yhteyksiä mihin tahansa osoitteeseen ilman, että Mrfqy Terminal tarkistaa jokaista yhteyttä."
       },
       "network:serve": {
         "title": "Hyväksyä yhteyksiä",
-        "consequence": "Se avaa portin Termix-palvelimella."
+        "consequence": "Se avaa portin Mrfqy Terminal-palvelimella."
       },
       "network:broadcast": {
         "title": "Lähettää verkon laajalle lähetysviestejä",
@@ -1316,11 +1316,11 @@
       },
       "desktop:window": {
         "title": "Avata työpöytäikkunoita",
-        "consequence": "Vain Termix-työpöytäsovelluksessa."
+        "consequence": "Vain Mrfqy Terminal-työpöytäsovelluksessa."
       },
       "desktop:local": {
         "title": "Käytä tätä tietokonetta",
-        "consequence": "Voi lukea ja muuttaa tiedostoja, suorittaa komentoriviä ja avata paikallisia portteja tässä tietokoneessa. Vain Termix-työpöytäsovelluksessa."
+        "consequence": "Voi lukea ja muuttaa tiedostoja, suorittaa komentoriviä ja avata paikallisia portteja tässä tietokoneessa. Vain Mrfqy Terminal-työpöytäsovelluksessa."
       },
       "users:impersonate": {
         "title": "Toimia muiden käyttäjien puolesta",
@@ -1348,14 +1348,14 @@
       },
       "secrets:own": {
         "title": "Tallentaa omat salasanansa",
-        "consequence": "Termix salaa ne. Lisäosa ei koskaan pidä avainta hallussaan."
+        "consequence": "Mrfqy Terminal salaa ne. Lisäosa ei koskaan pidä avainta hallussaan."
       },
       "config:secrets": {
         "title": "Lue palvelimen salaisuuksia",
-        "consequence": "Ympäristömuuttujat ja palvelimen tiedostot, lukuun ottamatta Termixin omia avaimia."
+        "consequence": "Ympäristömuuttujat ja palvelimen tiedostot, lukuun ottamatta Mrfqy Terminal omia avaimia."
       },
       "settings:read-core": {
-        "title": "Lukea Termixin asetukset",
+        "title": "Lukea Mrfqy Terminal asetukset",
         "consequence": "Palvelimen asetukset, ei isäntiäsi tai kirjautumistietoja."
       },
       "plugins:read": {
@@ -1468,7 +1468,7 @@
         "minor": "Se lisää myös omat näkymänsä ja tallentaa omat tietonsa, jotka pidetään erillään muista lisäosista.",
         "none": "Se ei pyydä erityisiä käyttöoikeuksia.",
         "uploadTitle": "Asenna {{name}} tiedostosta",
-        "uploadWarning": "Termixin rekisteri ei ole tarkistanut tai allekirjoittanut tätä tiedostoa. Asenna se vain, jos olet luonut sen itse tai luotat sen luojiin."
+        "uploadWarning": "Mrfqy Terminal rekisteri ei ole tarkistanut tai allekirjoittanut tätä tiedostoa. Asenna se vain, jos olet luonut sen itse tai luotat sen luojiin."
       },
       "confirm": {
         "uninstallTitle": "Poista {{name}} asennus?",
@@ -1551,23 +1551,23 @@
       "pinHint": "Pysyy versiossa {{version}} ja ohittaa kaikki päivitykset, kunnes kytket tämän pois päältä.",
       "pinnedTo": "Kiinnitetty versioon {{version}}",
       "legacy": {
-        "notice_one": "1 lisäosa on vanhemman Termixin versiolle ja pysyy pois päältä, kunnes se päivitetään: {{names}}.",
-        "notice_other": "{{count}} lisäosaa on vanhemman Termixin versiolle ja pysyvät pois päältä, kunnes ne päivitetään: {{names}}.",
-        "why": "Ne on tehty lisäosien API 1:lle, joka toimi palvelimen sisällä. Termix ajaa nyt jokaisen lisäosan omassa prosessissaan, joten jokaiselle tarvitaan versio, joka on tehty lisäosien API 2:lle. Päivitä viralliset täältä ja pyydä yhteisön lisäosan tekijältä uusi versio.",
+        "notice_one": "1 lisäosa on vanhemman Mrfqy Terminal versiolle ja pysyy pois päältä, kunnes se päivitetään: {{names}}.",
+        "notice_other": "{{count}} lisäosaa on vanhemman Mrfqy Terminal versiolle ja pysyvät pois päältä, kunnes ne päivitetään: {{names}}.",
+        "why": "Ne on tehty lisäosien API 1:lle, joka toimi palvelimen sisällä. Mrfqy Terminal ajaa nyt jokaisen lisäosan omassa prosessissaan, joten jokaiselle tarvitaan versio, joka on tehty lisäosien API 2:lle. Päivitä viralliset täältä ja pyydä yhteisön lisäosan tekijältä uusi versio.",
         "guide": "Miten lisäosat siirtyvät API 2:een",
         "update_one": "Päivitä se nyt",
         "update_other": "Päivitä kaikki {{count}} nyt"
       },
       "provenance": {
         "verified": "Rakennus tarkistettu",
-        "verifiedHint": "Sen rakennuksen alkuperä on allekirjoitettu Termixin rekisterin julkaisuprosessilla ja se vastaa tätä tiedostoa. Avaa rakennus.",
+        "verifiedHint": "Sen rakennuksen alkuperä on allekirjoitettu Mrfqy Terminal rekisterin julkaisuprosessilla ja se vastaa tätä tiedostoa. Avaa rakennus.",
         "unchecked": "Rakennusta ei tarkistettu",
         "uncheckedHint": "Sen rakennuksen alkuperää ei voitu tarkistaa latauksen yhteydessä. Sen rekisterin allekirjoitus oli tarkistettu."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} on julkaistu. 1 lisäosa pysyy pois päältä, kunnes päivität sen: {{names}}.",
-        "notice_other": "Termix {{version}} on julkaistu. {{count}} lisäosaa pysyy pois päältä, kunnes päivität ne: {{names}}.",
-        "needs": "{{name}} (vaatii Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} on julkaistu. 1 lisäosa pysyy pois päältä, kunnes päivität sen: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} on julkaistu. {{count}} lisäosaa pysyy pois päältä, kunnes päivität ne: {{names}}.",
+        "needs": "{{name}} (vaatii Mrfqy Terminal {{range}})"
       },
       "version": "Versio",
       "versionPickHint": "Asenna vanhempi julkaisu uusimman sijaan. Se pysyy kyseisessä versiossa, kunnes irrotat kiinnityksen.",
@@ -1591,10 +1591,10 @@
         "security": "Turvallisuus"
       },
       "installedBadge": "Asennettu",
-      "incompatible": "Vaatii uudemman Termixin",
+      "incompatible": "Vaatii uudemman Mrfqy Terminal",
       "features": "Ominaisuudet",
       "whatItCanDo": "Mitä se osaa",
-      "addsToTermix": "Lisää Termixiin",
+      "addsToTermix": "Lisää Mrfqy Terminal",
       "addsToTermixHint": "Nämä kaikki poistuvat, kun asennat lisäosan pois.",
       "noServerAccess": "Ei pääsyä palvelimiisi",
       "searchInstalled": "Hae asennetuista",
@@ -1612,12 +1612,12 @@
         "hostYourOwn": "Isännöi oma rekisterisi",
         "add": "Lisää rekisteri",
         "addTitle": "Lisää rekisteri",
-        "addHint": "Liitä linkki rekisterin index.json-tiedostoon. Termix lukee sen ja näyttää avaimen, jolla se allekirjoittaa lisäosat. Lisää vain rekistereitä luotettavista lähteistä.",
+        "addHint": "Liitä linkki rekisterin index.json-tiedostoon. Mrfqy Terminal lukee sen ja näyttää avaimen, jolla se allekirjoittaa lisäosat. Lisää vain rekistereitä luotettavista lähteistä.",
         "urlLabel": "Hakemiston URL-osoite",
         "check": "Tarkista",
         "addConfirm": "Luota ja lisää",
         "added": "Lisätty {{name}}",
-        "customWarning": "Tämän rekisterin lisäosia ei tarkasta Termixin tiimi. Vain rekisterin omistaja päättää, mitä se sisältää. Jokaisen latauksen on oltava yllä olevalla avaimella allekirjoitettu.",
+        "customWarning": "Tämän rekisterin lisäosia ei tarkasta Mrfqy Terminal tiimi. Vain rekisterin omistaja päättää, mitä se sisältää. Jokaisen latauksen on oltava yllä olevalla avaimella allekirjoitettu.",
         "keyFingerprint": "Avain {{keyId}}",
         "pluginCount_one": "{{count}} lisäosa",
         "pluginCount_other": "{{count}} lisäosaa",
@@ -1626,12 +1626,12 @@
         "alwaysOn": "Aina käytössä",
         "communityHint": "Muiden tekemiä lisäosia. Jokainen versio tarkistetaan henkilökohtaisesti ja automaattisin tarkistuksin ennen listauksia.",
         "communityConfirmTitle": "Ota yhteisön lisäosat käyttöön?",
-        "communityConfirmBody": "Yhteisön lisäosat ovat muiden kuin Termixin tiimin tekemiä. Jokainen versio tarkistetaan henkilökohtaisesti ja automaattisin tarkistuksin ennen listauksia, mutta virheet voivat silti päästä läpi. Asenna vain luottamasi lisäosat ja tarkista, mitä kukin niistä pyytää.",
+        "communityConfirmBody": "Yhteisön lisäosat ovat muiden kuin Mrfqy Terminal tiimin tekemiä. Jokainen versio tarkistetaan henkilökohtaisesti ja automaattisin tarkistuksin ennen listauksia, mutta virheet voivat silti päästä läpi. Asenna vain luottamasi lisäosat ja tarkista, mitä kukin niistä pyytää.",
         "communityConfirm": "Ota käyttöön",
         "communityBadge": "Yhteisö",
         "communityBadgeHint": "Yhteisön rekisteristä. Muun tekemä ja tarkistettu ennen listauksia.",
         "customBadge": "Mukautettu",
-        "customBadgeHint": "Lähde: {{name}}, ylläpitäjän lisäämä rekisteri. Ei tarkastettu Termixin tiimin toimesta.",
+        "customBadgeHint": "Lähde: {{name}}, ylläpitäjän lisäämä rekisteri. Ei tarkastettu Mrfqy Terminal tiimin toimesta.",
         "remove": "Poista",
         "removeTitle": "Poistetaanko {{name}}?",
         "removeBody": "Sen lisäosat eivät enää näy Selaa-osiossa. Voit lisätä sen myöhemmin uudelleen.",
@@ -1644,9 +1644,9 @@
         "allRegistries": "Kaikki rekisterit",
         "browseHint": "Ota yhteisön lisäosat käyttöön tai lisää oma rekisterisi Rekisterit-välilehdellä.",
         "looksName": "Yhteisön asettelut ja teemat",
-        "looksHint": "Mahdollistaa Termixin ulkopuolisten asettelujen ja teemojen toiminnan hiekkalaatikon ulkopuolella, kuten virallisten. Asettelu piirtää koko sovelluksen, joten se näkee ja voi tehdä kaiken, mitä sinäkin. Asenna vain luottamasi. Lataa sivu uudelleen tämän muutoksen jälkeen.",
+        "looksHint": "Mahdollistaa Mrfqy Terminal ulkopuolisten asettelujen ja teemojen toiminnan hiekkalaatikon ulkopuolella, kuten virallisten. Asettelu piirtää koko sovelluksen, joten se näkee ja voi tehdä kaiken, mitä sinäkin. Asenna vain luottamasi. Lataa sivu uudelleen tämän muutoksen jälkeen.",
         "looksConfirmTitle": "Sallitaanko yhteisön asettelujen toiminta hiekkalaatikon ulkopuolella?",
-        "looksConfirmBody": "Yhteisön asettelu tai teema toimii sivulla täydellisellä pääsyoikeudella Termixiin kirjautuneena käyttäjänä. Tämä voi olla riskialtista. Ota tämä käyttöön vain, jos luotat asentamiisi asetteluihin ja teemoihin.",
+        "looksConfirmBody": "Yhteisön asettelu tai teema toimii sivulla täydellisellä pääsyoikeudella Mrfqy Terminal kirjautuneena käyttäjänä. Tämä voi olla riskialtista. Ota tämä käyttöön vain, jos luotat asentamiisi asetteluihin ja teemoihin.",
         "looksConfirm": "Ota käyttöön",
         "looksSaved": "Tallennettu. Lataa sivu uudelleen voimaan saattamiseksi."
       },
@@ -1671,7 +1671,7 @@
         "downloadsHint": "Kuinka monta kertaa julkaisu on ladattu. Tämä ei ole asennusten määrää."
       },
       "unverified": "Varmentamaton",
-      "unverifiedHint": "Asennettu tiedostosta. Termix ei ole tarkistanut tai allekirjoittanut sitä.",
+      "unverifiedHint": "Asennettu tiedostosta. Mrfqy Terminal ei ole tarkistanut tai allekirjoittanut sitä.",
       "reportIssue": "Ilmoita ongelmasta",
       "reportTo": "Ilmoita käyttäjälle {{author}}",
       "requestFeature": "Pyydä uutta ominaisuutta",
@@ -1726,17 +1726,17 @@
         "perPage": "{{count}} per sivu",
         "perPageLabel": "Lisäosia per sivu"
       },
-      "showUnsupportedHint": "Nämä on listattu, mutta mikään julkaisu ei vielä toimi tässä versiossa. Päivitä Termix asentamaan ne.",
-      "unsupported": "Vaatii uudemman Termixin",
-      "unsupportedHint": "Tämän lisäosan mikään julkaisu ei toimi tässä Termix-versiossa. Päivitä Termix asentamaan se.",
-      "needsTermix": "Vaatii Termix {{range}}",
+      "showUnsupportedHint": "Nämä on listattu, mutta mikään julkaisu ei vielä toimi tässä versiossa. Päivitä Mrfqy Terminal asentamaan ne.",
+      "unsupported": "Vaatii uudemman Mrfqy Terminal",
+      "unsupportedHint": "Tämän lisäosan mikään julkaisu ei toimi tässä Mrfqy Terminal-versiossa. Päivitä Mrfqy Terminal asentamaan se.",
+      "needsTermix": "Vaatii Mrfqy Terminal {{range}}",
       "showUnsupported": "Näytä tukevat ({{count}})",
       "showMore": "Näytä {{count}} lisää ({{total}} jäljellä)",
       "memory": {
         "summary": "Muisti: {{total}} / {{limit}} | lisäosat {{plugins}} | {{running}} käynnissä",
         "summaryContainer": "Muisti: {{total}} / {{limit}} | lisäosan RSS {{plugins}}, jaettu muisti laskettu jokaisessa | {{running}} käynnissä",
         "lowTitle": "Tällä palvelimella on vähän muistia",
-        "lowBody": "Termix ja sen lisäosat käyttävät {{total}} / {{limit}}. Lisää palvelimelle muistia tai ota pois päältä käyttämättömiä lisäosia.",
+        "lowBody": "Mrfqy Terminal ja sen lisäosat käyttävät {{total}} / {{limit}}. Lisää palvelimelle muistia tai ota pois päältä käyttämättömiä lisäosia.",
         "idle": "Toimeton",
         "idleHint": "Ei nyt käynnissä. Se käynnistyy, kun jotain tarvitsee sitä.",
         "keptOn": "Pysyy käynnissä: {{reason}}",
@@ -1746,10 +1746,10 @@
     "firstLoad": {
       "title": "Lisäosien valmistelu",
       "progress": "{{done}} / {{total}}",
-      "hint": "Lisäosat käynnistyvät ensimmäistä kertaa. Tämän jälkeen Termix avautuu välittömästi.",
+      "hint": "Lisäosat käynnistyvät ensimmäistä kertaa. Tämän jälkeen Mrfqy Terminal avautuu välittömästi.",
       "skip": "Jatka"
     },
-    "framesBlocked": "Lisäosat eivät voi ladata tiedostojaan. Termixin edessä oleva kirjautumisproxy estää todennäköisesti ne.",
+    "framesBlocked": "Lisäosat eivät voi ladata tiedostojaan. Mrfqy Terminal edessä oleva kirjautumisproxy estää todennäköisesti ne.",
     "framesBlockedHelp": "Korjausohjeet",
     "framesFailed_one": "{{names}} ei voinut ladata, joten sen osat on piilotettu",
     "framesFailed_other": "{{count}} lisäosaa ei voinut ladata, joten niiden osat on piilotettu: {{names}}",
@@ -1861,7 +1861,7 @@
     "troubleSigningIn": "Ongelmia kirjautumisessa? Luo vianmääritysraportti",
     "reportTab": "Raportti",
     "logsTab": "Palvelimen lokit",
-    "intro": "Tämä luo yhden tiedoston, joka sisältää Termixin tarvitsemat tiedot ongelman löytämiseksi: virheet, lokit, lisäosien tilat ja pyyntöjen reitin palvelimelle. Lataa se ja liitä se GitHub-ongelmaraporttiin tai lähetä Discordissa.",
+    "intro": "Tämä luo yhden tiedoston, joka sisältää Mrfqy Terminal tarvitsemat tiedot ongelman löytämiseksi: virheet, lokit, lisäosien tilat ja pyyntöjen reitin palvelimelle. Lataa se ja liitä se GitHub-ongelmaraporttiin tai lähetä Discordissa.",
     "notAdmin": "Palvelimen lokit ja palvelimen tiedot vaativat ylläpitäjän oikeudet. Pyydä ylläpitäjääsi luomaan raportti, jos ongelma on palvelimella.",
     "signedOut": "Et ole kirjautunut sisään, joten mukaan otetaan vain selaimen osa.",
     "whatHappened": "Mitä tapahtui",
@@ -1919,8 +1919,8 @@
       "plugins": "Versiot ja tilat palvelimella ja selaimessa",
       "sections": "Lisäosat lisäävät lisätietoja",
       "logs": "Palvelimen lokit käynnistyksestä alkaen ja viimeisimmät rivit",
-      "request": "Otsikkokentät, jotka osoittavat välityspalvelimen Termixin edessä",
-      "probes": "Testit, jotka varmistavat Termixin ja lisäosien latautumisen",
+      "request": "Otsikkokentät, jotka osoittavat välityspalvelimen Mrfqy Terminal edessä",
+      "probes": "Testit, jotka varmistavat Mrfqy Terminal ja lisäosien latautumisen",
       "errors": "Käsittämättömät virheet ja estetyt lataukset",
       "console": "Viimeisimmät konsolirivit sivulta ja lisäosista",
       "network": "Viimeisimmät pyynnöt ja niiden tilat",

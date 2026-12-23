@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "第 {{current}} 步，共 {{total}} 步",
-    "stageLabel": "Termix 设置",
+    "stageLabel": "Mrfqy Terminal 设置",
     "setupHeading": "设置您的工作区",
     "partialHeading": "还有几项新内容需要设置",
     "signOut": "退出登录",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "开启",
     "pluginsChoice_disabled": "关闭",
     "pluginsChoice_remove": "移除",
-    "pluginsConsentTitle": "帮助改进 Termix",
+    "pluginsConsentTitle": "帮助改进 Mrfqy Terminal",
     "pluginsConsentNote": "您可以随时从“插件”选项卡关闭此功能。",
     "pluginsApplying": "正在应用您的选择",
     "pluginsSomeFailed": "部分插件无法更改。您可以稍后从“插件”选项卡修复它们。按“下一步”继续。",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "您可以随时在“设置”的“外观”中更改布局。以后可以从“插件”标签页安装更多布局。"
   },
   "desktopTray": {
-    "noticeTitle": "Termix 仍在运行",
-    "noticeBody": "关闭窗口后，Termix 将继续在系统托盘中运行。若要退出，请打开托盘图标菜单并选择“退出”。您可以在设置中关闭此功能。"
+    "noticeTitle": "Mrfqy Terminal 仍在运行",
+    "noticeBody": "关闭窗口后，Mrfqy Terminal 将继续在系统托盘中运行。若要退出，请打开托盘图标菜单并选择“退出”。您可以在设置中关闭此功能。"
   },
   "desktopUpdates": {
     "modeAutomatic": "自动",
@@ -244,15 +244,15 @@
     "neverBody": "不检查更新。您仍可在设置中手动检查。",
     "onboardingTitle": "应用更新",
     "onboardingBody": "桌面应用现在可以自动更新。请选择您希望接收新版本的方式。您稍后可以在“设置”>“更新”中更改此选项。",
-    "onboardingManual": "此应用副本的安装方式不支持自动更新，因此 Termix 会在新版本发布时通知您，并提供下载链接。",
+    "onboardingManual": "此应用副本的安装方式不支持自动更新，因此 Mrfqy Terminal 会在新版本发布时通知您，并提供下载链接。",
     "download": "下载",
     "restart": "立即重启",
     "later": "稍后",
-    "available": "Termix {{version}} 可用",
+    "available": "Mrfqy Terminal {{version}} 可用",
     "manualHint": "从发布页面下载并覆盖安装当前版本。",
-    "ready": "Termix {{version}} 已准备好安装",
-    "readyHint": "下次重启 Termix 时将进行安装。",
-    "downloading": "正在下载 Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} 已准备好安装",
+    "readyHint": "下次重启 Mrfqy Terminal 时将进行安装。",
+    "downloading": "正在下载 Mrfqy Terminal {{version}}",
     "downloadProgress": "下载进度",
     "downloadedOf": "{{done}} / {{total}}",
     "speed": "{{speed}}/s",
@@ -407,7 +407,7 @@
     "sshPort": "SSH 端口",
     "authMethod": "认证方式",
     "authenticationMethod": "认证方式",
-    "authenticationMethodDesc": "选择 Termix 用于验证此 SSH 连接的一种方法。不会自动尝试其他方法。",
+    "authenticationMethodDesc": "选择 Mrfqy Terminal 用于验证此 SSH 连接的一种方法。不会自动尝试其他方法。",
     "storedCredential": "已保存的凭据",
     "selectACredential": "选择凭据...",
     "keyTypeLabel": "密钥类型",
@@ -423,7 +423,7 @@
     "replaceKey": "替换密钥",
     "docsLink": "查看文档",
     "agentLabel": "SSH Agent",
-    "agentDesc": "使用在 Termix 服务器上运行的 SSH Agent 进行认证（Bitwarden、1Password、gpg-agent、KeeAgent、ssh-agent）。Agent 必须在托管 Termix 的机器上运行。",
+    "agentDesc": "使用在 Mrfqy Terminal 服务器上运行的 SSH Agent 进行认证（Bitwarden、1Password、gpg-agent、KeeAgent、ssh-agent）。Agent 必须在托管 Mrfqy Terminal 的机器上运行。",
     "agentAuthenticationDesc": "使用 SSH Agent 中的密钥验证此连接。留空套接字路径以使用 SSH_AUTH_SOCK。",
     "agentSocketPathLabel": "Agent 套接字路径",
     "agentSocketPathPlaceholder": "留空以使用 SSH_AUTH_SOCK",
@@ -818,8 +818,8 @@
     "arrangeUnlockedSwitchedToManual": "已切换为手动排序，以便保留您的顺序",
     "dragToRearrange": "拖拽以重新排列",
     "arrangeUnlocked": "解锁拖拽以重新排列",
-    "webUiBindHostUnreachable": "您的浏览器无法访问运行 Termix 的机器上的 127.0.0.1，因此此端点无法加载。请使用该机器响应的地址，例如 0.0.0.0。",
-    "webUiBindHostSharesSessionCookie": "在此浏览器中，转发将通过与 Termix 服务相同的域名访问，因此隧道服务将收到您的 Termix 会话。Cookie 忽略端口。此端点将拒绝在此处打开；它在 Termix 桌面应用中有效，或者当 Termix 在 localhost 上打开时有效。",
+    "webUiBindHostUnreachable": "您的浏览器无法访问运行 Mrfqy Terminal 的机器上的 127.0.0.1，因此此端点无法加载。请使用该机器响应的地址，例如 0.0.0.0。",
+    "webUiBindHostSharesSessionCookie": "在此浏览器中，转发将通过与 Mrfqy Terminal 服务相同的域名访问，因此隧道服务将收到您的 Mrfqy Terminal 会话。Cookie 忽略端口。此端点将拒绝在此处打开；它在 Mrfqy Terminal 桌面应用中有效，或者当 Mrfqy Terminal 在 localhost 上打开时有效。",
     "webUiErrorLabelRequired": "端点 {{row}} 需要标签。",
     "webUiErrorLabelDuplicate": "每个端点需要不同的名称。",
     "webUiErrorPortRange": "端点 {{row}} 需要 1 到 65535 之间的端口。",
@@ -845,7 +845,7 @@
     "speedSearchList": "主机列表。输入或按 / 搜索。",
     "openFromLink": {
       "title": "打开 {{name}}？",
-      "description": "某个链接请求 Termix 连接到此主机。",
+      "description": "某个链接请求 Mrfqy Terminal 连接到此主机。",
       "confirm": "连接"
     }
   },
@@ -987,8 +987,8 @@
     "retrySecondFactorUI": "重新加载验证方法",
     "localDesktopSignedOut": "本地桌面已退出",
     "localDesktopUnavailable": "本地桌面会话不可用",
-    "localDesktopSignedOutDesc": "您已退出本地桌面会话。继续本地操作以再次使用此设备内置的 Termix 服务器。",
-    "localDesktopUnavailableDesc": "Termix 无法启动本地桌面会话。请重试，而不是注册新账户。",
+    "localDesktopSignedOutDesc": "您已退出本地桌面会话。继续本地操作以再次使用此设备内置的 Mrfqy Terminal 服务器。",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal 无法启动本地桌面会话。请重试，而不是注册新账户。",
     "continueLocalDesktop": "继续使用本地桌面",
     "retryLocalDesktop": "重试本地桌面会话"
   },
@@ -1007,8 +1007,8 @@
     "acceptNewKey": "接受新密钥并继续"
   },
   "errors": {
-    "databaseConnection": "Termix 服务器无响应",
-    "embeddedServerFailed": "Termix 的本地服务器无法启动",
+    "databaseConnection": "Mrfqy Terminal 服务器无响应",
+    "embeddedServerFailed": "Mrfqy Terminal 的本地服务器无法启动",
     "unknownError": "未知错误",
     "syncedHostMissing": "同步的主机在链接的服务器上不存在",
     "linkedServerUnreachable": "无法访问链接的服务器",
@@ -1032,14 +1032,14 @@
     "sessionExpiredLogin": "会话已过期。请重新登录。"
   },
   "messages": {
-    "registrationDisabled": "您还没有 Termix 账户。请联系管理员开启“自动创建外部账户”功能。",
+    "registrationDisabled": "您还没有 Mrfqy Terminal 账户。请联系管理员开启“自动创建外部账户”功能。",
     "userNotAllowed": "您的账户无权注册。请联系管理员。",
     "databaseConnectionFailed": "服务器可能仍在启动，或已停止。此页面会持续重试，并在服务器恢复后自动继续。",
-    "embeddedServerPortInUse": "端口 {{port}} 已被其他程序占用。这通常是 Termix Docker 容器或上一次会话残留的 Termix 进程。请关闭该程序，然后重启 Termix。",
-    "embeddedServerPortInUseUnknownPort": "Termix 所需的一个端口已被其他程序占用。请关闭占用该端口的程序，然后重启 Termix。",
-    "embeddedServerOldDatabase": "您的本地数据来自 Termix 2.8 或更早版本，必须先通过 2.9 版本进行迁移。请安装 Termix 2.9.1，打开一次以完成数据迁移，然后再更新到当前版本。",
-    "embeddedServerCrashed": "本地服务器意外停止。请重启 Termix。如果问题持续出现，下方的日志行和日志文件夹将显示原因。",
-    "embeddedServerNativeModule": "Termix 的某部分与此版本的应用不匹配。这通常发生在将新的便携版应用解压到旧版本之上时。请重新安装 Termix，或将便携版应用解压到一个空文件夹中。",
+    "embeddedServerPortInUse": "端口 {{port}} 已被其他程序占用。这通常是 Mrfqy Terminal Docker 容器或上一次会话残留的 Mrfqy Terminal 进程。请关闭该程序，然后重启 Mrfqy Terminal。",
+    "embeddedServerPortInUseUnknownPort": "Mrfqy Terminal 所需的一个端口已被其他程序占用。请关闭占用该端口的程序，然后重启 Mrfqy Terminal。",
+    "embeddedServerOldDatabase": "您的本地数据来自 Mrfqy Terminal 2.8 或更早版本，必须先通过 2.9 版本进行迁移。请安装 Mrfqy Terminal 2.9.1，打开一次以完成数据迁移，然后再更新到当前版本。",
+    "embeddedServerCrashed": "本地服务器意外停止。请重启 Mrfqy Terminal。如果问题持续出现，下方的日志行和日志文件夹将显示原因。",
+    "embeddedServerNativeModule": "Mrfqy Terminal 的某部分与此版本的应用不匹配。这通常发生在将新的便携版应用解压到旧版本之上时。请重新安装 Mrfqy Terminal，或将便携版应用解压到一个空文件夹中。",
     "embeddedServerLastLines": "本地服务器的最后几行日志",
     "embeddedServerOpenLogFolder": "打开日志文件夹",
     "resetCodeSent": "重置代码已发送至 Docker 日志",
@@ -1162,7 +1162,7 @@
         "missing": "没有已安装的插件提供此布局。",
         "disabled": "提供此布局的插件已关闭。",
         "blocked": "提供此布局的插件正在等待其所需的依赖项。",
-        "incompatible": "提供此布局的插件与此版本的 Termix 不兼容。",
+        "incompatible": "提供此布局的插件与此版本的 Mrfqy Terminal 不兼容。",
         "failed": "布局启动失败。",
         "crashed": "在绘制应用时，布局崩溃了两次。"
       },
@@ -1183,7 +1183,7 @@
       },
       "process:spawn": {
         "title": "在此机器上运行程序",
-        "consequence": "程序在 Termix 服务器本身上运行，而不是在您的主机上。"
+        "consequence": "程序在 Mrfqy Terminal 服务器本身上运行，而不是在您的主机上。"
       },
       "users:write": {
         "title": "创建和修改用户账户",
@@ -1207,11 +1207,11 @@
       },
       "system:tls": {
         "title": "管理证书",
-        "consequence": "它可以替换 Termix 通过 HTTPS 提供的证书，并响应证书颁发机构的域名验证。"
+        "consequence": "它可以替换 Mrfqy Terminal 通过 HTTPS 提供的证书，并响应证书颁发机构的域名验证。"
       },
       "device:serial": {
         "title": "访问串行和 USB 设备",
-        "consequence": "它可以打开运行 Termix 的机器上的物理串行端口。"
+        "consequence": "它可以打开运行 Mrfqy Terminal 的机器上的物理串行端口。"
       },
       "hosts:export": {
         "title": "导出主机及其密钥",
@@ -1235,11 +1235,11 @@
       },
       "network:sockets": {
         "title": "打开自己的网络连接",
-        "consequence": "它可以监听端口并直接连接到任何地址，无需 Termix 检查每个连接。"
+        "consequence": "它可以监听端口并直接连接到任何地址，无需 Mrfqy Terminal 检查每个连接。"
       },
       "network:serve": {
         "title": "接受连接",
-        "consequence": "它在 Termix 服务器上打开一个端口。"
+        "consequence": "它在 Mrfqy Terminal 服务器上打开一个端口。"
       },
       "network:broadcast": {
         "title": "发送网络广播",
@@ -1299,11 +1299,11 @@
       },
       "desktop:window": {
         "title": "打开桌面窗口",
-        "consequence": "仅在 Termix 桌面应用中。"
+        "consequence": "仅在 Mrfqy Terminal 桌面应用中。"
       },
       "desktop:local": {
         "title": "使用此计算机",
-        "consequence": "可以在此计算机上读取和修改文件、运行 Shell 并打开本地端口。仅限 Termix 桌面应用。"
+        "consequence": "可以在此计算机上读取和修改文件、运行 Shell 并打开本地端口。仅限 Mrfqy Terminal 桌面应用。"
       },
       "users:impersonate": {
         "title": "以其他用户身份操作",
@@ -1331,14 +1331,14 @@
       },
       "secrets:own": {
         "title": "存储其自身的密钥",
-        "consequence": "由 Termix 加密。插件本身不持有密钥。"
+        "consequence": "由 Mrfqy Terminal 加密。插件本身不持有密钥。"
       },
       "config:secrets": {
         "title": "读取服务器持有的密钥",
-        "consequence": "服务器上的环境变量和文件，但不包括 Termix 自己的密钥。"
+        "consequence": "服务器上的环境变量和文件，但不包括 Mrfqy Terminal 自己的密钥。"
       },
       "settings:read-core": {
-        "title": "读取 Termix 设置",
+        "title": "读取 Mrfqy Terminal 设置",
         "consequence": "服务器设置，而非您的主机或凭据。"
       },
       "plugins:read": {
@@ -1440,7 +1440,7 @@
         "minor": "它还会添加自己的界面并存储自己的数据，这些数据与其他插件分开保存。",
         "none": "它不请求任何特殊权限。",
         "uploadTitle": "从文件安装 {{name}}",
-        "uploadWarning": "此文件未经 Termix 注册表检查或签名。仅当您自己构建或信任构建者时才安装。"
+        "uploadWarning": "此文件未经 Mrfqy Terminal 注册表检查或签名。仅当您自己构建或信任构建者时才安装。"
       },
       "confirm": {
         "uninstallTitle": "卸载 {{name}}？",
@@ -1517,20 +1517,20 @@
       "pinHint": "保留 {{version}} 版本，并在您关闭此功能前跳过所有更新。",
       "pinnedTo": "已锁定至 {{version}}",
       "legacy": {
-        "notice_other": "{{count}} 个插件是为旧版 Termix 制作的，在更新之前将保持关闭状态：{{names}}。",
-        "why": "它们是为插件 API 1 制作的，该 API 在服务器内部运行。Termix 现在在每个插件自己的进程中运行每个插件，因此每个插件都需要一个为插件 API 2 制作的版本。在此处更新官方插件，并向社区插件的作者请求一个。",
+        "notice_other": "{{count}} 个插件是为旧版 Mrfqy Terminal 制作的，在更新之前将保持关闭状态：{{names}}。",
+        "why": "它们是为插件 API 1 制作的，该 API 在服务器内部运行。Mrfqy Terminal 现在在每个插件自己的进程中运行每个插件，因此每个插件都需要一个为插件 API 2 制作的版本。在此处更新官方插件，并向社区插件的作者请求一个。",
         "guide": "插件如何迁移到 API 2",
         "update_other": "立即更新全部 {{count}} 项"
       },
       "provenance": {
         "verified": "构建已验证",
-        "verifiedHint": "其构建来源已由 Termix 注册表发布工作流签名，并与此文件匹配。打开构建。",
+        "verifiedHint": "其构建来源已由 Mrfqy Terminal 注册表发布工作流签名，并与此文件匹配。打开构建。",
         "unchecked": "构建未验证",
         "uncheckedHint": "下载时无法检查其构建来源。但其注册表签名已验证。"
       },
       "updateCheck": {
-        "notice_other": "Termix {{version}} 已发布。在您更新之前，{{count}} 个插件将在此版本上保持关闭状态：{{names}}。",
-        "needs": "{{name}}（需要 Termix {{range}}）"
+        "notice_other": "Mrfqy Terminal {{version}} 已发布。在您更新之前，{{count}} 个插件将在此版本上保持关闭状态：{{names}}。",
+        "needs": "{{name}}（需要 Mrfqy Terminal {{range}}）"
       },
       "version": "版本",
       "versionPickHint": "安装旧版本而非最新版本。除非您取消锁定，否则将保持在该版本。",
@@ -1554,10 +1554,10 @@
         "security": "安全"
       },
       "installedBadge": "已安装",
-      "incompatible": "需要更新 Termix",
+      "incompatible": "需要更新 Mrfqy Terminal",
       "features": "功能",
       "whatItCanDo": "它能做什么",
-      "addsToTermix": "为 Termix 添加",
+      "addsToTermix": "为 Mrfqy Terminal 添加",
       "addsToTermixHint": "卸载后，这些功能都将消失。",
       "noServerAccess": "无法访问您的服务器",
       "searchInstalled": "搜索已安装",
@@ -1575,12 +1575,12 @@
         "hostYourOwn": "托管您自己的注册表",
         "add": "添加注册表",
         "addTitle": "添加注册表",
-        "addHint": "粘贴注册表 index.json 的链接。Termix 将读取该文件并显示用于签署插件的密钥。仅添加您信任的人提供的注册表。",
+        "addHint": "粘贴注册表 index.json 的链接。Mrfqy Terminal 将读取该文件并显示用于签署插件的密钥。仅添加您信任的人提供的注册表。",
         "urlLabel": "索引 URL",
         "check": "检查",
         "addConfirm": "信任并添加",
         "added": "已添加 {{name}}",
-        "customWarning": "此注册表中的插件未经 Termix 团队审核。注册表的所有者决定其中包含的内容。每次下载都必须由上述密钥签名。",
+        "customWarning": "此注册表中的插件未经 Mrfqy Terminal 团队审核。注册表的所有者决定其中包含的内容。每次下载都必须由上述密钥签名。",
         "keyFingerprint": "密钥 {{keyId}}",
         "pluginCount_other": "{{count}} 个插件",
         "officialName": "官方",
@@ -1588,12 +1588,12 @@
         "alwaysOn": "始终开启",
         "communityHint": "由其他人制作的插件。每个版本在列出前都经过人工和自动化检查。",
         "communityConfirmTitle": "要开启社区插件吗？",
-        "communityConfirmBody": "社区插件由其他人制作，而非 Termix 团队。每个版本在列出前都经过人工和自动化检查，但仍可能有疏漏。仅安装您信任的插件，并检查每个插件的权限请求。",
+        "communityConfirmBody": "社区插件由其他人制作，而非 Mrfqy Terminal 团队。每个版本在列出前都经过人工和自动化检查，但仍可能有疏漏。仅安装您信任的插件，并检查每个插件的权限请求。",
         "communityConfirm": "开启",
         "communityBadge": "社区",
         "communityBadgeHint": "来自社区注册表。由其他人制作，并在列出前经过审核。",
         "customBadge": "自定义",
-        "customBadgeHint": "来自 {{name}}，这是管理员添加的注册表。未经 Termix 团队审核。",
+        "customBadgeHint": "来自 {{name}}，这是管理员添加的注册表。未经 Mrfqy Terminal 团队审核。",
         "remove": "移除",
         "removeTitle": "移除 {{name}}？",
         "removeBody": "其插件将不再显示在“浏览”中。您可以稍后再次添加。",
@@ -1606,9 +1606,9 @@
         "allRegistries": "所有注册表",
         "browseHint": "在“注册表”选项卡中启用社区插件或添加您自己的注册表。",
         "looksName": "社区布局和主题",
-        "looksHint": "允许非 Termix 官方的布局和主题在沙箱外运行，与官方插件一样。布局会绘制整个应用界面，因此它可以查看并执行您能做的任何操作。仅安装您信任的插件。更改后请重新加载页面。",
+        "looksHint": "允许非 Mrfqy Terminal 官方的布局和主题在沙箱外运行，与官方插件一样。布局会绘制整个应用界面，因此它可以查看并执行您能做的任何操作。仅安装您信任的插件。更改后请重新加载页面。",
         "looksConfirmTitle": "允许社区布局在沙箱外运行？",
-        "looksConfirmBody": "社区布局或主题将在页面中以当前登录用户的身份运行，并拥有对 Termix 的完全访问权限。这可能存在风险。仅当您信任所安装的布局和主题时，才开启此选项。",
+        "looksConfirmBody": "社区布局或主题将在页面中以当前登录用户的身份运行，并拥有对 Mrfqy Terminal 的完全访问权限。这可能存在风险。仅当您信任所安装的布局和主题时，才开启此选项。",
         "looksConfirm": "开启",
         "looksSaved": "已保存。请重新加载页面以应用更改。"
       },
@@ -1630,7 +1630,7 @@
         "downloadsHint": "某个版本被下载的次数。这并非安装数量。"
       },
       "unverified": "未验证",
-      "unverifiedHint": "从文件安装。Termix 未对其进行检查或签名。",
+      "unverifiedHint": "从文件安装。Mrfqy Terminal 未对其进行检查或签名。",
       "reportIssue": "报告问题",
       "reportTo": "向 {{author}} 报告",
       "requestFeature": "请求功能",
@@ -1684,17 +1684,17 @@
         "perPage": "每页 {{count}} 项",
         "perPageLabel": "每页插件数"
       },
-      "showUnsupportedHint": "这些插件已列出，但尚无适用于此版本的发布版。请更新 Termix 以安装它们。",
-      "unsupported": "需要更新 Termix",
-      "unsupportedHint": "此插件尚无适用于此版本 Termix 的发布版。请更新 Termix 以安装它。",
-      "needsTermix": "需要 Termix {{range}}",
+      "showUnsupportedHint": "这些插件已列出，但尚无适用于此版本的发布版。请更新 Mrfqy Terminal 以安装它们。",
+      "unsupported": "需要更新 Mrfqy Terminal",
+      "unsupportedHint": "此插件尚无适用于此版本 Mrfqy Terminal 的发布版。请更新 Mrfqy Terminal 以安装它。",
+      "needsTermix": "需要 Mrfqy Terminal {{range}}",
       "showUnsupported": "显示不兼容的插件 ({{count}})",
       "showMore": "显示更多 {{count}} 项（剩余 {{total}} 项）",
       "memory": {
         "summary": "内存：{{total}} / {{limit}} | 插件 {{plugins}} | {{running}} 正在运行",
         "summaryContainer": "内存：{{total}} / {{limit}} | 插件 RSS {{plugins}}，共享内存计入每个插件 | {{running}} 个正在运行",
         "lowTitle": "此服务器内存不足",
-        "lowBody": "Termix 及其插件使用了 {{total}} / {{limit}}。请为服务器增加内存或关闭您不使用的插件。",
+        "lowBody": "Mrfqy Terminal 及其插件使用了 {{total}} / {{limit}}。请为服务器增加内存或关闭您不使用的插件。",
         "idle": "空闲",
         "idleHint": "当前未运行。当有需求时它将启动。",
         "keptOn": "保持运行：{{reason}}",
@@ -1704,10 +1704,10 @@
     "firstLoad": {
       "title": "正在准备插件",
       "progress": "{{done}} / {{total}}",
-      "hint": "插件正在首次启动。完成后，Termix 将立即打开。",
+      "hint": "插件正在首次启动。完成后，Mrfqy Terminal 将立即打开。",
       "skip": "继续"
     },
-    "framesBlocked": "插件无法加载其文件。Termix 前面的登录代理可能正在阻止它们。",
+    "framesBlocked": "插件无法加载其文件。Mrfqy Terminal 前面的登录代理可能正在阻止它们。",
     "framesBlockedHelp": "如何修复",
     "framesFailed_other": "{{count}} 个插件无法加载，因此其组件已隐藏：{{names}}",
     "framesFailedReload": "重新加载"
@@ -1811,7 +1811,7 @@
     "troubleSigningIn": "登录遇到问题？生成诊断报告",
     "reportTab": "报告",
     "logsTab": "服务器日志",
-    "intro": "这将生成一个文件，包含 Termix 排查问题所需的信息：错误、日志、插件状态以及请求到达服务器的情况。下载该文件并将其附加到 GitHub 问题中，或通过 Discord 发送。",
+    "intro": "这将生成一个文件，包含 Mrfqy Terminal 排查问题所需的信息：错误、日志、插件状态以及请求到达服务器的情况。下载该文件并将其附加到 GitHub 问题中，或通过 Discord 发送。",
     "notAdmin": "查看服务器日志和服务器详细信息需要管理员权限。如果问题出在服务器上，请让管理员也生成一份报告。",
     "signedOut": "您未登录，因此仅包含浏览器部分的信息。",
     "whatHappened": "问题描述",
@@ -1869,8 +1869,8 @@
       "plugins": "服务器与浏览器中的版本和状态",
       "sections": "运行中的插件添加的额外详情",
       "logs": "启动以来的服务器日志及最近几行",
-      "request": "显示 Termix 前方存在代理的请求头名称",
-      "probes": "测试 Termix 和插件文件是否加载成功",
+      "request": "显示 Mrfqy Terminal 前方存在代理的请求头名称",
+      "probes": "测试 Mrfqy Terminal 和插件文件是否加载成功",
       "errors": "未捕获的错误和被阻止的加载",
       "console": "来自页面和插件的最近控制台日志",
       "network": "最近的请求及其状态",

@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Korak {{current}} od {{total}}",
-    "stageLabel": "Postavljanje Termixa",
+    "stageLabel": "Postavljanje Mrfqy Terminal",
     "setupHeading": "Postavite svoj radni prostor",
     "partialHeading": "Još nekoliko stvari za postaviti",
     "signOut": "Odjava",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Uključeno",
     "pluginsChoice_disabled": "Isključeno",
     "pluginsChoice_remove": "Ukloni",
-    "pluginsConsentTitle": "Pomozite poboljšati Termix",
+    "pluginsConsentTitle": "Pomozite poboljšati Mrfqy Terminal",
     "pluginsConsentNote": "Ovo možete isključiti u bilo kojem trenutku s kartice Dodaci.",
     "pluginsApplying": "Primjena vaših odabira",
     "pluginsSomeFailed": "Neki se dodatci nisu mogli promijeniti. Možete ih popraviti kasnije s kartice Dodaci. Pritisnite Dalje za nastavak.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Raspored možeš promijeniti bilo kada u Postavkama, pod Izgledom. Više rasporeda može se instalirati kasnije s kartice Dodataka."
   },
   "desktopTray": {
-    "noticeTitle": "Termix i dalje radi",
-    "noticeBody": "Zatvaranje prozora ostavlja Termix pokrenutim u traci sustava. Da ga zatvorite, otvorite izbornik ikone u traci sustava i odaberite Quit. Ovo možete isključiti u postavkama."
+    "noticeTitle": "Mrfqy Terminal i dalje radi",
+    "noticeBody": "Zatvaranje prozora ostavlja Mrfqy Terminal pokrenutim u traci sustava. Da ga zatvorite, otvorite izbornik ikone u traci sustava i odaberite Quit. Ovo možete isključiti u postavkama."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automatski",
@@ -244,15 +244,15 @@
     "neverBody": "Ne provjeravaj za ažuriranja. I dalje možete ručno provjeriti u Postavkama.",
     "onboardingTitle": "Ažuriranja aplikacije",
     "onboardingBody": "Desktop aplikacija se sada može sama ažurirati. Odaberite kako želite da nove verzije stignu. Ovo možete kasnije promijeniti u Postavkama, Ažuriranja.",
-    "onboardingManual": "Ova kopija aplikacije instalirana je na način koji ne dopušta samostalno ažuriranje, pa će vas Termix obavijestiti kada je nova verzija dostupna s poveznicom za preuzimanje.",
+    "onboardingManual": "Ova kopija aplikacije instalirana je na način koji ne dopušta samostalno ažuriranje, pa će vas Mrfqy Terminal obavijestiti kada je nova verzija dostupna s poveznicom za preuzimanje.",
     "download": "Preuzmi",
     "restart": "Ponovno pokreni sada",
     "later": "Kasnije",
-    "available": "Termix {{version}} je dostupan",
+    "available": "Mrfqy Terminal {{version}} je dostupan",
     "manualHint": "Preuzmite ga s stranice izdanja i instalirajte preko ove verzije.",
-    "ready": "Termix {{version}} je spreman za instalaciju",
-    "readyHint": "Instalirat će se sljedeći put kada se Termix ponovno pokrene.",
-    "downloading": "Preuzimanje Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} je spreman za instalaciju",
+    "readyHint": "Instalirat će se sljedeći put kada se Mrfqy Terminal ponovno pokrene.",
+    "downloading": "Preuzimanje Mrfqy Terminal {{version}}",
     "downloadProgress": "Napredak preuzimanja",
     "downloadedOf": "{{done}} od {{total}}",
     "speed": "{{speed}}/s",
@@ -415,7 +415,7 @@
     "sshPort": "SSH port",
     "authMethod": "Metoda autentifikacije",
     "authenticationMethod": "Metoda autentifikacije",
-    "authenticationMethodDesc": "Odaberite jednu metodu koju će Termix koristiti za autentifikaciju ovog SSH povezivanja. Ostale metode se ne pokušavaju automatski.",
+    "authenticationMethodDesc": "Odaberite jednu metodu koju će Mrfqy Terminal koristiti za autentifikaciju ovog SSH povezivanja. Ostale metode se ne pokušavaju automatski.",
     "storedCredential": "Spremljene vjerodajnice",
     "selectACredential": "Odaberite vjerodajnice...",
     "keyTypeLabel": "Vrsta ključa",
@@ -431,7 +431,7 @@
     "replaceKey": "Zamijeni ključ",
     "docsLink": "Pogledaj dokumentaciju",
     "agentLabel": "SSH agent",
-    "agentDesc": "Autentificirajte se koristeći SSH agent koji se pokreće na Termix poslužitelju (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent se mora pokretati na računalu na kojem je Termix hostan.",
+    "agentDesc": "Autentificirajte se koristeći SSH agent koji se pokreće na Mrfqy Terminal poslužitelju (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent se mora pokretati na računalu na kojem je Mrfqy Terminal hostan.",
     "agentAuthenticationDesc": "Koristite ključeve iz SSH agenta za autentifikaciju ovog povezivanja. Ostavite put do soketa praznim za korištenje SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Put do agentovog soketa",
     "agentSocketPathPlaceholder": "Ostavite prazno za korištenje SSH_AUTH_SOCK",
@@ -842,8 +842,8 @@
     "arrangeUnlockedSwitchedToManual": "Prebaceno na ručno sortiranje kako bi se zadržao vaš redoslijed",
     "dragToRearrange": "Povucite za promjenu redoslijeda",
     "arrangeUnlocked": "Otključaj povlačenje za promjenu redoslijeda",
-    "webUiBindHostUnreachable": "Vaš preglednik ne može doseći adresu 127.0.0.1 na računalu na kojem se pokreće Termix, stoga se ovaj krajnji točka neće učitati. Koristite adresu na koju to računalo odgovara, poput 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Iz ovog preglednika, forward bi se dostigao na istom imenu hosta s kojeg se služi Termix, pa bi tunelirana usluga primila vašu Termix sesiju. kolačići ignoriraju port. Ova krajnja točka odbit će otvaranje ovdje; radi iz Termix desktop aplikacije ili kada se Termix otvori na localhostu.",
+    "webUiBindHostUnreachable": "Vaš preglednik ne može doseći adresu 127.0.0.1 na računalu na kojem se pokreće Mrfqy Terminal, stoga se ovaj krajnji točka neće učitati. Koristite adresu na koju to računalo odgovara, poput 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Iz ovog preglednika, forward bi se dostigao na istom imenu hosta s kojeg se služi Mrfqy Terminal, pa bi tunelirana usluga primila vašu Mrfqy Terminal sesiju. kolačići ignoriraju port. Ova krajnja točka odbit će otvaranje ovdje; radi iz Mrfqy Terminal desktop aplikacije ili kada se Mrfqy Terminal otvori na localhostu.",
     "webUiErrorLabelRequired": "Krajnja točka {{row}} treba oznaku.",
     "webUiErrorLabelDuplicate": "Svaka krajnja točka treba jedinstveno ime.",
     "webUiErrorPortRange": "Krajnja točka {{row}} treba port između 1 i 65535.",
@@ -869,7 +869,7 @@
     "speedSearchList": "Popis hostova. Upišite ili pritisnite / za pretraživanje.",
     "openFromLink": {
       "title": "Otvoriti {{name}}?",
-      "description": "Poveza je zatražila da se Termix poveže s ovim hostom.",
+      "description": "Poveza je zatražila da se Mrfqy Terminal poveže s ovim hostom.",
       "confirm": "Poveži"
     }
   },
@@ -1013,8 +1013,8 @@
     "retrySecondFactorUI": "Osveži metode provjere",
     "localDesktopSignedOut": "Odjava s lokalne radne površine",
     "localDesktopUnavailable": "Sesija lokalne radne površine nije dostupna",
-    "localDesktopSignedOutDesc": "Odjavili ste se sa sesije lokalne radne površine. Nastavite lokalno kako biste ponovno koristili ugrađeni Termix poslužitelj na ovom uređaju.",
-    "localDesktopUnavailableDesc": "Termix nije mogao pokrenuti sesiju lokalne radne površine. Pokušajte ponovno umjesto registracije novog računa.",
+    "localDesktopSignedOutDesc": "Odjavili ste se sa sesije lokalne radne površine. Nastavite lokalno kako biste ponovno koristili ugrađeni Mrfqy Terminal poslužitelj na ovom uređaju.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal nije mogao pokrenuti sesiju lokalne radne površine. Pokušajte ponovno umjesto registracije novog računa.",
     "continueLocalDesktop": "Nastavi s lokalnom radnom površinom",
     "retryLocalDesktop": "Pokušaj ponovno s sesijom lokalne radne površine"
   },
@@ -1033,8 +1033,8 @@
     "acceptNewKey": "Prihvati novi ključ i nastavi"
   },
   "errors": {
-    "databaseConnection": "Termix poslužitelj ne odgovara",
-    "embeddedServerFailed": "Lokalni Termix poslužitelj se nije mogao pokrenuti",
+    "databaseConnection": "Mrfqy Terminal poslužitelj ne odgovara",
+    "embeddedServerFailed": "Lokalni Mrfqy Terminal poslužitelj se nije mogao pokrenuti",
     "unknownError": "Nepoznata greška",
     "syncedHostMissing": "Sinkronizirani domaćin ne postoji na povezanom poslužitelju",
     "linkedServerUnreachable": "Povezani poslužitelj nije dostupan",
@@ -1058,14 +1058,14 @@
     "sessionExpiredLogin": "Sesija je istekla. Ponovno se prijavite."
   },
   "messages": {
-    "registrationDisabled": "Još nemate Termix račun. Zatražite od administratora da uključi opciju Automatsko stvaranje vanjskih računa.",
+    "registrationDisabled": "Još nemate Mrfqy Terminal račun. Zatražite od administratora da uključi opciju Automatsko stvaranje vanjskih računa.",
     "userNotAllowed": "Vaš račun nije ovlašten za registraciju. Kontaktirajte administratora.",
     "databaseConnectionFailed": "Moguće je da se još pokreće ili je zaustavljen. Ova stranica nastavlja pokušavati i automatski se nastavlja raditi čim poslužitelj ponovno bude dostupan.",
-    "embeddedServerPortInUse": "Port {{port}} već koristi drugi program. To je obično Termix Docker kontejner ili preostali Termix proces iz prethodne sesije. Zatvorite ga, a zatim ponovno pokrenite Termix.",
-    "embeddedServerPortInUseUnknownPort": "Jedan od portova koji Termixu trebaju već koristi drugi program. Zatvorite program koji ga koristi, a zatim ponovno pokrenite Termix.",
-    "embeddedServerOldDatabase": "Vaši lokalni podaci potječu iz Termixa 2.8 ili starije verzije i moraju prvo proći kroz verziju 2.9. Instalirajte Termix 2.9.1, otvorite ga jednom kako bi mogao premjestiti vaše podatke, a zatim ponovno ažurirajte na ovu verziju.",
-    "embeddedServerCrashed": "Lokalni poslužitelj je neočekivano prestao raditi. Ponovno pokrenite Termix. Ako se problem ponavlja, donje retke i mapu s dnevnim zapisima (logovima) možete koristiti za utvrđivanje uzroka.",
-    "embeddedServerNativeModule": "Dio Termixa ne odgovara ovoj verziji aplikacije. To se događa kada se nova prijenosna aplikacija raspakira preko stare. Ponovno instalirajte Termix ili raspakirajte prijenosnu aplikaciju u praznu mapu.",
+    "embeddedServerPortInUse": "Port {{port}} već koristi drugi program. To je obično Mrfqy Terminal Docker kontejner ili preostali Mrfqy Terminal proces iz prethodne sesije. Zatvorite ga, a zatim ponovno pokrenite Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Jedan od portova koji Mrfqy Terminal trebaju već koristi drugi program. Zatvorite program koji ga koristi, a zatim ponovno pokrenite Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Vaši lokalni podaci potječu iz Mrfqy Terminal 2.8 ili starije verzije i moraju prvo proći kroz verziju 2.9. Instalirajte Mrfqy Terminal 2.9.1, otvorite ga jednom kako bi mogao premjestiti vaše podatke, a zatim ponovno ažurirajte na ovu verziju.",
+    "embeddedServerCrashed": "Lokalni poslužitelj je neočekivano prestao raditi. Ponovno pokrenite Mrfqy Terminal. Ako se problem ponavlja, donje retke i mapu s dnevnim zapisima (logovima) možete koristiti za utvrđivanje uzroka.",
+    "embeddedServerNativeModule": "Dio Mrfqy Terminal ne odgovara ovoj verziji aplikacije. To se događa kada se nova prijenosna aplikacija raspakira preko stare. Ponovno instalirajte Mrfqy Terminal ili raspakirajte prijenosnu aplikaciju u praznu mapu.",
     "embeddedServerLastLines": "Zadnji retci s lokalnog poslužitelja",
     "embeddedServerOpenLogFolder": "Otvori mapu dnevnih zapisa",
     "resetCodeSent": "Kod za resetiranje poslan u Docker dnevnike",
@@ -1196,7 +1196,7 @@
         "missing": "Nijedan instalirani dodatak ne pruža ovaj raspored.",
         "disabled": "Dodatak koji pruža ovaj raspored je isključen.",
         "blocked": "Dodatak koji pruža ovaj raspored čeka nešto što mu treba.",
-        "incompatible": "Dodatak koji pruža ovaj raspored ne radi s ovom verzijom Termixa.",
+        "incompatible": "Dodatak koji pruža ovaj raspored ne radi s ovom verzijom Mrfqy Terminal.",
         "failed": "Raspored se nije mogao pokrenuti.",
         "crashed": "Raspored se dvaput srušio tijekom crtanja aplikacije."
       },
@@ -1217,7 +1217,7 @@
       },
       "process:spawn": {
         "title": "Pokretanje programa na ovom uređaju",
-        "consequence": "Programi se pokreću na samom Termix poslužitelju, a ne na vašim poslužiteljima."
+        "consequence": "Programi se pokreću na samom Mrfqy Terminal poslužitelju, a ne na vašim poslužiteljima."
       },
       "users:write": {
         "title": "Izrada i izmjena korisničkih računa",
@@ -1241,11 +1241,11 @@
       },
       "system:tls": {
         "title": "Upravljanje certifikatima",
-        "consequence": "Može zamijeniti certifikat koji Termix koristi za HTTPS i odgovoriti na provjere domena od strane izdavatelja certifikata."
+        "consequence": "Može zamijeniti certifikat koji Mrfqy Terminal koristi za HTTPS i odgovoriti na provjere domena od strane izdavatelja certifikata."
       },
       "device:serial": {
         "title": "Pristup serijskim i USB uređajima",
-        "consequence": "Može otvoriti fizički serijski port na uređaju na kojem radi Termix."
+        "consequence": "Može otvoriti fizički serijski port na uređaju na kojem radi Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Izvezi hostove s njihovim tajnama",
@@ -1269,11 +1269,11 @@
       },
       "network:sockets": {
         "title": "Otvori vlastite mrežne veze",
-        "consequence": "Može slušati na portovima i izravno se povezivati na bilo koju adresu, bez da Termix provjerava svaku vezu."
+        "consequence": "Može slušati na portovima i izravno se povezivati na bilo koju adresu, bez da Mrfqy Terminal provjerava svaku vezu."
       },
       "network:serve": {
         "title": "Prihvaćanje veza",
-        "consequence": "Otvara port na Termix poslužitelju."
+        "consequence": "Otvara port na Mrfqy Terminal poslužitelju."
       },
       "network:broadcast": {
         "title": "Slanje mrežnih broadcast poruka",
@@ -1333,11 +1333,11 @@
       },
       "desktop:window": {
         "title": "Otvaranje prozora radne površine",
-        "consequence": "Samo u Termix aplikaciji za radnu površinu."
+        "consequence": "Samo u Mrfqy Terminal aplikaciji za radnu površinu."
       },
       "desktop:local": {
         "title": "Koristi ovaj računal",
-        "consequence": "Može čitati i mijenjati datoteke, pokretati shell i otvarati lokalne portove na ovom računalu. Samo u Termix desktop aplikaciji."
+        "consequence": "Može čitati i mijenjati datoteke, pokretati shell i otvarati lokalne portove na ovom računalu. Samo u Mrfqy Terminal desktop aplikaciji."
       },
       "users:impersonate": {
         "title": "Djelovanje u ime drugih korisnika",
@@ -1365,14 +1365,14 @@
       },
       "secrets:own": {
         "title": "Sprema vlastite tajne",
-        "consequence": "Šifrirano od strane Termixa. Dodatak nikada ne posjeduje ključ."
+        "consequence": "Šifrirano od strane Mrfqy Terminal. Dodatak nikada ne posjeduje ključ."
       },
       "config:secrets": {
         "title": "Čitaj tajne koje poslužitelj čuva",
-        "consequence": "Okolišne varijable i datoteke na poslužitelju, osim vlastitih ključeva Termixa."
+        "consequence": "Okolišne varijable i datoteke na poslužitelju, osim vlastitih ključeva Mrfqy Terminal."
       },
       "settings:read-core": {
-        "title": "Čita postavke Termixa",
+        "title": "Čita postavke Mrfqy Terminal",
         "consequence": "Postavke poslužitelja, a ne vaši hostovi ili vjerodajnice."
       },
       "plugins:read": {
@@ -1496,7 +1496,7 @@
         "minor": "Također dodaje vlastite ekrane i pohranjuje vlastite podatke, odvojeno od drugih dodataka.",
         "none": "Ne traži nikakav poseban pristup.",
         "uploadTitle": "Instaliraj {{name}} iz datoteke",
-        "uploadWarning": "Ova datoteka nije provjerena niti potpisana od strane Termix registra. Instalirajte je samo ako ste je sami izradili ili vjerujete onome tko ju je napravio."
+        "uploadWarning": "Ova datoteka nije provjerena niti potpisana od strane Mrfqy Terminal registra. Instalirajte je samo ako ste je sami izradili ili vjerujete onome tko ju je napravio."
       },
       "confirm": {
         "uninstallTitle": "Deinstalirati {{name}}?",
@@ -1585,10 +1585,10 @@
       "pinHint": "Zadržava verziju {{version}} i preskače sva ažuriranja dok ovo ne isključite.",
       "pinnedTo": "Fiksirano na verziju {{version}}",
       "legacy": {
-        "notice_one": "1 dodatak je napravljen za stariju verziju Termixa i ostaje isključen dok se ne ažurira: {{names}}.",
-        "notice_few": "{{count}} dodatka su napravljena za stariju verziju Termixa i ostaju isključena dok se ne ažuriraju: {{names}}.",
-        "notice_other": "{{count}} dodataka je napravljeno za stariju verziju Termixa i ostaju isključena dok se ne ažuriraju: {{names}}.",
-        "why": "Napravljeni su za API dodatka verzije 1, koji je radio unutar poslužitelja. Termix sada pokreće svaki dodatak u vlastitom procesu, pa je svakom potrebna verzija napravljena za API dodatka verzije 2. Ažurirajte službene dodatke ovdje, a od autora zajedničkog dodatka zatražite novu verziju.",
+        "notice_one": "1 dodatak je napravljen za stariju verziju Mrfqy Terminal i ostaje isključen dok se ne ažurira: {{names}}.",
+        "notice_few": "{{count}} dodatka su napravljena za stariju verziju Mrfqy Terminal i ostaju isključena dok se ne ažuriraju: {{names}}.",
+        "notice_other": "{{count}} dodataka je napravljeno za stariju verziju Mrfqy Terminal i ostaju isključena dok se ne ažuriraju: {{names}}.",
+        "why": "Napravljeni su za API dodatka verzije 1, koji je radio unutar poslužitelja. Mrfqy Terminal sada pokreće svaki dodatak u vlastitom procesu, pa je svakom potrebna verzija napravljena za API dodatka verzije 2. Ažurirajte službene dodatke ovdje, a od autora zajedničkog dodatka zatražite novu verziju.",
         "guide": "Kako se dodaci premještaju na API 2",
         "update_one": "Ažuriraj ga sada",
         "update_few": "Ažuriraj svih {{count}} sada",
@@ -1596,15 +1596,15 @@
       },
       "provenance": {
         "verified": "Izgradnja provjerena",
-        "verifiedHint": "Njezino podrijetlo izgradnje potpisano je radnim tokom objave registra Termixa i odgovara ovoj datoteci. Otvara izgradnju.",
+        "verifiedHint": "Njezino podrijetlo izgradnje potpisano je radnim tokom objave registra Mrfqy Terminal i odgovara ovoj datoteci. Otvara izgradnju.",
         "unchecked": "Izgradnja nije provjerena",
         "uncheckedHint": "Njezino podrijetlo izgradnje nije moglo biti provjereno prilikom preuzimanja. Njezin potpis registra je."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} je dostupan. 1 dodatak će ostati isključen dok ga ne ažurirate: {{names}}.",
-        "notice_few": "Termix {{version}} je dostupan. {{count}} dodatka će ostati isključena dok ih ne ažurirate: {{names}}.",
-        "notice_other": "Termix {{version}} je dostupan. {{count}} dodataka će ostati isključena dok ih ne ažurirate: {{names}}.",
-        "needs": "{{name}} (zahtijeva Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} je dostupan. 1 dodatak će ostati isključen dok ga ne ažurirate: {{names}}.",
+        "notice_few": "Mrfqy Terminal {{version}} je dostupan. {{count}} dodatka će ostati isključena dok ih ne ažurirate: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} je dostupan. {{count}} dodataka će ostati isključena dok ih ne ažurirate: {{names}}.",
+        "needs": "{{name}} (zahtijeva Mrfqy Terminal {{range}})"
       },
       "version": "Verzija",
       "versionPickHint": "Instalirajte stariju verziju umjesto najnovije. Ostaje na toj verziji dok je ne otključate.",
@@ -1628,10 +1628,10 @@
         "security": "Sigurnost"
       },
       "installedBadge": "Instalirano",
-      "incompatible": "Zahtijeva noviju verziju Termixa",
+      "incompatible": "Zahtijeva noviju verziju Mrfqy Terminal",
       "features": "Značajke",
       "whatItCanDo": "Što može učiniti",
-      "addsToTermix": "Dodaje u Termix",
+      "addsToTermix": "Dodaje u Mrfqy Terminal",
       "addsToTermixHint": "Deinstalacijom se uklanjaju sve ove značajke.",
       "noServerAccess": "Nema pristupa vašim poslužiteljima",
       "searchInstalled": "Pretraži instalirane",
@@ -1649,12 +1649,12 @@
         "hostYourOwn": "Hostajte vlastiti registar",
         "add": "Dodaj registar",
         "addTitle": "Dodaj registar",
-        "addHint": "Zalijepite poveznicu na index.json registra. Termix ga čita i prikazuje ključ kojim potpisuje dodatke. Dodajte samo registre od ljudi kojima vjerujete.",
+        "addHint": "Zalijepite poveznicu na index.json registra. Mrfqy Terminal ga čita i prikazuje ključ kojim potpisuje dodatke. Dodajte samo registre od ljudi kojima vjerujete.",
         "urlLabel": "URL indeksa",
         "check": "Provjeri",
         "addConfirm": "Vjeruj i dodaj",
         "added": "Dodano {{name}}",
-        "customWarning": "Dodaci iz ovog registra nisu pregledani od strane Termix tima. Samo vlasnik registra odlučuje što se nalazi u njemu. Svako preuzimanje mora biti potpisano ključem iznad.",
+        "customWarning": "Dodaci iz ovog registra nisu pregledani od strane Mrfqy Terminal tima. Samo vlasnik registra odlučuje što se nalazi u njemu. Svako preuzimanje mora biti potpisano ključem iznad.",
         "keyFingerprint": "Ključ {{keyId}}",
         "pluginCount_one": "{{count}} dodatak",
         "pluginCount_few": "{{count}} dodatka",
@@ -1664,12 +1664,12 @@
         "alwaysOn": "Uvijek uključen",
         "communityHint": "Dodaci koje su napravili drugi ljudi. Svaka verzija je provjerena od strane osobe i automatiziranim provjerama prije nego što bude navedena.",
         "communityConfirmTitle": "Uključiti dodatke zajednice?",
-        "communityConfirmBody": "Dodatke zajednice prave drugi ljudi, a ne Termix tim. Svaka verzija je provjerena od strane osobe i automatiziranim provjerama prije nego što bude navedena, ali greške se mogu probiti. Instalirajte samo dodatke kojima vjerujete i provjerite što svaki od njih traži.",
+        "communityConfirmBody": "Dodatke zajednice prave drugi ljudi, a ne Mrfqy Terminal tim. Svaka verzija je provjerena od strane osobe i automatiziranim provjerama prije nego što bude navedena, ali greške se mogu probiti. Instalirajte samo dodatke kojima vjerujete i provjerite što svaki od njih traži.",
         "communityConfirm": "Uključi",
         "communityBadge": "Zajednica",
         "communityBadgeHint": "Iz registra zajednice. Napravili su ga drugi ljudi i pregledan je prije nego što je naveden.",
         "customBadge": "Prilagođeno",
-        "customBadgeHint": "Iz {{name}}, registra koji je dodao administrator. Nije pregledan od strane Termix tima.",
+        "customBadgeHint": "Iz {{name}}, registra koji je dodao administrator. Nije pregledan od strane Mrfqy Terminal tima.",
         "remove": "Ukloni",
         "removeTitle": "Ukloniti {{name}}?",
         "removeBody": "Njegovi dodaci više se neće prikazivati u Pregledu. Možete ga ponovno dodati kasnije.",
@@ -1682,9 +1682,9 @@
         "allRegistries": "Svi registri",
         "browseHint": "Uključite zajedničke dodatke ili dodajte vlastiti registar na kartici Registri.",
         "looksName": "Komunitarne rasporedi i teme",
-        "looksHint": "Omogućuje rasporedima i temama koji nisu od Termixa da rade izvan sigurnosnog okruženja, kao i službeni. Raspored crta cijelu aplikaciju, pa može vidjeti i raditi sve što vi možete. Instalirajte samo one kojima vjerujete. Osvježite stranicu nakon promjene ove postavke.",
+        "looksHint": "Omogućuje rasporedima i temama koji nisu od Mrfqy Terminal da rade izvan sigurnosnog okruženja, kao i službeni. Raspored crta cijelu aplikaciju, pa može vidjeti i raditi sve što vi možete. Instalirajte samo one kojima vjerujete. Osvježite stranicu nakon promjene ove postavke.",
         "looksConfirmTitle": "Dozvoliti komunitarnim rasporedima da rade izvan sigurnosnog okruženja?",
-        "looksConfirmBody": "Komunitarni raspored ili tema pokrenut će se na stranici s punim pristupom Termix-u kao osoba koja je prijavljena. To može biti rizično. Uključite ovo samo ako vjerujete rasporedima i temama koje instalirate.",
+        "looksConfirmBody": "Komunitarni raspored ili tema pokrenut će se na stranici s punim pristupom Mrfqy Terminal-u kao osoba koja je prijavljena. To može biti rizično. Uključite ovo samo ako vjerujete rasporedima i temama koje instalirate.",
         "looksConfirm": "Uključi",
         "looksSaved": "Spremljeno. Osvježite stranicu da se promjene primijene."
       },
@@ -1712,7 +1712,7 @@
         "downloadsHint": "Koliko je puta verzija preuzeta. Ovo nije broj instalacija."
       },
       "unverified": "Neprovjereno",
-      "unverifiedHint": "Instalirano iz datoteke. Termix ga nije provjerio niti potpisao.",
+      "unverifiedHint": "Instalirano iz datoteke. Mrfqy Terminal ga nije provjerio niti potpisao.",
       "reportIssue": "Prijavi problem",
       "reportTo": "Prijavi autoru {{author}}",
       "requestFeature": "Zatraži novu značajku",
@@ -1768,17 +1768,17 @@
         "perPage": "{{count}} po stranici",
         "perPageLabel": "Dodaci po stranici"
       },
-      "showUnsupportedHint": "Ovi su navedeni, ali još nema izdanja koje radi na ovoj verziji. Ažurirajte Termix da biste ih instalirali.",
-      "unsupported": "Zahtijeva noviji Termix",
-      "unsupportedHint": "Nijedno izdanje ovog dodatka ne radi na ovoj verziji Termixa. Ažurirajte Termix da biste ga instalirali.",
-      "needsTermix": "Zahtijeva Termix {{range}}",
+      "showUnsupportedHint": "Ovi su navedeni, ali još nema izdanja koje radi na ovoj verziji. Ažurirajte Mrfqy Terminal da biste ih instalirali.",
+      "unsupported": "Zahtijeva noviji Mrfqy Terminal",
+      "unsupportedHint": "Nijedno izdanje ovog dodatka ne radi na ovoj verziji Mrfqy Terminal. Ažurirajte Mrfqy Terminal da biste ga instalirali.",
+      "needsTermix": "Zahtijeva Mrfqy Terminal {{range}}",
       "showUnsupported": "Prikaži nepodržane ({{count}})",
       "showMore": "Prikaži još {{count}} (ostalo: {{total}})",
       "memory": {
         "summary": "Memorija: {{total}} od {{limit}} | dodaci {{plugins}} | {{running}} pokrenuto",
         "summaryContainer": "Memorija: {{total}} od {{limit}} | RSS dodataka {{plugins}}, zajednička memorija uračunata u svaki | {{running}} pokrenuto",
         "lowTitle": "Ovaj poslužitelj ima malo memorije",
-        "lowBody": "Termix i njegovi dodaci koriste {{total}} od {{limit}}. Dajte poslužitelju više memorije ili isključite dodatke koje ne koristite.",
+        "lowBody": "Mrfqy Terminal i njegovi dodaci koriste {{total}} od {{limit}}. Dajte poslužitelju više memorije ili isključite dodatke koje ne koristite.",
         "idle": "Neaktivan",
         "idleHint": "Trenutno ne radi. Pokreće se kada nešto njega treba.",
         "keptOn": "Ostaje pokrenut: {{reason}}",
@@ -1788,10 +1788,10 @@
     "firstLoad": {
       "title": "Priprema dodataka",
       "progress": "{{done}} od {{total}}",
-      "hint": "Plugini se pokreću prvi put. Nakon toga, Termix će se odmah otvoriti.",
+      "hint": "Plugini se pokreću prvi put. Nakon toga, Mrfqy Terminal će se odmah otvoriti.",
       "skip": "Nastavi"
     },
-    "framesBlocked": "Plugini ne mogu učitati svoje datoteke. Proxy za prijavu ispred Termixa vjerojatno ih blokira.",
+    "framesBlocked": "Plugini ne mogu učitati svoje datoteke. Proxy za prijavu ispred Mrfqy Terminal vjerojatno ih blokira.",
     "framesBlockedHelp": "Kako popraviti",
     "framesFailed_one": "{{names}} se nije mogao učitati, pa su mu dijelovi skriveni",
     "framesFailed_few": "{{count}} plugin-a se nije moglo učitati, pa su im dijelovi skriveni: {{names}}",
@@ -1911,7 +1911,7 @@
     "troubleSigningIn": "Problemi s prijavom? Izradi izvještaj o dijagnostici",
     "reportTab": "Izvještaj",
     "logsTab": "Server dnevnici",
-    "intro": "Ovo stvara jednu datoteku s onim što Termix treba za pronalaženje problema: greške, dnevnike, stanja dodataka i kako zahtjevi stižu do servera. Preuzmi je i priloži uz GitHub problem ili je pošalji na Discord.",
+    "intro": "Ovo stvara jednu datoteku s onim što Mrfqy Terminal treba za pronalaženje problema: greške, dnevnike, stanja dodataka i kako zahtjevi stižu do servera. Preuzmi je i priloži uz GitHub problem ili je pošalji na Discord.",
     "notAdmin": "Server dnevnici i detalji servera zahtijevaju administratora. Zatraži od svog administratora da također izradi izvještaj ako je problem na serveru.",
     "signedOut": "Nisi prijavljen, pa je uključena samo dijela preglednika.",
     "whatHappened": "Što se dogodilo",
@@ -1969,8 +1969,8 @@
       "plugins": "Verzije i stanja na poslužitelju i u pregledniku",
       "sections": "Dodatni detalji koje dodaju aktivni plugini",
       "logs": "Dnevnik poslužitelja od pokretanja i nedavne linije",
-      "request": "Nazivi zaglavlja koji pokazuju proxy ispred Termixa",
-      "probes": "Testovi koji provjeravaju učitavanje Termixa i datoteka pluginova",
+      "request": "Nazivi zaglavlja koji pokazuju proxy ispred Mrfqy Terminal",
+      "probes": "Testovi koji provjeravaju učitavanje Mrfqy Terminal i datoteka pluginova",
       "errors": "Neočekivane greške i blokirana učitavanja",
       "console": "Nedavne linije konzole sa stranice i pluginova",
       "network": "Nedavni zahtjevi i njihov status",

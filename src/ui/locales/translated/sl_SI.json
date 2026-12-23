@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Korak {{current}} od {{total}}",
-    "stageLabel": "Nastavitev Termixa",
+    "stageLabel": "Nastavitev Mrfqy Terminal",
     "setupHeading": "Nastavite svoje delovno okolje",
     "partialHeading": "Še nekaj stvari za nastavitev",
     "signOut": "Odjava",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Vklopljeno",
     "pluginsChoice_disabled": "Izklopljeno",
     "pluginsChoice_remove": "Odstrani",
-    "pluginsConsentTitle": "Pomagajte izboljšati Termix",
+    "pluginsConsentTitle": "Pomagajte izboljšati Mrfqy Terminal",
     "pluginsConsentNote": "To lahko kadarkoli izklopite na zavihku Vtičniki.",
     "pluginsApplying": "Upoštevanje vaših izbir",
     "pluginsSomeFailed": "Nekaterih vtičnikov ni bilo mogoče spremeniti. Popravite jih lahko kasneje na zavihku Vtičniki. Pritisnite Naprej za nadaljevanje.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Razpored lahko kadarkoli spremenite v Nastavitvah pod videzom. Več razporedov lahko kasneje namestite na zavihku Vtičniki."
   },
   "desktopTray": {
-    "noticeTitle": "Termix še vedno teče",
-    "noticeBody": "Zapiranje okna Termix pušča v ozadju. Za izhod odprite meni ikone v obvestilnem območju in izberite Izhod. To lahko onemogočite v nastavitvah."
+    "noticeTitle": "Mrfqy Terminal še vedno teče",
+    "noticeBody": "Zapiranje okna Mrfqy Terminal pušča v ozadju. Za izhod odprite meni ikone v obvestilnem območju in izberite Izhod. To lahko onemogočite v nastavitvah."
   },
   "desktopUpdates": {
     "modeAutomatic": "Samodejno",
@@ -244,15 +244,15 @@
     "neverBody": "Ne preverjaj za posodobitve. Preverite lahko ročno v Nastavitvah.",
     "onboardingTitle": "Posodobitve aplikacije",
     "onboardingBody": "Namizna aplikacija se lahko zdaj samodejno posodablja. Izberite, kako želite prejemati nove različice. To lahko kasneje spremenite v Nastavitvah, Posodobitve.",
-    "onboardingManual": "Ta kopija aplikacije je bila nameščena na način, ki ne omogoča samodejnega posodabljanja, zato vas bo Termix obvestil, ko je na voljo nova različica, s povezavo za prenos.",
+    "onboardingManual": "Ta kopija aplikacije je bila nameščena na način, ki ne omogoča samodejnega posodabljanja, zato vas bo Mrfqy Terminal obvestil, ko je na voljo nova različica, s povezavo za prenos.",
     "download": "Prenesi",
     "restart": "Ponovno zaženi zdaj",
     "later": "Kasneje",
-    "available": "Na voljo je Termix {{version}}",
+    "available": "Na voljo je Mrfqy Terminal {{version}}",
     "manualHint": "Prenesite ga s strani z izdajami in ga namestite namesto tega.",
-    "ready": "Termix {{version}} je pripravljen za namestitev",
-    "readyHint": "Namesti se naslednjič, ko se Termix ponovno zažene.",
-    "downloading": "Prenašanje Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} je pripravljen za namestitev",
+    "readyHint": "Namesti se naslednjič, ko se Mrfqy Terminal ponovno zažene.",
+    "downloading": "Prenašanje Mrfqy Terminal {{version}}",
     "downloadProgress": "Napredek prenosa",
     "downloadedOf": "{{done}} od {{total}}",
     "speed": "{{speed}}/s",
@@ -419,7 +419,7 @@
     "sshPort": "SSH vrata",
     "authMethod": "Način overitve",
     "authenticationMethod": "Način overitve",
-    "authenticationMethodDesc": "Izberite en način, ki ga bo Termix uporabil za overitev te SSH povezave. Drugi načini se ne poskusijo samodejno.",
+    "authenticationMethodDesc": "Izberite en način, ki ga bo Mrfqy Terminal uporabil za overitev te SSH povezave. Drugi načini se ne poskusijo samodejno.",
     "storedCredential": "Shranjene poverilnice",
     "selectACredential": "Izberite poverilnice...",
     "keyTypeLabel": "Vrsta ključa",
@@ -435,7 +435,7 @@
     "replaceKey": "Zamenjaj ključ",
     "docsLink": "Oglejte si dokumentacijo",
     "agentLabel": "SSH agent",
-    "agentDesc": "Overite se z uporabo SSH agenta, ki teče na Termix strežniku (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent mora teči na stroju, kjer je Termix gostovan.",
+    "agentDesc": "Overite se z uporabo SSH agenta, ki teče na Mrfqy Terminal strežniku (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent mora teči na stroju, kjer je Mrfqy Terminal gostovan.",
     "agentAuthenticationDesc": "Uporabite ključe iz SSH agenta za overitev te povezave. Pustite pot do vtičnice prazno za uporabo SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Pot do vtičnice agenta",
     "agentSocketPathPlaceholder": "Pustite prazno za uporabo SSH_AUTH_SOCK",
@@ -854,8 +854,8 @@
     "arrangeUnlockedSwitchedToManual": "Preklopljeno na ročno razvrščanje, da se ohrani vaš vrstni red",
     "dragToRearrange": "Povlecite za ponovno razporeditev",
     "arrangeUnlocked": "Odkleni vlečenje za ponovno razporeditev",
-    "webUiBindHostUnreachable": "Vaš brskalnik ne more doseči naslova 127.0.0.1 na računalniku, kjer teče Termix, zato se ta končna točka ne bo naložila. Uporabite naslov, na katerega ta računalnik odgovarja, na primer 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Iz tega brskalnika bi se napredovalnik dosegel na istem imenu gostitelja, kjer je dostopen Termix, zato bi tunelirana storitev prejela vašo sejo Termix. Piškotki ignorirajo vrata. Ta končna točka se bo tu zavzela odpiranje; deluje iz namizne aplikacije Termix ali ko je Termix odprt na localhost.",
+    "webUiBindHostUnreachable": "Vaš brskalnik ne more doseči naslova 127.0.0.1 na računalniku, kjer teče Mrfqy Terminal, zato se ta končna točka ne bo naložila. Uporabite naslov, na katerega ta računalnik odgovarja, na primer 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Iz tega brskalnika bi se napredovalnik dosegel na istem imenu gostitelja, kjer je dostopen Mrfqy Terminal, zato bi tunelirana storitev prejela vašo sejo Mrfqy Terminal. Piškotki ignorirajo vrata. Ta končna točka se bo tu zavzela odpiranje; deluje iz namizne aplikacije Mrfqy Terminal ali ko je Mrfqy Terminal odprt na localhost.",
     "webUiErrorLabelRequired": "Končna točka {{row}} potrebuje oznako.",
     "webUiErrorLabelDuplicate": "Vsaka končna točka potrebuje edinstveno ime.",
     "webUiErrorPortRange": "Končna točka {{row}} potrebuje vrata med 1 in 65535.",
@@ -881,7 +881,7 @@
     "speedSearchList": "Seznam gostiteljev. Vnesite besedilo ali pritisnite / za iskanje.",
     "openFromLink": {
       "title": "Odpreti {{name}}?",
-      "description": "Povezava je zahtevala, da se Termix poveže s tem gostiteljem.",
+      "description": "Povezava je zahtevala, da se Mrfqy Terminal poveže s tem gostiteljem.",
       "confirm": "Poveži"
     }
   },
@@ -1026,8 +1026,8 @@
     "retrySecondFactorUI": "Osveži metode preverjanja",
     "localDesktopSignedOut": "Odjava iz lokalne namizne seje",
     "localDesktopUnavailable": "Lokalna namizna seja ni na voljo",
-    "localDesktopSignedOutDesc": "Odjavili ste se iz lokalne namizne seje. Nadaljujte lokalno, da znova uporabite vgrajeni Termix strežnik tega naprave.",
-    "localDesktopUnavailableDesc": "Termix ni mogel začeti lokalne namizne seje. Poskusite znova namesto registracije novega računa.",
+    "localDesktopSignedOutDesc": "Odjavili ste se iz lokalne namizne seje. Nadaljujte lokalno, da znova uporabite vgrajeni Mrfqy Terminal strežnik tega naprave.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal ni mogel začeti lokalne namizne seje. Poskusite znova namesto registracije novega računa.",
     "continueLocalDesktop": "Nadaljuj z lokalnim namizjem",
     "retryLocalDesktop": "Poskusi znova lokalno namizno sejo"
   },
@@ -1046,8 +1046,8 @@
     "acceptNewKey": "Sprejmi nov ključ in nadaljuj"
   },
   "errors": {
-    "databaseConnection": "Strežnik Termix ne odgovarja",
-    "embeddedServerFailed": "Lokalni strežnik Termixa se ni mogel zagnati",
+    "databaseConnection": "Strežnik Mrfqy Terminal ne odgovarja",
+    "embeddedServerFailed": "Lokalni strežnik Mrfqy Terminal se ni mogel zagnati",
     "unknownError": "Neznana napaka",
     "syncedHostMissing": "Usklajeni gostitelj ne obstaja na povezanih strežniku",
     "linkedServerUnreachable": "Povezani strežnik ni dosegljiv",
@@ -1071,14 +1071,14 @@
     "sessionExpiredLogin": "Seja je potekla. Prosimo, ponovno se prijavite."
   },
   "messages": {
-    "registrationDisabled": "Še nimate računa Termix. Prosite administratorja, da vklopi možnost Samodejno ustvari zunanje račune.",
+    "registrationDisabled": "Še nimate računa Mrfqy Terminal. Prosite administratorja, da vklopi možnost Samodejno ustvari zunanje račune.",
     "userNotAllowed": "Vaš račun ni pooblaščen za registracijo. Prosimo, kontaktirajte administratorja.",
     "databaseConnectionFailed": "Morda se še zažene ali pa je ustavljen. Ta stran bo poskušala ponovno vzpostaviti povezavo in se bo samodejno nadaljevala, ko bo strežnik spet na voljo.",
-    "embeddedServerPortInUse": "Vrata {{port}} že uporablja drug program. To je običajno Docker posode Termix ali preostali proces Termix iz prejšnje seje. Zaprite ga in ponovno zaženite Termix.",
-    "embeddedServerPortInUseUnknownPort": "Eno od vrat, ki jih Termix potrebuje, že uporablja drug program. Zaprite program, ki jih uporablja, in ponovno zaženite Termix.",
-    "embeddedServerOldDatabase": "Vaši lokalni podatki so iz Termix 2.8 ali starejše različice in morajo najprej preiti skozi različico 2.9. Namestite Termix 2.9.1, ga enkrat odprite, da lahko preseli vaše podatke, nato pa posodobite na to različico.",
-    "embeddedServerCrashed": "Lokalni strežnik se je nepričakovano ustavil. Ponovno zaženite Termix. Če se težava ponavlja, spodnje vrstice in mapa z dnevniki razkrivajo vzrok.",
-    "embeddedServerNativeModule": "Del Termixa ne ustreza tej različici aplikacije. To se zgodi, ko se nova prenosna aplikacija razpakira preko stare. Ponovno namestite Termix ali pa prenosno aplikacijo razpakirajte v prazno mapo.",
+    "embeddedServerPortInUse": "Vrata {{port}} že uporablja drug program. To je običajno Docker posode Mrfqy Terminal ali preostali proces Mrfqy Terminal iz prejšnje seje. Zaprite ga in ponovno zaženite Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Eno od vrat, ki jih Mrfqy Terminal potrebuje, že uporablja drug program. Zaprite program, ki jih uporablja, in ponovno zaženite Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Vaši lokalni podatki so iz Mrfqy Terminal 2.8 ali starejše različice in morajo najprej preiti skozi različico 2.9. Namestite Mrfqy Terminal 2.9.1, ga enkrat odprite, da lahko preseli vaše podatke, nato pa posodobite na to različico.",
+    "embeddedServerCrashed": "Lokalni strežnik se je nepričakovano ustavil. Ponovno zaženite Mrfqy Terminal. Če se težava ponavlja, spodnje vrstice in mapa z dnevniki razkrivajo vzrok.",
+    "embeddedServerNativeModule": "Del Mrfqy Terminal ne ustreza tej različici aplikacije. To se zgodi, ko se nova prenosna aplikacija razpakira preko stare. Ponovno namestite Mrfqy Terminal ali pa prenosno aplikacijo razpakirajte v prazno mapo.",
     "embeddedServerLastLines": "Zadnje vrstice iz lokalnega strežnika",
     "embeddedServerOpenLogFolder": "Odpri mapo z dnevniki",
     "resetCodeSent": "Koda za ponastavitev je poslana v Docker dnevnike",
@@ -1213,7 +1213,7 @@
         "missing": "Noben nameščen vtičnik ne zagotavlja tega razporeda.",
         "disabled": "Vtičnik, ki zagotavlja ta razpored, je izklopljen.",
         "blocked": "Vtičnik, ki zagotavlja ta razpored, čaka na nekaj, kar potrebuje.",
-        "incompatible": "Vtičnik, ki zagotavlja ta razpored, ni združljiv s to različico Termixa.",
+        "incompatible": "Vtičnik, ki zagotavlja ta razpored, ni združljiv s to različico Mrfqy Terminal.",
         "failed": "Razpored ni mogel zagnati.",
         "crashed": "Razpored se je dvakrat sesul med risanjem aplikacije."
       },
@@ -1234,7 +1234,7 @@
       },
       "process:spawn": {
         "title": "Zažene programe na tem računalniku",
-        "consequence": "Programi se izvajajo na samem Termix strežniku, ne na vaših strežnikih."
+        "consequence": "Programi se izvajajo na samem Mrfqy Terminal strežniku, ne na vaših strežnikih."
       },
       "users:write": {
         "title": "Ustvarjanje in spreminjanje uporabniških računov",
@@ -1258,11 +1258,11 @@
       },
       "system:tls": {
         "title": "Upravljanje certifikatov",
-        "consequence": "Lahko zamenja certifikat, ki ga Termix ponuja prek HTTPS, in odgovori na preverjanja domen s strani izdajateljev certifikatov."
+        "consequence": "Lahko zamenja certifikat, ki ga Mrfqy Terminal ponuja prek HTTPS, in odgovori na preverjanja domen s strani izdajateljev certifikatov."
       },
       "device:serial": {
         "title": "Dostop do serijskih in USB naprav",
-        "consequence": "Lahko odpre fizični serijski port na računalniku, ki izvaja Termix."
+        "consequence": "Lahko odpre fizični serijski port na računalniku, ki izvaja Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Izvozi gostitelje z njihovimi skrivnostmi",
@@ -1286,11 +1286,11 @@
       },
       "network:sockets": {
         "title": "Odpiranje lastnih omrežnih povezav",
-        "consequence": "Lahko posluša na vratih in se neposredno poveže na kateri koli naslov, ne da bi Termix preverjal vsako povezavo."
+        "consequence": "Lahko posluša na vratih in se neposredno poveže na kateri koli naslov, ne da bi Mrfqy Terminal preverjal vsako povezavo."
       },
       "network:serve": {
         "title": "Sprejemanje povezav",
-        "consequence": "Odpre vrat na Termix strežniku."
+        "consequence": "Odpre vrat na Mrfqy Terminal strežniku."
       },
       "network:broadcast": {
         "title": "Pošiljanje omrežnih razširjenih sporočil",
@@ -1350,11 +1350,11 @@
       },
       "desktop:window": {
         "title": "Odpiranje oken namizja",
-        "consequence": "Samo v namizni aplikaciji Termix."
+        "consequence": "Samo v namizni aplikaciji Mrfqy Terminal."
       },
       "desktop:local": {
         "title": "Uporaba tega računalnika",
-        "consequence": "Lahko bere in spreminja datoteke, izvaja ukazno vrstico in odpira lokalne porte na tem računalniku. Samo v namizni aplikaciji Termix."
+        "consequence": "Lahko bere in spreminja datoteke, izvaja ukazno vrstico in odpira lokalne porte na tem računalniku. Samo v namizni aplikaciji Mrfqy Terminal."
       },
       "users:impersonate": {
         "title": "Ustvarjanje dejanj v imenu drugih uporabnikov",
@@ -1382,14 +1382,14 @@
       },
       "secrets:own": {
         "title": "Shranjevanje lastnih skrivnosti",
-        "consequence": "Šifrirano s strani Termix. Vtičnik nikoli ne hrani ključa."
+        "consequence": "Šifrirano s strani Mrfqy Terminal. Vtičnik nikoli ne hrani ključa."
       },
       "config:secrets": {
         "title": "Branje skrivnosti, ki jih hrani strežnik",
-        "consequence": "Okoljske spremenljivke in datoteke na strežniku, razen lastnih ključev Termixa."
+        "consequence": "Okoljske spremenljivke in datoteke na strežniku, razen lastnih ključev Mrfqy Terminal."
       },
       "settings:read-core": {
-        "title": "Branje nastavitev Termix",
+        "title": "Branje nastavitev Mrfqy Terminal",
         "consequence": "Nastavitve strežnika, ne vaših gostiteljev ali poverilnic."
       },
       "plugins:read": {
@@ -1524,7 +1524,7 @@
         "minor": "Dodaja tudi svoje zaslone in hrani svoje podatke, ki so ločeni od podatkov drugih vtičnikov.",
         "none": "Ne zahteva posebnih dostopov.",
         "uploadTitle": "Namestitev {{name}} iz datoteke",
-        "uploadWarning": "Te datoteke Termix registr ni preveril ali podpisal. Namestite jo le, če ste jo ustvarili sami ali zaupate osebi, ki jo je ustvarila."
+        "uploadWarning": "Te datoteke Mrfqy Terminal registr ni preveril ali podpisal. Namestite jo le, če ste jo ustvarili sami ali zaupate osebi, ki jo je ustvarila."
       },
       "confirm": {
         "uninstallTitle": "Odstraniti {{name}}?",
@@ -1619,11 +1619,11 @@
       "pinHint": "Ohrani različico {{version}} in preskoči vse posodobitve, dokler tega ne izklopite.",
       "pinnedTo": "Pripeto na različico {{version}}",
       "legacy": {
-        "notice_one": "1 vtičnik je bil izdelan za starejšo različico Termixa in bo ostal izklopljen, dokler ga ne posodobite: {{names}}.",
-        "notice_two": "2 vtičnika sta bila izdelana za starejšo različico Termixa in bosta ostala izklopljena, dokler ju ne posodobite: {{names}}.",
-        "notice_few": "{{count}} vtičniki so bili izdelani za starejšo različico Termixa in bodo ostali izklopljeni, dokler jih ne posodobite: {{names}}.",
-        "notice_other": "{{count}} vtičnikov je bilo izdelanih za starejšo različico Termixa in bodo ostali izklopljeni, dokler jih ne posodobite: {{names}}.",
-        "why": "Izdelani so bili za vmesnik vtičnikov 1, ki je deloval znotraj strežnika. Termix zdaj vsak vtičnik izvaja v svojem procesu, zato potrebujejo različico za vmesnik vtičnikov 2. Uradne posodobite tukaj, avtorja vtičnika skupnosti pa vprašajte za posodobitev.",
+        "notice_one": "1 vtičnik je bil izdelan za starejšo različico Mrfqy Terminal in bo ostal izklopljen, dokler ga ne posodobite: {{names}}.",
+        "notice_two": "2 vtičnika sta bila izdelana za starejšo različico Mrfqy Terminal in bosta ostala izklopljena, dokler ju ne posodobite: {{names}}.",
+        "notice_few": "{{count}} vtičniki so bili izdelani za starejšo različico Mrfqy Terminal in bodo ostali izklopljeni, dokler jih ne posodobite: {{names}}.",
+        "notice_other": "{{count}} vtičnikov je bilo izdelanih za starejšo različico Mrfqy Terminal in bodo ostali izklopljeni, dokler jih ne posodobite: {{names}}.",
+        "why": "Izdelani so bili za vmesnik vtičnikov 1, ki je deloval znotraj strežnika. Mrfqy Terminal zdaj vsak vtičnik izvaja v svojem procesu, zato potrebujejo različico za vmesnik vtičnikov 2. Uradne posodobite tukaj, avtorja vtičnika skupnosti pa vprašajte za posodobitev.",
         "guide": "Kako vtičniki prehajajo na vmesnik 2",
         "update_one": "Posodobi zdaj",
         "update_two": "Posodobi zdaj obe",
@@ -1632,16 +1632,16 @@
       },
       "provenance": {
         "verified": "Gradnja preverjena",
-        "verifiedHint": "Potek gradnje je bil podpisan s strani delovnega postopka izdaje registra Termixa in se ujema s to datoteko. Odpre gradnjo.",
+        "verifiedHint": "Potek gradnje je bil podpisan s strani delovnega postopka izdaje registra Mrfqy Terminal in se ujema s to datoteko. Odpre gradnjo.",
         "unchecked": "Gradnja ni preverjena",
         "uncheckedHint": "Poteka gradnje ni bilo mogoče preveriti ob prenosu. Podpis registra je bil preverjen."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} je na voljo. 1 vtičnik bo ostal izklopljen, dokler ga ne posodobite: {{names}}.",
-        "notice_two": "Termix {{version}} je na voljo. 2 vtičnika bosta ostala izklopljena, dokler ju ne posodobite: {{names}}.",
-        "notice_few": "Termix {{version}} je na voljo. {{count}} vtičniki bodo ostali izklopljeni, dokler jih ne posodobite: {{names}}.",
-        "notice_other": "Termix {{version}} je na voljo. {{count}} vtičnikov bo ostalo izklopljenih, dokler jih ne posodobite: {{names}}.",
-        "needs": "{{name}} (zahteva Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} je na voljo. 1 vtičnik bo ostal izklopljen, dokler ga ne posodobite: {{names}}.",
+        "notice_two": "Mrfqy Terminal {{version}} je na voljo. 2 vtičnika bosta ostala izklopljena, dokler ju ne posodobite: {{names}}.",
+        "notice_few": "Mrfqy Terminal {{version}} je na voljo. {{count}} vtičniki bodo ostali izklopljeni, dokler jih ne posodobite: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} je na voljo. {{count}} vtičnikov bo ostalo izklopljenih, dokler jih ne posodobite: {{names}}.",
+        "needs": "{{name}} (zahteva Mrfqy Terminal {{range}})"
       },
       "version": "Različica",
       "versionPickHint": "Namestite starejšo različico namesto najnovejše. Ostane na tej različici, dokler je ne odpnete.",
@@ -1665,10 +1665,10 @@
         "security": "Varnost"
       },
       "installedBadge": "Nameščeno",
-      "incompatible": "Zahteva novejšo različico Termixa",
+      "incompatible": "Zahteva novejšo različico Mrfqy Terminal",
       "features": "Funkcije",
       "whatItCanDo": "Kaj lahko stori",
-      "addsToTermix": "Dodaja Termixu",
+      "addsToTermix": "Dodaja Mrfqy Terminal",
       "addsToTermixHint": "Ob odstranitvi vse to izgine.",
       "noServerAccess": "Brez dostopa do vaših strežnikov",
       "searchInstalled": "Išči med nameščenimi",
@@ -1686,12 +1686,12 @@
         "hostYourOwn": "Gostite svojo registraturo",
         "add": "Dodaj registraturo",
         "addTitle": "Dodaj registraturo",
-        "addHint": "Prilepite povezavo do index.json registrature. Termix jo prebere in prikaže ključ, s katerim podpisuje vtičnike. Dodajte le registrature, ki jim zaupate.",
+        "addHint": "Prilepite povezavo do index.json registrature. Mrfqy Terminal jo prebere in prikaže ključ, s katerim podpisuje vtičnike. Dodajte le registrature, ki jim zaupate.",
         "urlLabel": "URL indeksa",
         "check": "Preveri",
         "addConfirm": "Zaupaj in dodaj",
         "added": "Dodano {{name}}",
-        "customWarning": "Vtičniki iz te registrature niso pregledani s strani ekipe Termix. Lastnik registrature sam odloča, kaj je v njej. Vsak prenos mora biti podpisan s ključom zgoraj.",
+        "customWarning": "Vtičniki iz te registrature niso pregledani s strani ekipe Mrfqy Terminal. Lastnik registrature sam odloča, kaj je v njej. Vsak prenos mora biti podpisan s ključom zgoraj.",
         "keyFingerprint": "Ključ {{keyId}}",
         "pluginCount_one": "{{count}} vtičnik",
         "pluginCount_two": "{{count}} vtičnika",
@@ -1702,12 +1702,12 @@
         "alwaysOn": "Vedno vklopljeno",
         "communityHint": "Vtičniki, ki jih ustvarijo drugi. Vsaka različica je pred objavo pregledana s strani osebe in samodejnih preverjanj.",
         "communityConfirmTitle": "Vklopiti skupnostne vtičnike?",
-        "communityConfirmBody": "Skupnostne vtičnike ustvarijo drugi, ne ekipa Termix. Vsaka različica je pred objavo pregledana s strani osebe in samodejnih preverjanj, vendar se lahko napake še vedno pojavijo. Namestite le vtičnike, ki jim zaupate, in preverite, kaj vsak od njih zahteva.",
+        "communityConfirmBody": "Skupnostne vtičnike ustvarijo drugi, ne ekipa Mrfqy Terminal. Vsaka različica je pred objavo pregledana s strani osebe in samodejnih preverjanj, vendar se lahko napake še vedno pojavijo. Namestite le vtičnike, ki jim zaupate, in preverite, kaj vsak od njih zahteva.",
         "communityConfirm": "Vklopi",
         "communityBadge": "Skupnost",
         "communityBadgeHint": "Iz skupnostne registrature. Ustvaril ga je nekdo drug in bil pregledan pred objavo.",
         "customBadge": "Po meri",
-        "customBadgeHint": "Iz {{name}}, registrature, ki jo je dodal skrbnik. Ni pregledan s strani ekipe Termix.",
+        "customBadgeHint": "Iz {{name}}, registrature, ki jo je dodal skrbnik. Ni pregledan s strani ekipe Mrfqy Terminal.",
         "remove": "Odstrani",
         "removeTitle": "Odstraniti {{name}}?",
         "removeBody": "Njegovi vtičniki se ne bodo več prikazovali v razdelku Brskanje. Kasneje ga lahko ponovno dodate.",
@@ -1720,9 +1720,9 @@
         "allRegistries": "Vsi registri",
         "browseHint": "Vklopite vtičnike skupnosti ali dodajte svoj registr na zavihku Registri.",
         "looksName": "Skupnostne razporeditve in teme",
-        "looksHint": "Omogoča, da razporeditve in teme, ki niso od Termixa, delujejo zunaj peskovnika, podobno kot uradne. Razporeditev nariše celotno aplikacijo, zato lahko vidi in naredi vse, kar lahko vi. Namestite le tiste, ki jim zaupate. Po spremembi ponovno naložite stran.",
+        "looksHint": "Omogoča, da razporeditve in teme, ki niso od Mrfqy Terminal, delujejo zunaj peskovnika, podobno kot uradne. Razporeditev nariše celotno aplikacijo, zato lahko vidi in naredi vse, kar lahko vi. Namestite le tiste, ki jim zaupate. Po spremembi ponovno naložite stran.",
         "looksConfirmTitle": "Dovoliti skupnostnim razporeditvam delovanje zunaj peskovnika?",
-        "looksConfirmBody": "Skupnostna razporeditev ali tema bo delovala na strani z neposrednim dostopom do Termixa kot prijavljeni uporabnik. To lahko predstavlja tveganje. To možnost vklopite le, če zaupate razporeditvam in temam, ki jih namestite.",
+        "looksConfirmBody": "Skupnostna razporeditev ali tema bo delovala na strani z neposrednim dostopom do Mrfqy Terminal kot prijavljeni uporabnik. To lahko predstavlja tveganje. To možnost vklopite le, če zaupate razporeditvam in temam, ki jih namestite.",
         "looksConfirm": "Vklopi",
         "looksSaved": "Shranjeno. Ponovno naložite stran za uporabo sprememb."
       },
@@ -1753,7 +1753,7 @@
         "downloadsHint": "Koliko krat je bila izdaja prenesena. To ni število namestitev."
       },
       "unverified": "Nepreverjeno",
-      "unverifiedHint": "Nameščeno iz datoteke. Termix ga ni preveril ali podpisal.",
+      "unverifiedHint": "Nameščeno iz datoteke. Mrfqy Terminal ga ni preveril ali podpisal.",
       "reportIssue": "Prijava težave",
       "reportTo": "Prijava avtorju {{author}}",
       "requestFeature": "Predlog nove funkcije",
@@ -1810,17 +1810,17 @@
         "perPage": "{{count}} na stran",
         "perPageLabel": "Vtičniki na stran"
       },
-      "showUnsupportedHint": "Ti so na seznamu, a še nobena izdaja ne deluje na tej različici. Posodobite Termix, da jih namestite.",
-      "unsupported": "Zahteva novejši Termix",
-      "unsupportedHint": "Na tej različici Termix ne deluje nobena izdaja tega vtičnika. Posodobite Termix, da ga namestite.",
-      "needsTermix": "Zahteva Termix {{range}}",
+      "showUnsupportedHint": "Ti so na seznamu, a še nobena izdaja ne deluje na tej različici. Posodobite Mrfqy Terminal, da jih namestite.",
+      "unsupported": "Zahteva novejši Mrfqy Terminal",
+      "unsupportedHint": "Na tej različici Mrfqy Terminal ne deluje nobena izdaja tega vtičnika. Posodobite Mrfqy Terminal, da ga namestite.",
+      "needsTermix": "Zahteva Mrfqy Terminal {{range}}",
       "showUnsupported": "Prikaži nepodprte ({{count}})",
       "showMore": "Prikaži še {{count}} (preostalo: {{total}})",
       "memory": {
         "summary": "Pomnilnik: {{total}} od {{limit}} | vtičniki {{plugins}} | {{running}} deluje",
         "summaryContainer": "Pomnilnik: {{total}} od {{limit}} | RSS vtičnika {{plugins}}, skupni pomnilnik je vštet v vsak | {{running}} delujočih",
         "lowTitle": "Na tem strežniku je malo pomnilnika",
-        "lowBody": "Termix in njegovi vtičniki uporabljajo {{total}} od {{limit}}. Dajte strežniku več pomnilnika ali izklopite vtičnike, ki jih ne uporabljate.",
+        "lowBody": "Mrfqy Terminal in njegovi vtičniki uporabljajo {{total}} od {{limit}}. Dajte strežniku več pomnilnika ali izklopite vtičnike, ki jih ne uporabljate.",
         "idle": "Neaktivno",
         "idleHint": "Trenutno ne deluje. Zažene se, ko ga nekaj potrebuje.",
         "keptOn": "Nadalje deluje: {{reason}}",
@@ -1830,10 +1830,10 @@
     "firstLoad": {
       "title": "Pripravljanje vtičnikov",
       "progress": "{{done}} od {{total}}",
-      "hint": "Vtičniki se zaganjajo prvič. Po tem se bo Termix odprl takoj.",
+      "hint": "Vtičniki se zaganjajo prvič. Po tem se bo Mrfqy Terminal odprl takoj.",
       "skip": "Nadaljuj"
     },
-    "framesBlocked": "Vtičniki ne morejo naložiti svojih datotek. Prijava preko proxyja pred Termixom jih verjetno blokira.",
+    "framesBlocked": "Vtičniki ne morejo naložiti svojih datotek. Prijava preko proxyja pred Mrfqy Terminal jih verjetno blokira.",
     "framesBlockedHelp": "Kako popraviti",
     "framesFailed_one": "{{names}} ni bilo mogoče naložiti, zato so njegovi deli skriti",
     "framesFailed_two": "{{count}} vtičnika ni bilo mogoče naložiti, zato sta njuna dela skrita: {{names}}",
@@ -1961,7 +1961,7 @@
     "troubleSigningIn": "Težave pri prijavi? Ustvari diagnostično poročilo",
     "reportTab": "Poročilo",
     "logsTab": "Dnevnik strežnika",
-    "intro": "To ustvari eno datoteko z vsem, kar Termix potrebuje za iskanje težave: napake, dnevnike, stanja vtičnikov in kako zahteve dosežejo strežnik. Prenesite jo in priložite k težavi na GitHubu ali jo pošljite prek Discorda.",
+    "intro": "To ustvari eno datoteko z vsem, kar Mrfqy Terminal potrebuje za iskanje težave: napake, dnevnike, stanja vtičnikov in kako zahteve dosežejo strežnik. Prenesite jo in priložite k težavi na GitHubu ali jo pošljite prek Discorda.",
     "notAdmin": "Dnevnik strežnika in podrobnosti strežnika zahtevajo skrbnika. Če je težava na strežniku, prosite skrbnika, da prav tako ustvari poročilo.",
     "signedOut": "Niste prijavljeni, zato je vključena le delitev brskalnika.",
     "whatHappened": "Kaj se je zgodilo",
@@ -2019,8 +2019,8 @@
       "plugins": "Različice in stanja na strežniku ter v brskalniku",
       "sections": "Dodatne podrobnosti, ki jih dodajo aktivni vtičniki",
       "logs": "Dnevnik strežnika od zagona in nedavne vrstice",
-      "request": "Imena glavic, ki kažejo na proxy pred Termixom",
-      "probes": "Preizkusi, ki preverjajo nalaganje Termixa in datotek vtičnikov",
+      "request": "Imena glavic, ki kažejo na proxy pred Mrfqy Terminal",
+      "probes": "Preizkusi, ki preverjajo nalaganje Mrfqy Terminal in datotek vtičnikov",
       "errors": "Neobdelane napake in blokirana nalaganja",
       "console": "Nedavne vrstice konzole s strani in vtičnikov",
       "network": "Nedavni zahtevki in njihov status",

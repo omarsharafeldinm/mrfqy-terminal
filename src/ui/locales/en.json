@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Step {{current}} of {{total}}",
-    "stageLabel": "Termix setup",
+    "stageLabel": "Mrfqy Terminal setup",
     "setupHeading": "Set up your workspace",
     "partialHeading": "A few new things to set up",
     "signOut": "Sign out",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "On",
     "pluginsChoice_disabled": "Off",
     "pluginsChoice_remove": "Remove",
-    "pluginsConsentTitle": "Help improve Termix",
+    "pluginsConsentTitle": "Help improve Mrfqy Terminal",
     "pluginsConsentNote": "You can turn this off at any time from the Plugins tab.",
     "pluginsApplying": "Applying your choices",
     "pluginsSomeFailed": "Some plugins could not be changed. You can fix them later from the Plugins tab. Press Next to continue.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "You can change your layout any time in Settings, under Appearance. More layouts can be installed later from the Plugins tab."
   },
   "desktopTray": {
-    "noticeTitle": "Termix is still running",
-    "noticeBody": "Closing the window keeps Termix running in the tray. To quit, open the tray icon menu and pick Quit. You can turn this off in Settings."
+    "noticeTitle": "Mrfqy Terminal is still running",
+    "noticeBody": "Closing the window keeps Mrfqy Terminal running in the tray. To quit, open the tray icon menu and pick Quit. You can turn this off in Settings."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automatic",
@@ -244,15 +244,15 @@
     "neverBody": "Do not check for updates. You can still check by hand in Settings.",
     "onboardingTitle": "App updates",
     "onboardingBody": "The desktop app can now update itself. Pick how you want new versions to arrive. You can change this later in Settings, Updates.",
-    "onboardingManual": "This copy of the app was installed in a way that can not update itself, so Termix will tell you when a new version is out with a link to download it.",
+    "onboardingManual": "This copy of the app was installed in a way that can not update itself, so Mrfqy Terminal will tell you when a new version is out with a link to download it.",
     "download": "Download",
     "restart": "Restart now",
     "later": "Later",
-    "available": "Termix {{version}} is available",
+    "available": "Mrfqy Terminal {{version}} is available",
     "manualHint": "Download it from the release page and install it over this one.",
-    "ready": "Termix {{version}} is ready to install",
-    "readyHint": "It installs the next time Termix restarts.",
-    "downloading": "Downloading Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} is ready to install",
+    "readyHint": "It installs the next time Mrfqy Terminal restarts.",
+    "downloading": "Downloading Mrfqy Terminal {{version}}",
     "downloadProgress": "Download progress",
     "downloadedOf": "{{done}} of {{total}}",
     "speed": "{{speed}}/s",
@@ -411,7 +411,7 @@
     "sshPort": "SSH Port",
     "authMethod": "Auth Method",
     "authenticationMethod": "Authentication Method",
-    "authenticationMethodDesc": "Select the one method Termix will use to authenticate this SSH connection. Other methods are not tried automatically.",
+    "authenticationMethodDesc": "Select the one method Mrfqy Terminal will use to authenticate this SSH connection. Other methods are not tried automatically.",
     "storedCredential": "Stored Credential",
     "selectACredential": "Select a credential...",
     "keyTypeLabel": "Key Type",
@@ -427,7 +427,7 @@
     "replaceKey": "Replace key",
     "docsLink": "View docs",
     "agentLabel": "SSH Agent",
-    "agentDesc": "Authenticate using an SSH agent running on the Termix server (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). The agent must be running on the machine where Termix is hosted.",
+    "agentDesc": "Authenticate using an SSH agent running on the Mrfqy Terminal server (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). The agent must be running on the machine where Mrfqy Terminal is hosted.",
     "agentAuthenticationDesc": "Use keys from an SSH agent to authenticate this connection. Leave the socket path empty to use SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Agent Socket Path",
     "agentSocketPathPlaceholder": "Leave empty to use SSH_AUTH_SOCK",
@@ -830,8 +830,8 @@
     "arrangeUnlockedSwitchedToManual": "Switched to manual sort so your order sticks",
     "dragToRearrange": "Drag to rearrange",
     "arrangeUnlocked": "Unlock drag to rearrange",
-    "webUiBindHostUnreachable": "Your browser cannot reach 127.0.0.1 on the machine running Termix, so this endpoint will not load. Use an address that machine answers on, such as 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "From this browser, the forward would be reached at the same hostname Termix is served from, so the tunnelled service would receive your Termix session. Cookies ignore the port. This endpoint will refuse to open here; it works from the Termix desktop app, or when Termix is opened at localhost.",
+    "webUiBindHostUnreachable": "Your browser cannot reach 127.0.0.1 on the machine running Mrfqy Terminal, so this endpoint will not load. Use an address that machine answers on, such as 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "From this browser, the forward would be reached at the same hostname Mrfqy Terminal is served from, so the tunnelled service would receive your Mrfqy Terminal session. Cookies ignore the port. This endpoint will refuse to open here; it works from the Mrfqy Terminal desktop app, or when Mrfqy Terminal is opened at localhost.",
     "webUiErrorLabelRequired": "Endpoint {{row}} needs a label.",
     "webUiErrorLabelDuplicate": "Each endpoint needs a different name.",
     "webUiErrorPortRange": "Endpoint {{row}} needs a port between 1 and 65535.",
@@ -857,7 +857,7 @@
     "speedSearchList": "Host list. Type or press / to search.",
     "openFromLink": {
       "title": "Open {{name}}?",
-      "description": "A link asked Termix to connect to this host.",
+      "description": "A link asked Mrfqy Terminal to connect to this host.",
       "confirm": "Connect"
     }
   },
@@ -1000,8 +1000,8 @@
     "retrySecondFactorUI": "Reload verification methods",
     "localDesktopSignedOut": "Local desktop signed out",
     "localDesktopUnavailable": "Local desktop session unavailable",
-    "localDesktopSignedOutDesc": "You signed out of the local desktop session. Continue locally to use this device's built-in Termix server again.",
-    "localDesktopUnavailableDesc": "Termix could not start a local desktop session. Retry it instead of registering a new account.",
+    "localDesktopSignedOutDesc": "You signed out of the local desktop session. Continue locally to use this device's built-in Mrfqy Terminal server again.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal could not start a local desktop session. Retry it instead of registering a new account.",
     "continueLocalDesktop": "Continue with local desktop",
     "retryLocalDesktop": "Retry local desktop session",
     "mrfqyId": "Continue with Mrfqy ID"
@@ -1021,8 +1021,8 @@
     "acceptNewKey": "Accept New Key & Continue"
   },
   "errors": {
-    "databaseConnection": "The Termix server is not responding",
-    "embeddedServerFailed": "Termix's local server could not start",
+    "databaseConnection": "The Mrfqy Terminal server is not responding",
+    "embeddedServerFailed": "Mrfqy Terminal's local server could not start",
     "unknownError": "Unknown error",
     "syncedHostMissing": "The synced host does not exist on the linked server",
     "linkedServerUnreachable": "The linked server is not reachable",
@@ -1046,14 +1046,14 @@
     "sessionExpiredLogin": "Session expired. Please log in again."
   },
   "messages": {
-    "registrationDisabled": "You have no Termix account yet. Ask an admin to turn on Auto-create external accounts.",
+    "registrationDisabled": "You have no Mrfqy Terminal account yet. Ask an admin to turn on Auto-create external accounts.",
     "userNotAllowed": "Your account is not authorized to register. Please contact an administrator.",
     "databaseConnectionFailed": "It may still be starting, or it stopped. This page keeps trying and continues on its own once the server is back.",
-    "embeddedServerPortInUse": "Port {{port}} is already in use by another program. This is usually a Termix Docker container or a leftover Termix process from a previous session. Close it, then restart Termix.",
-    "embeddedServerPortInUseUnknownPort": "One of the ports Termix needs is already in use by another program. Close whatever is using it, then restart Termix.",
-    "embeddedServerOldDatabase": "Your local data is from Termix 2.8 or older and has to pass through 2.9 first. Install Termix 2.9.1, open it once so it can move your data, then update to this version again.",
-    "embeddedServerCrashed": "The local server stopped unexpectedly. Restart Termix. If it keeps happening, the lines below and the log folder show why.",
-    "embeddedServerNativeModule": "Part of Termix does not match this version of the app. This happens when a new portable app is unpacked over an old one. Reinstall Termix, or unpack the portable app into an empty folder.",
+    "embeddedServerPortInUse": "Port {{port}} is already in use by another program. This is usually a Mrfqy Terminal Docker container or a leftover Mrfqy Terminal process from a previous session. Close it, then restart Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "One of the ports Mrfqy Terminal needs is already in use by another program. Close whatever is using it, then restart Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Your local data is from Mrfqy Terminal 2.8 or older and has to pass through 2.9 first. Install Mrfqy Terminal 2.9.1, open it once so it can move your data, then update to this version again.",
+    "embeddedServerCrashed": "The local server stopped unexpectedly. Restart Mrfqy Terminal. If it keeps happening, the lines below and the log folder show why.",
+    "embeddedServerNativeModule": "Part of Mrfqy Terminal does not match this version of the app. This happens when a new portable app is unpacked over an old one. Reinstall Mrfqy Terminal, or unpack the portable app into an empty folder.",
     "embeddedServerLastLines": "Last lines from the local server",
     "embeddedServerOpenLogFolder": "Open log folder",
     "resetCodeSent": "Reset code sent to Docker logs",
@@ -1180,7 +1180,7 @@
         "missing": "No installed plugin provides this layout.",
         "disabled": "The plugin that provides this layout is turned off.",
         "blocked": "The plugin that provides this layout is waiting on something it needs.",
-        "incompatible": "The plugin that provides this layout does not work with this version of Termix.",
+        "incompatible": "The plugin that provides this layout does not work with this version of Mrfqy Terminal.",
         "failed": "The layout failed to start.",
         "crashed": "The layout crashed twice while drawing the app."
       },
@@ -1201,7 +1201,7 @@
       },
       "process:spawn": {
         "title": "Run programs on this machine",
-        "consequence": "Programs run on the Termix server itself, not on your hosts."
+        "consequence": "Programs run on the Mrfqy Terminal server itself, not on your hosts."
       },
       "users:write": {
         "title": "Create and change user accounts",
@@ -1225,11 +1225,11 @@
       },
       "system:tls": {
         "title": "Manage certificates",
-        "consequence": "It can replace the certificate Termix serves over HTTPS and answer domain checks from certificate authorities."
+        "consequence": "It can replace the certificate Mrfqy Terminal serves over HTTPS and answer domain checks from certificate authorities."
       },
       "device:serial": {
         "title": "Access serial and USB devices",
-        "consequence": "It can open a physical serial port on the machine running Termix."
+        "consequence": "It can open a physical serial port on the machine running Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Export hosts with their secrets",
@@ -1253,11 +1253,11 @@
       },
       "network:sockets": {
         "title": "Open its own network connections",
-        "consequence": "It can listen on ports and connect to any address directly, without Termix checking each connection."
+        "consequence": "It can listen on ports and connect to any address directly, without Mrfqy Terminal checking each connection."
       },
       "network:serve": {
         "title": "Accept connections",
-        "consequence": "It opens a port on the Termix server."
+        "consequence": "It opens a port on the Mrfqy Terminal server."
       },
       "network:broadcast": {
         "title": "Send network broadcasts",
@@ -1317,11 +1317,11 @@
       },
       "desktop:window": {
         "title": "Open desktop windows",
-        "consequence": "Only in the Termix desktop app."
+        "consequence": "Only in the Mrfqy Terminal desktop app."
       },
       "desktop:local": {
         "title": "Use this computer",
-        "consequence": "Can read and change files, run a shell and open local ports on this computer. Only in the Termix desktop app."
+        "consequence": "Can read and change files, run a shell and open local ports on this computer. Only in the Mrfqy Terminal desktop app."
       },
       "users:impersonate": {
         "title": "Act as other users",
@@ -1349,14 +1349,14 @@
       },
       "secrets:own": {
         "title": "Store its own secrets",
-        "consequence": "Encrypted by Termix. The plugin never holds the key."
+        "consequence": "Encrypted by Mrfqy Terminal. The plugin never holds the key."
       },
       "config:secrets": {
         "title": "Read secrets the server holds",
-        "consequence": "Environment variables and files on the server, except Termix's own keys."
+        "consequence": "Environment variables and files on the server, except Mrfqy Terminal's own keys."
       },
       "settings:read-core": {
-        "title": "Read Termix settings",
+        "title": "Read Mrfqy Terminal settings",
         "consequence": "Server settings, not your hosts or credentials."
       },
       "plugins:read": {
@@ -1469,7 +1469,7 @@
         "minor": "It also adds its own screens and stores its own data, kept separate from other plugins.",
         "none": "It asks for no special access.",
         "uploadTitle": "Install {{name}} from a file",
-        "uploadWarning": "This file was not checked or signed by the Termix registry. Only install it if you built it yourself or trust whoever did."
+        "uploadWarning": "This file was not checked or signed by the Mrfqy Terminal registry. Only install it if you built it yourself or trust whoever did."
       },
       "confirm": {
         "uninstallTitle": "Uninstall {{name}}?",
@@ -1552,23 +1552,23 @@
       "pinHint": "Keeps {{version}} and skips every update until you turn this off.",
       "pinnedTo": "Pinned to {{version}}",
       "legacy": {
-        "notice_one": "1 plugin was made for an older Termix and stays off until it is updated: {{names}}.",
-        "notice_other": "{{count}} plugins were made for an older Termix and stay off until they are updated: {{names}}.",
-        "why": "They were made for plugin API 1, which ran inside the server. Termix now runs every plugin in its own process, so each needs a version made for plugin API 2. Update official ones here, and ask the author of a community plugin for one.",
+        "notice_one": "1 plugin was made for an older Mrfqy Terminal and stays off until it is updated: {{names}}.",
+        "notice_other": "{{count}} plugins were made for an older Mrfqy Terminal and stay off until they are updated: {{names}}.",
+        "why": "They were made for plugin API 1, which ran inside the server. Mrfqy Terminal now runs every plugin in its own process, so each needs a version made for plugin API 2. Update official ones here, and ask the author of a community plugin for one.",
         "guide": "How plugins move to API 2",
         "update_one": "Update it now",
         "update_other": "Update all {{count}} now"
       },
       "provenance": {
         "verified": "Build checked",
-        "verifiedHint": "Its build provenance was signed by the Termix registry release workflow and matches this file. Opens the build.",
+        "verifiedHint": "Its build provenance was signed by the Mrfqy Terminal registry release workflow and matches this file. Opens the build.",
         "unchecked": "Build not checked",
         "uncheckedHint": "Its build provenance could not be checked when it was downloaded. Its registry signature was."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} is out. 1 plugin will stay off on it until you update it: {{names}}.",
-        "notice_other": "Termix {{version}} is out. {{count}} plugins will stay off on it until you update them: {{names}}.",
-        "needs": "{{name}} (needs Termix {{range}})"
+        "notice_one": "Mrfqy Terminal {{version}} is out. 1 plugin will stay off on it until you update it: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} is out. {{count}} plugins will stay off on it until you update them: {{names}}.",
+        "needs": "{{name}} (needs Mrfqy Terminal {{range}})"
       },
       "version": "Version",
       "versionPickHint": "Install an older release instead of the newest. It stays on that version until you unpin it.",
@@ -1592,10 +1592,10 @@
         "security": "Security"
       },
       "installedBadge": "Installed",
-      "incompatible": "Needs a newer Termix",
+      "incompatible": "Needs a newer Mrfqy Terminal",
       "features": "Features",
       "whatItCanDo": "What it can do",
-      "addsToTermix": "Adds to Termix",
+      "addsToTermix": "Adds to Mrfqy Terminal",
       "addsToTermixHint": "Uninstall and every one of these goes away.",
       "noServerAccess": "No access to your servers",
       "searchInstalled": "Search installed",
@@ -1613,12 +1613,12 @@
         "hostYourOwn": "Host your own registry",
         "add": "Add registry",
         "addTitle": "Add a registry",
-        "addHint": "Paste the link to the registry's index.json. Termix reads it and shows the key it signs plugins with. Only add registries from people you trust.",
+        "addHint": "Paste the link to the registry's index.json. Mrfqy Terminal reads it and shows the key it signs plugins with. Only add registries from people you trust.",
         "urlLabel": "Index URL",
         "check": "Check",
         "addConfirm": "Trust and add",
         "added": "Added {{name}}",
-        "customWarning": "Plugins from this registry are not reviewed by the Termix team. Only the owner of the registry decides what is in it. Every download must be signed by the key above.",
+        "customWarning": "Plugins from this registry are not reviewed by the Mrfqy Terminal team. Only the owner of the registry decides what is in it. Every download must be signed by the key above.",
         "keyFingerprint": "Key {{keyId}}",
         "pluginCount_one": "{{count}} plugin",
         "pluginCount_other": "{{count}} plugins",
@@ -1627,12 +1627,12 @@
         "alwaysOn": "Always on",
         "communityHint": "Plugins made by other people. Each version is checked by a person and by automated checks before it is listed.",
         "communityConfirmTitle": "Turn on community plugins?",
-        "communityConfirmBody": "Community plugins are made by other people, not the Termix team. Every version is checked by a person and by automated checks before it is listed, but mistakes can still get through. Only install plugins you trust and check what each one asks for.",
+        "communityConfirmBody": "Community plugins are made by other people, not the Mrfqy Terminal team. Every version is checked by a person and by automated checks before it is listed, but mistakes can still get through. Only install plugins you trust and check what each one asks for.",
         "communityConfirm": "Turn on",
         "communityBadge": "Community",
         "communityBadgeHint": "From the community registry. Made by other people and reviewed before it was listed.",
         "customBadge": "Custom",
-        "customBadgeHint": "From {{name}}, a registry an admin added. Not reviewed by the Termix team.",
+        "customBadgeHint": "From {{name}}, a registry an admin added. Not reviewed by the Mrfqy Terminal team.",
         "remove": "Remove",
         "removeTitle": "Remove {{name}}?",
         "removeBody": "Its plugins will no longer show in Browse. You can add it again later.",
@@ -1645,9 +1645,9 @@
         "allRegistries": "All registries",
         "browseHint": "Turn on community plugins or add your own registry in the Registries tab.",
         "looksName": "Community layouts and themes",
-        "looksHint": "Lets layouts and themes that are not from Termix run outside the sandbox, like the official ones. A layout draws the whole app, so it can see and do anything you can. Only install ones you trust. Reload the page after changing this.",
+        "looksHint": "Lets layouts and themes that are not from Mrfqy Terminal run outside the sandbox, like the official ones. A layout draws the whole app, so it can see and do anything you can. Only install ones you trust. Reload the page after changing this.",
         "looksConfirmTitle": "Let community layouts run outside the sandbox?",
-        "looksConfirmBody": "A community layout or theme will run in the page with full access to Termix as whoever is signed in. This can be risky. Only turn this on if you trust the layouts and themes you install.",
+        "looksConfirmBody": "A community layout or theme will run in the page with full access to Mrfqy Terminal as whoever is signed in. This can be risky. Only turn this on if you trust the layouts and themes you install.",
         "looksConfirm": "Turn on",
         "looksSaved": "Saved. Reload the page to apply it."
       },
@@ -1672,7 +1672,7 @@
         "downloadsHint": "How many times a release was downloaded. This is not the number of installs."
       },
       "unverified": "Unverified",
-      "unverifiedHint": "Installed from a file. Termix did not check or sign it.",
+      "unverifiedHint": "Installed from a file. Mrfqy Terminal did not check or sign it.",
       "reportIssue": "Report an issue",
       "reportTo": "Report to {{author}}",
       "requestFeature": "Request a feature",
@@ -1727,17 +1727,17 @@
         "perPage": "{{count}} per page",
         "perPageLabel": "Plugins per page"
       },
-      "showUnsupportedHint": "These are listed but no release runs on this version yet. Update Termix to install them.",
-      "unsupported": "Needs a newer Termix",
-      "unsupportedHint": "No release of this plugin runs on this version of Termix. Update Termix to install it.",
-      "needsTermix": "Needs Termix {{range}}",
+      "showUnsupportedHint": "These are listed but no release runs on this version yet. Update Mrfqy Terminal to install them.",
+      "unsupported": "Needs a newer Mrfqy Terminal",
+      "unsupportedHint": "No release of this plugin runs on this version of Mrfqy Terminal. Update Mrfqy Terminal to install it.",
+      "needsTermix": "Needs Mrfqy Terminal {{range}}",
       "showUnsupported": "Show unsupported ({{count}})",
       "showMore": "Show {{count}} more ({{total}} left)",
       "memory": {
         "summary": "Memory: {{total}} of {{limit}} | plugins {{plugins}} | {{running}} running",
         "summaryContainer": "Memory: {{total}} of {{limit}} | plugin RSS {{plugins}}, shared memory counted in each | {{running}} running",
         "lowTitle": "This server is low on memory",
-        "lowBody": "Termix and its plugins use {{total}} of {{limit}}. Give the server more memory or turn off plugins you do not use.",
+        "lowBody": "Mrfqy Terminal and its plugins use {{total}} of {{limit}}. Give the server more memory or turn off plugins you do not use.",
         "idle": "Idle",
         "idleHint": "Not running now. It starts when something needs it.",
         "keptOn": "Stays running: {{reason}}",
@@ -1747,10 +1747,10 @@
     "firstLoad": {
       "title": "Getting plugins ready",
       "progress": "{{done}} of {{total}}",
-      "hint": "Plugins are starting for the first time. After this, Termix opens right away.",
+      "hint": "Plugins are starting for the first time. After this, Mrfqy Terminal opens right away.",
       "skip": "Continue"
     },
-    "framesBlocked": "Plugins can't load their files. A login proxy in front of Termix is likely blocking them.",
+    "framesBlocked": "Plugins can't load their files. A login proxy in front of Mrfqy Terminal is likely blocking them.",
     "framesBlockedHelp": "How to fix",
     "framesFailed_one": "{{names}} couldn't load, so its parts are hidden",
     "framesFailed_other": "{{count}} plugins couldn't load, so their parts are hidden: {{names}}",
@@ -1862,7 +1862,7 @@
     "troubleSigningIn": "Trouble signing in? Make a diagnostics report",
     "reportTab": "Report",
     "logsTab": "Server logs",
-    "intro": "This makes one file with what Termix needs to find a problem: errors, logs, plugin states and how requests reach the server. Download it and attach it to a GitHub issue or send it in Discord.",
+    "intro": "This makes one file with what Mrfqy Terminal needs to find a problem: errors, logs, plugin states and how requests reach the server. Download it and attach it to a GitHub issue or send it in Discord.",
     "notAdmin": "Server logs and server details need an admin. Ask your admin to make a report too if the problem is on the server.",
     "signedOut": "You are not signed in, so only the browser part is included.",
     "whatHappened": "What happened",
@@ -1920,8 +1920,8 @@
       "plugins": "Versions and states on the server and in the browser",
       "sections": "Extra details running plugins add",
       "logs": "Server log since start and recent lines",
-      "request": "Header names that show a proxy in front of Termix",
-      "probes": "Tests that Termix and plugin files load",
+      "request": "Header names that show a proxy in front of Mrfqy Terminal",
+      "probes": "Tests that Mrfqy Terminal and plugin files load",
       "errors": "Uncaught errors and blocked loads",
       "console": "Recent console lines from the page and plugins",
       "network": "Recent requests and their status",

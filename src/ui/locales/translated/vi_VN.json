@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "Bước {{current}} trên {{total}}",
-    "stageLabel": "Thiết lập Termix",
+    "stageLabel": "Thiết lập Mrfqy Terminal",
     "setupHeading": "Thiết lập không gian làm việc",
     "partialHeading": "Một vài mục mới cần thiết lập",
     "signOut": "Đăng xuất",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Bật",
     "pluginsChoice_disabled": "Tắt",
     "pluginsChoice_remove": "Xóa",
-    "pluginsConsentTitle": "Giúp cải thiện Termix",
+    "pluginsConsentTitle": "Giúp cải thiện Mrfqy Terminal",
     "pluginsConsentNote": "Bạn có thể tắt tính năng này bất cứ lúc nào từ tab Plugin.",
     "pluginsApplying": "Đang áp dụng lựa chọn của bạn",
     "pluginsSomeFailed": "Không thể thay đổi một số plugin. Bạn có thể khắc phục sau từ tab Plugin. Nhấn Tiếp theo để tiếp tục.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Bạn có thể thay đổi bố cục bất cứ lúc nào trong Cài đặt, mục Giao diện. Các bố cục khác có thể được cài đặt sau từ tab Plugin."
   },
   "desktopTray": {
-    "noticeTitle": "Termix vẫn đang chạy",
-    "noticeBody": "Đóng cửa sổ sẽ giữ Termix chạy trong khay hệ thống. Để thoát, hãy mở menu biểu tượng khay và chọn Thoát. Bạn có thể tắt tính năng này trong Cài đặt."
+    "noticeTitle": "Mrfqy Terminal vẫn đang chạy",
+    "noticeBody": "Đóng cửa sổ sẽ giữ Mrfqy Terminal chạy trong khay hệ thống. Để thoát, hãy mở menu biểu tượng khay và chọn Thoát. Bạn có thể tắt tính năng này trong Cài đặt."
   },
   "desktopUpdates": {
     "modeAutomatic": "Tự động",
@@ -244,15 +244,15 @@
     "neverBody": "Không kiểm tra cập nhật. Bạn vẫn có thể kiểm tra thủ công trong Cài đặt.",
     "onboardingTitle": "Cập nhật ứng dụng",
     "onboardingBody": "Ứng dụng máy tính để bàn giờ có thể tự động cập nhật. Chọn cách bạn muốn nhận các phiên bản mới. Bạn có thể thay đổi điều này sau trong Cài đặt, mục Cập nhật.",
-    "onboardingManual": "Bản cài đặt ứng dụng này được cài đặt theo cách không thể tự động cập nhật, nên Termix sẽ thông báo cho bạn khi có phiên bản mới kèm theo liên kết tải xuống.",
+    "onboardingManual": "Bản cài đặt ứng dụng này được cài đặt theo cách không thể tự động cập nhật, nên Mrfqy Terminal sẽ thông báo cho bạn khi có phiên bản mới kèm theo liên kết tải xuống.",
     "download": "Tải xuống",
     "restart": "Khởi động lại ngay",
     "later": "Để sau",
-    "available": "Termix {{version}} đã sẵn sàng",
+    "available": "Mrfqy Terminal {{version}} đã sẵn sàng",
     "manualHint": "Tải xuống từ trang phát hành và cài đặt đè lên bản hiện tại.",
-    "ready": "Termix {{version}} đã sẵn sàng để cài đặt",
-    "readyHint": "Nó sẽ được cài đặt khi Termix khởi động lại lần tới.",
-    "downloading": "Đang tải Termix {{version}}",
+    "ready": "Mrfqy Terminal {{version}} đã sẵn sàng để cài đặt",
+    "readyHint": "Nó sẽ được cài đặt khi Mrfqy Terminal khởi động lại lần tới.",
+    "downloading": "Đang tải Mrfqy Terminal {{version}}",
     "downloadProgress": "Tiến trình tải xuống",
     "downloadedOf": "{{done}} trên {{total}}",
     "speed": "{{speed}}/s",
@@ -407,7 +407,7 @@
     "sshPort": "Cổng SSH",
     "authMethod": "Phương thức xác thực",
     "authenticationMethod": "Phương thức xác thực",
-    "authenticationMethodDesc": "Chọn phương thức duy nhất Termix sẽ dùng để xác thực kết nối SSH này. Các phương thức khác sẽ không được thử tự động.",
+    "authenticationMethodDesc": "Chọn phương thức duy nhất Mrfqy Terminal sẽ dùng để xác thực kết nối SSH này. Các phương thức khác sẽ không được thử tự động.",
     "storedCredential": "Thông tin đăng nhập đã lưu",
     "selectACredential": "Chọn thông tin đăng nhập...",
     "keyTypeLabel": "Loại khóa",
@@ -423,7 +423,7 @@
     "replaceKey": "Thay thế khóa",
     "docsLink": "Xem tài liệu",
     "agentLabel": "SSH Agent",
-    "agentDesc": "Xác thực bằng SSH agent đang chạy trên máy chủ Termix (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent phải đang chạy trên máy chủ nơi Termix được lưu trữ.",
+    "agentDesc": "Xác thực bằng SSH agent đang chạy trên máy chủ Mrfqy Terminal (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Agent phải đang chạy trên máy chủ nơi Mrfqy Terminal được lưu trữ.",
     "agentAuthenticationDesc": "Sử dụng khóa từ SSH agent để xác thực kết nối này. Để trống đường dẫn socket để dùng SSH_AUTH_SOCK.",
     "agentSocketPathLabel": "Đường dẫn socket agent",
     "agentSocketPathPlaceholder": "Để trống để dùng SSH_AUTH_SOCK",
@@ -818,8 +818,8 @@
     "arrangeUnlockedSwitchedToManual": "Đã chuyển sang sắp xếp thủ công để thứ tự của bạn được giữ nguyên",
     "dragToRearrange": "Kéo để sắp xếp lại",
     "arrangeUnlocked": "Mở khóa kéo để sắp xếp lại",
-    "webUiBindHostUnreachable": "Trình duyệt của bạn không thể truy cập 127.0.0.1 trên máy đang chạy Termix, vì vậy điểm cuối này sẽ không tải. Sử dụng địa chỉ mà máy đó phản hồi, chẳng hạn như 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Từ trình duyệt này, đường chuyển tiếp sẽ được truy cập tại cùng tên máy chủ mà Termix được phục vụ, vì vậy dịch vụ được chuyển tiếp sẽ nhận phiên Termix của bạn. Cookie bỏ qua cổng. Điểm cuối này sẽ từ chối mở ở đây; nó hoạt động từ ứng dụng máy tính để bàn Termix, hoặc khi Termix được mở tại localhost.",
+    "webUiBindHostUnreachable": "Trình duyệt của bạn không thể truy cập 127.0.0.1 trên máy đang chạy Mrfqy Terminal, vì vậy điểm cuối này sẽ không tải. Sử dụng địa chỉ mà máy đó phản hồi, chẳng hạn như 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Từ trình duyệt này, đường chuyển tiếp sẽ được truy cập tại cùng tên máy chủ mà Mrfqy Terminal được phục vụ, vì vậy dịch vụ được chuyển tiếp sẽ nhận phiên Mrfqy Terminal của bạn. Cookie bỏ qua cổng. Điểm cuối này sẽ từ chối mở ở đây; nó hoạt động từ ứng dụng máy tính để bàn Mrfqy Terminal, hoặc khi Mrfqy Terminal được mở tại localhost.",
     "webUiErrorLabelRequired": "Điểm cuối {{row}} cần một nhãn.",
     "webUiErrorLabelDuplicate": "Mỗi điểm cuối cần một tên khác nhau.",
     "webUiErrorPortRange": "Điểm cuối {{row}} cần một cổng từ 1 đến 65535.",
@@ -845,7 +845,7 @@
     "speedSearchList": "Danh sách máy chủ. Nhập hoặc nhấn / để tìm kiếm.",
     "openFromLink": {
       "title": "Mở {{name}}?",
-      "description": "Một liên kết yêu cầu Termix kết nối đến máy chủ này.",
+      "description": "Một liên kết yêu cầu Mrfqy Terminal kết nối đến máy chủ này.",
       "confirm": "Kết nối"
     }
   },
@@ -987,8 +987,8 @@
     "retrySecondFactorUI": "Tải lại phương thức xác minh",
     "localDesktopSignedOut": "Đã đăng xuất khỏi máy tính để bàn cục bộ",
     "localDesktopUnavailable": "Phiên máy tính để bàn cục bộ không khả dụng",
-    "localDesktopSignedOutDesc": "Bạn đã đăng xuất khỏi phiên máy tính để bàn cục bộ. Tiếp tục cục bộ để sử dụng lại máy chủ Termix tích hợp của thiết bị này.",
-    "localDesktopUnavailableDesc": "Termix không thể khởi động phiên máy tính để bàn cục bộ. Hãy thử lại thay vì đăng ký tài khoản mới.",
+    "localDesktopSignedOutDesc": "Bạn đã đăng xuất khỏi phiên máy tính để bàn cục bộ. Tiếp tục cục bộ để sử dụng lại máy chủ Mrfqy Terminal tích hợp của thiết bị này.",
+    "localDesktopUnavailableDesc": "Mrfqy Terminal không thể khởi động phiên máy tính để bàn cục bộ. Hãy thử lại thay vì đăng ký tài khoản mới.",
     "continueLocalDesktop": "Tiếp tục với máy tính để bàn cục bộ",
     "retryLocalDesktop": "Thử lại phiên máy tính để bàn cục bộ"
   },
@@ -1007,8 +1007,8 @@
     "acceptNewKey": "Chấp nhận khóa mới & Tiếp tục"
   },
   "errors": {
-    "databaseConnection": "Máy chủ Termix không phản hồi",
-    "embeddedServerFailed": "Máy chủ cục bộ của Termix không thể khởi động",
+    "databaseConnection": "Máy chủ Mrfqy Terminal không phản hồi",
+    "embeddedServerFailed": "Máy chủ cục bộ của Mrfqy Terminal không thể khởi động",
     "unknownError": "Lỗi không xác định",
     "syncedHostMissing": "Máy chủ đồng bộ hóa không tồn tại trên máy chủ đã liên kết",
     "linkedServerUnreachable": "Không thể truy cập máy chủ đã liên kết",
@@ -1032,14 +1032,14 @@
     "sessionExpiredLogin": "Phiên làm việc đã hết hạn. Vui lòng đăng nhập lại."
   },
   "messages": {
-    "registrationDisabled": "Bạn chưa có tài khoản Termix. Hãy yêu cầu quản trị viên bật tùy chọn Tự động tạo tài khoản bên ngoài.",
+    "registrationDisabled": "Bạn chưa có tài khoản Mrfqy Terminal. Hãy yêu cầu quản trị viên bật tùy chọn Tự động tạo tài khoản bên ngoài.",
     "userNotAllowed": "Tài khoản của bạn không được phép đăng ký. Vui lòng liên hệ với quản trị viên.",
     "databaseConnectionFailed": "Máy chủ có thể vẫn đang khởi động hoặc đã dừng. Trang này sẽ tiếp tục thử kết nối và tự động hoạt động trở lại khi máy chủ sẵn sàng.",
-    "embeddedServerPortInUse": "Cổng {{port}} đang được sử dụng bởi một chương trình khác. Điều này thường là do một container Docker Termix hoặc một tiến trình Termix còn sót lại từ phiên trước. Hãy đóng nó đi, sau đó khởi động lại Termix.",
-    "embeddedServerPortInUseUnknownPort": "Một trong các cổng mà Termix cần đang bị một chương trình khác sử dụng. Hãy đóng chương trình đang sử dụng cổng đó, sau đó khởi động lại Termix.",
-    "embeddedServerOldDatabase": "Dữ liệu cục bộ của bạn từ Termix 2.8 hoặc cũ hơn và cần phải được nâng cấp qua phiên bản 2.9 trước. Hãy cài đặt Termix 2.9.1, mở ứng dụng một lần để nó có thể di chuyển dữ liệu của bạn, sau đó cập nhật lên phiên bản này.",
-    "embeddedServerCrashed": "Máy chủ cục bộ đã dừng hoạt động bất ngờ. Hãy khởi động lại Termix. Nếu lỗi này tiếp diễn, các dòng bên dưới và thư mục nhật ký sẽ cho biết nguyên nhân.",
-    "embeddedServerNativeModule": "Một phần của Termix không khớp với phiên bản ứng dụng hiện tại. Điều này xảy ra khi giải nén ứng dụng di động mới lên trên ứng dụng cũ. Hãy cài đặt lại Termix, hoặc giải nén ứng dụng di động vào một thư mục trống.",
+    "embeddedServerPortInUse": "Cổng {{port}} đang được sử dụng bởi một chương trình khác. Điều này thường là do một container Docker Mrfqy Terminal hoặc một tiến trình Mrfqy Terminal còn sót lại từ phiên trước. Hãy đóng nó đi, sau đó khởi động lại Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "Một trong các cổng mà Mrfqy Terminal cần đang bị một chương trình khác sử dụng. Hãy đóng chương trình đang sử dụng cổng đó, sau đó khởi động lại Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "Dữ liệu cục bộ của bạn từ Mrfqy Terminal 2.8 hoặc cũ hơn và cần phải được nâng cấp qua phiên bản 2.9 trước. Hãy cài đặt Mrfqy Terminal 2.9.1, mở ứng dụng một lần để nó có thể di chuyển dữ liệu của bạn, sau đó cập nhật lên phiên bản này.",
+    "embeddedServerCrashed": "Máy chủ cục bộ đã dừng hoạt động bất ngờ. Hãy khởi động lại Mrfqy Terminal. Nếu lỗi này tiếp diễn, các dòng bên dưới và thư mục nhật ký sẽ cho biết nguyên nhân.",
+    "embeddedServerNativeModule": "Một phần của Mrfqy Terminal không khớp với phiên bản ứng dụng hiện tại. Điều này xảy ra khi giải nén ứng dụng di động mới lên trên ứng dụng cũ. Hãy cài đặt lại Mrfqy Terminal, hoặc giải nén ứng dụng di động vào một thư mục trống.",
     "embeddedServerLastLines": "Các dòng cuối cùng từ máy chủ cục bộ",
     "embeddedServerOpenLogFolder": "Mở thư mục nhật ký",
     "resetCodeSent": "Mã đặt lại đã được gửi đến nhật ký Docker",
@@ -1162,7 +1162,7 @@
         "missing": "Không có plugin nào đã cài đặt cung cấp bố cục này.",
         "disabled": "Plugin cung cấp bố cục này đã bị tắt.",
         "blocked": "Plugin cung cấp bố cục này đang chờ một thành phần cần thiết.",
-        "incompatible": "Plugin cung cấp bố cục này không tương thích với phiên bản Termix này.",
+        "incompatible": "Plugin cung cấp bố cục này không tương thích với phiên bản Mrfqy Terminal này.",
         "failed": "Bố cục không khởi động được.",
         "crashed": "Bố cục bị lỗi hai lần khi vẽ ứng dụng."
       },
@@ -1183,7 +1183,7 @@
       },
       "process:spawn": {
         "title": "Chạy chương trình trên máy này",
-        "consequence": "Chương trình chạy trên chính máy chủ Termix, không phải trên các máy chủ của bạn."
+        "consequence": "Chương trình chạy trên chính máy chủ Mrfqy Terminal, không phải trên các máy chủ của bạn."
       },
       "users:write": {
         "title": "Tạo và thay đổi tài khoản người dùng",
@@ -1207,11 +1207,11 @@
       },
       "system:tls": {
         "title": "Quản lý chứng chỉ",
-        "consequence": "Nó có thể thay thế chứng chỉ mà Termix cung cấp qua HTTPS và phản hồi các kiểm tra tên miền từ cơ quan cấp chứng chỉ."
+        "consequence": "Nó có thể thay thế chứng chỉ mà Mrfqy Terminal cung cấp qua HTTPS và phản hồi các kiểm tra tên miền từ cơ quan cấp chứng chỉ."
       },
       "device:serial": {
         "title": "Truy cập thiết bị nối tiếp và USB",
-        "consequence": "Nó có thể mở cổng nối tiếp vật lý trên máy đang chạy Termix."
+        "consequence": "Nó có thể mở cổng nối tiếp vật lý trên máy đang chạy Mrfqy Terminal."
       },
       "hosts:export": {
         "title": "Xuất máy chủ kèm theo thông tin bảo mật",
@@ -1235,11 +1235,11 @@
       },
       "network:sockets": {
         "title": "Tạo kết nối mạng riêng",
-        "consequence": "Có thể lắng nghe trên các cổng và kết nối trực tiếp đến bất kỳ địa chỉ nào, mà không cần Termix kiểm tra từng kết nối."
+        "consequence": "Có thể lắng nghe trên các cổng và kết nối trực tiếp đến bất kỳ địa chỉ nào, mà không cần Mrfqy Terminal kiểm tra từng kết nối."
       },
       "network:serve": {
         "title": "Chấp nhận kết nối",
-        "consequence": "Nó mở một cổng trên máy chủ Termix."
+        "consequence": "Nó mở một cổng trên máy chủ Mrfqy Terminal."
       },
       "network:broadcast": {
         "title": "Gửi tin nhắn phát sóng mạng",
@@ -1299,11 +1299,11 @@
       },
       "desktop:window": {
         "title": "Mở cửa sổ máy tính để bàn",
-        "consequence": "Chỉ trong ứng dụng máy tính để bàn Termix."
+        "consequence": "Chỉ trong ứng dụng máy tính để bàn Mrfqy Terminal."
       },
       "desktop:local": {
         "title": "Sử dụng máy tính này",
-        "consequence": "Có thể đọc và thay đổi tệp, chạy shell và mở cổng cục bộ trên máy tính này. Chỉ khả dụng trong ứng dụng Termix dành cho máy tính để bàn."
+        "consequence": "Có thể đọc và thay đổi tệp, chạy shell và mở cổng cục bộ trên máy tính này. Chỉ khả dụng trong ứng dụng Mrfqy Terminal dành cho máy tính để bàn."
       },
       "users:impersonate": {
         "title": "Hoạt động thay mặt người dùng khác",
@@ -1331,14 +1331,14 @@
       },
       "secrets:own": {
         "title": "Lưu trữ bí mật riêng",
-        "consequence": "Được Termix mã hóa. Plugin không bao giờ nắm giữ khóa."
+        "consequence": "Được Mrfqy Terminal mã hóa. Plugin không bao giờ nắm giữ khóa."
       },
       "config:secrets": {
         "title": "Đọc các bí mật do máy chủ lưu trữ",
-        "consequence": "Các biến môi trường và tệp trên máy chủ, ngoại trừ các khóa riêng của Termix."
+        "consequence": "Các biến môi trường và tệp trên máy chủ, ngoại trừ các khóa riêng của Mrfqy Terminal."
       },
       "settings:read-core": {
-        "title": "Đọc cài đặt Termix",
+        "title": "Đọc cài đặt Mrfqy Terminal",
         "consequence": "Cài đặt máy chủ, không phải máy chủ hoặc thông tin đăng nhập của bạn."
       },
       "plugins:read": {
@@ -1440,7 +1440,7 @@
         "minor": "Nó cũng thêm các màn hình riêng và lưu trữ dữ liệu riêng, được tách biệt khỏi các plugin khác.",
         "none": "Nó không yêu cầu quyền truy cập đặc biệt nào.",
         "uploadTitle": "Cài đặt {{name}} từ tệp",
-        "uploadWarning": "Tệp này chưa được kiểm tra hoặc ký bởi sổ đăng ký Termix. Chỉ cài đặt nếu bạn tự xây dựng nó hoặc tin tưởng người đã tạo."
+        "uploadWarning": "Tệp này chưa được kiểm tra hoặc ký bởi sổ đăng ký Mrfqy Terminal. Chỉ cài đặt nếu bạn tự xây dựng nó hoặc tin tưởng người đã tạo."
       },
       "confirm": {
         "uninstallTitle": "Gỡ cài đặt {{name}}?",
@@ -1517,20 +1517,20 @@
       "pinHint": "Giữ lại {{version}} và bỏ qua mọi bản cập nhật cho đến khi bạn tắt tính năng này.",
       "pinnedTo": "Đã ghim vào {{version}}",
       "legacy": {
-        "notice_other": "{{count}} plugin được tạo cho phiên bản Termix cũ và sẽ tắt cho đến khi được cập nhật: {{names}}.",
-        "why": "Chúng được tạo cho Plugin API 1, chạy bên trong máy chủ. Termix hiện chạy mỗi plugin trong tiến trình riêng, vì vậy mỗi plugin cần phiên bản tương thích với Plugin API 2. Cập nhật các plugin chính thức tại đây và yêu cầu tác giả của plugin cộng đồng cung cấp phiên bản mới.",
+        "notice_other": "{{count}} plugin được tạo cho phiên bản Mrfqy Terminal cũ và sẽ tắt cho đến khi được cập nhật: {{names}}.",
+        "why": "Chúng được tạo cho Plugin API 1, chạy bên trong máy chủ. Mrfqy Terminal hiện chạy mỗi plugin trong tiến trình riêng, vì vậy mỗi plugin cần phiên bản tương thích với Plugin API 2. Cập nhật các plugin chính thức tại đây và yêu cầu tác giả của plugin cộng đồng cung cấp phiên bản mới.",
         "guide": "Cách di chuyển plugin sang API 2",
         "update_other": "Cập nhật tất cả {{count}} ngay"
       },
       "provenance": {
         "verified": "Đã kiểm tra bản dựng",
-        "verifiedHint": "Nguồn gốc bản dựng đã được ký bởi quy trình phát hành của registry Termix và khớp với tệp này. Mở bản dựng.",
+        "verifiedHint": "Nguồn gốc bản dựng đã được ký bởi quy trình phát hành của registry Mrfqy Terminal và khớp với tệp này. Mở bản dựng.",
         "unchecked": "Chưa kiểm tra bản dựng",
         "uncheckedHint": "Không thể kiểm tra nguồn gốc bản dựng khi tải xuống. Chữ ký registry đã được kiểm tra."
       },
       "updateCheck": {
-        "notice_other": "Termix {{version}} đã ra mắt. {{count}} plugin sẽ tắt trên phiên bản này cho đến khi bạn cập nhật: {{names}}.",
-        "needs": "{{name}} (cần Termix {{range}})"
+        "notice_other": "Mrfqy Terminal {{version}} đã ra mắt. {{count}} plugin sẽ tắt trên phiên bản này cho đến khi bạn cập nhật: {{names}}.",
+        "needs": "{{name}} (cần Mrfqy Terminal {{range}})"
       },
       "version": "Phiên bản",
       "versionPickHint": "Cài đặt một bản phát hành cũ thay vì bản mới nhất. Nó sẽ giữ nguyên phiên bản đó cho đến khi bạn bỏ ghim.",
@@ -1554,10 +1554,10 @@
         "security": "Bảo mật"
       },
       "installedBadge": "Đã cài đặt",
-      "incompatible": "Cần phiên bản Termix mới hơn",
+      "incompatible": "Cần phiên bản Mrfqy Terminal mới hơn",
       "features": "Tính năng",
       "whatItCanDo": "Những gì nó có thể làm",
-      "addsToTermix": "Thêm vào Termix",
+      "addsToTermix": "Thêm vào Mrfqy Terminal",
       "addsToTermixHint": "Gỡ cài đặt và tất cả những mục này sẽ biến mất.",
       "noServerAccess": "Không truy cập vào máy chủ của bạn",
       "searchInstalled": "Tìm kiếm đã cài đặt",
@@ -1575,12 +1575,12 @@
         "hostYourOwn": "Tự lưu trữ registry",
         "add": "Thêm registry",
         "addTitle": "Thêm một registry",
-        "addHint": "Dán liên kết đến file index.json của registry. Termix sẽ đọc file này và hiển thị khóa dùng để ký cho các plugin. Chỉ thêm registry từ những người bạn tin tưởng.",
+        "addHint": "Dán liên kết đến file index.json của registry. Mrfqy Terminal sẽ đọc file này và hiển thị khóa dùng để ký cho các plugin. Chỉ thêm registry từ những người bạn tin tưởng.",
         "urlLabel": "URL chỉ mục",
         "check": "Kiểm tra",
         "addConfirm": "Tin tưởng và thêm",
         "added": "Đã thêm {{name}}",
-        "customWarning": "Các plugin từ registry này không được đội ngũ Termix xem xét. Chỉ chủ sở hữu registry quyết định nội dung của nó. Mọi lượt tải xuống đều phải được ký bằng khóa ở trên.",
+        "customWarning": "Các plugin từ registry này không được đội ngũ Mrfqy Terminal xem xét. Chỉ chủ sở hữu registry quyết định nội dung của nó. Mọi lượt tải xuống đều phải được ký bằng khóa ở trên.",
         "keyFingerprint": "Khóa {{keyId}}",
         "pluginCount_other": "{{count}} plugin",
         "officialName": "Chính thức",
@@ -1588,12 +1588,12 @@
         "alwaysOn": "Luôn bật",
         "communityHint": "Các plugin do người khác tạo. Mỗi phiên bản đều được kiểm tra bởi con người và các quy trình tự động trước khi được liệt kê.",
         "communityConfirmTitle": "Bật plugin cộng đồng?",
-        "communityConfirmBody": "Plugin cộng đồng do người khác tạo, không phải đội ngũ Termix. Mỗi phiên bản đều được kiểm tra bởi con người và các quy trình tự động trước khi được liệt kê, nhưng vẫn có thể có sai sót lọt qua. Chỉ cài đặt các plugin bạn tin tưởng và kiểm tra những gì mỗi plugin yêu cầu.",
+        "communityConfirmBody": "Plugin cộng đồng do người khác tạo, không phải đội ngũ Mrfqy Terminal. Mỗi phiên bản đều được kiểm tra bởi con người và các quy trình tự động trước khi được liệt kê, nhưng vẫn có thể có sai sót lọt qua. Chỉ cài đặt các plugin bạn tin tưởng và kiểm tra những gì mỗi plugin yêu cầu.",
         "communityConfirm": "Bật",
         "communityBadge": "Cộng đồng",
         "communityBadgeHint": "Từ registry cộng đồng. Do người khác tạo và đã được xem xét trước khi liệt kê.",
         "customBadge": "Tùy chỉnh",
-        "customBadgeHint": "Từ {{name}}, một registry do quản trị viên thêm. Không được đội ngũ Termix xem xét.",
+        "customBadgeHint": "Từ {{name}}, một registry do quản trị viên thêm. Không được đội ngũ Mrfqy Terminal xem xét.",
         "remove": "Xóa",
         "removeTitle": "Xóa {{name}}?",
         "removeBody": "Các plugin của nó sẽ không còn hiển thị trong mục Khám phá. Bạn có thể thêm lại sau.",
@@ -1606,9 +1606,9 @@
         "allRegistries": "Tất cả registry",
         "browseHint": "Bật plugin cộng đồng hoặc thêm registry của riêng bạn trong tab Registries.",
         "looksName": "Bố cục và chủ đề từ cộng đồng",
-        "looksHint": "Cho phép các bố cục và chủ đề không phải của Termix chạy ngoài môi trường cách ly, giống như các bản chính thức. Bố cục vẽ toàn bộ ứng dụng, nên nó có thể xem và thực hiện mọi thứ bạn có thể. Chỉ cài đặt những thứ bạn tin tưởng. Tải lại trang sau khi thay đổi cài đặt này.",
+        "looksHint": "Cho phép các bố cục và chủ đề không phải của Mrfqy Terminal chạy ngoài môi trường cách ly, giống như các bản chính thức. Bố cục vẽ toàn bộ ứng dụng, nên nó có thể xem và thực hiện mọi thứ bạn có thể. Chỉ cài đặt những thứ bạn tin tưởng. Tải lại trang sau khi thay đổi cài đặt này.",
         "looksConfirmTitle": "Cho phép bố cục từ cộng đồng chạy ngoài môi trường cách ly?",
-        "looksConfirmBody": "Bố cục hoặc chủ đề từ cộng đồng sẽ chạy trên trang với quyền truy cập đầy đủ vào Termix dưới danh nghĩa người dùng đang đăng nhập. Điều này có thể gây rủi ro. Chỉ bật tính năng này nếu bạn tin tưởng các bố cục và chủ đề mình cài đặt.",
+        "looksConfirmBody": "Bố cục hoặc chủ đề từ cộng đồng sẽ chạy trên trang với quyền truy cập đầy đủ vào Mrfqy Terminal dưới danh nghĩa người dùng đang đăng nhập. Điều này có thể gây rủi ro. Chỉ bật tính năng này nếu bạn tin tưởng các bố cục và chủ đề mình cài đặt.",
         "looksConfirm": "Bật",
         "looksSaved": "Đã lưu. Tải lại trang để áp dụng."
       },
@@ -1630,7 +1630,7 @@
         "downloadsHint": "Số lần một phiên bản phát hành được tải xuống. Đây không phải là số lần cài đặt."
       },
       "unverified": "Chưa xác minh",
-      "unverifiedHint": "Được cài đặt từ tệp. Termix chưa kiểm tra hoặc ký xác thực.",
+      "unverifiedHint": "Được cài đặt từ tệp. Mrfqy Terminal chưa kiểm tra hoặc ký xác thực.",
       "reportIssue": "Báo cáo sự cố",
       "reportTo": "Báo cáo cho {{author}}",
       "requestFeature": "Yêu cầu tính năng",
@@ -1684,17 +1684,17 @@
         "perPage": "{{count}} mỗi trang",
         "perPageLabel": "Plugin mỗi trang"
       },
-      "showUnsupportedHint": "Những plugin này được liệt kê nhưng chưa có bản phát hành nào chạy trên phiên bản này. Hãy cập nhật Termix để cài đặt chúng.",
-      "unsupported": "Yêu cầu phiên bản Termix mới hơn",
-      "unsupportedHint": "Không có bản phát hành nào của plugin này chạy trên phiên bản Termix hiện tại. Hãy cập nhật Termix để cài đặt nó.",
-      "needsTermix": "Yêu cầu Termix {{range}}",
+      "showUnsupportedHint": "Những plugin này được liệt kê nhưng chưa có bản phát hành nào chạy trên phiên bản này. Hãy cập nhật Mrfqy Terminal để cài đặt chúng.",
+      "unsupported": "Yêu cầu phiên bản Mrfqy Terminal mới hơn",
+      "unsupportedHint": "Không có bản phát hành nào của plugin này chạy trên phiên bản Mrfqy Terminal hiện tại. Hãy cập nhật Mrfqy Terminal để cài đặt nó.",
+      "needsTermix": "Yêu cầu Mrfqy Terminal {{range}}",
       "showUnsupported": "Hiển thị không hỗ trợ ({{count}})",
       "showMore": "Hiển thị thêm {{count}} (còn {{total}})",
       "memory": {
         "summary": "Bộ nhớ: {{total}} trên {{limit}} | plugin {{plugins}} | {{running}} đang chạy",
         "summaryContainer": "Bộ nhớ: {{total}} trong {{limit}} | RSS plugin {{plugins}}, bộ nhớ chia sẻ được tính cho từng plugin | {{running}} đang chạy",
         "lowTitle": "Máy chủ này đang thiếu bộ nhớ",
-        "lowBody": "Termix và các plugin sử dụng {{total}} trên {{limit}}. Hãy cấp thêm bộ nhớ cho máy chủ hoặc tắt các plugin không sử dụng.",
+        "lowBody": "Mrfqy Terminal và các plugin sử dụng {{total}} trên {{limit}}. Hãy cấp thêm bộ nhớ cho máy chủ hoặc tắt các plugin không sử dụng.",
         "idle": "Chờ rảnh",
         "idleHint": "Không chạy hiện tại. Sẽ khởi động khi có yêu cầu.",
         "keptOn": "Luôn chạy: {{reason}}",
@@ -1704,10 +1704,10 @@
     "firstLoad": {
       "title": "Đang chuẩn bị plugin",
       "progress": "{{done}} trên {{total}}",
-      "hint": "Các plugin đang khởi động lần đầu. Sau đó, Termix sẽ mở ngay lập tức.",
+      "hint": "Các plugin đang khởi động lần đầu. Sau đó, Mrfqy Terminal sẽ mở ngay lập tức.",
       "skip": "Tiếp tục"
     },
-    "framesBlocked": "Plugin không thể tải tệp của chúng. Một proxy đăng nhập đặt trước Termix có thể đang chặn chúng.",
+    "framesBlocked": "Plugin không thể tải tệp của chúng. Một proxy đăng nhập đặt trước Mrfqy Terminal có thể đang chặn chúng.",
     "framesBlockedHelp": "Cách khắc phục",
     "framesFailed_other": "{{count}} plugin không thể tải, nên các phần của chúng bị ẩn: {{names}}",
     "framesFailedReload": "Tải lại"
@@ -1811,7 +1811,7 @@
     "troubleSigningIn": "Gặp khó khăn khi đăng nhập? Tạo báo cáo chẩn đoán",
     "reportTab": "Báo cáo",
     "logsTab": "Nhật ký máy chủ",
-    "intro": "Hành động này tạo một tệp chứa những gì Termix cần để tìm ra vấn đề: lỗi, nhật ký, trạng thái plugin và cách các yêu cầu đến máy chủ. Tải xuống tệp này và đính kèm vào một vấn đề trên GitHub hoặc gửi qua Discord.",
+    "intro": "Hành động này tạo một tệp chứa những gì Mrfqy Terminal cần để tìm ra vấn đề: lỗi, nhật ký, trạng thái plugin và cách các yêu cầu đến máy chủ. Tải xuống tệp này và đính kèm vào một vấn đề trên GitHub hoặc gửi qua Discord.",
     "notAdmin": "Nhật ký máy chủ và chi tiết máy chủ cần quyền quản trị viên. Hãy yêu cầu quản trị viên của bạn cũng tạo báo cáo nếu vấn đề nằm ở máy chủ.",
     "signedOut": "Bạn chưa đăng nhập, nên chỉ phần trình duyệt được bao gồm.",
     "whatHappened": "Điều gì đã xảy ra",
@@ -1869,8 +1869,8 @@
       "plugins": "Phiên bản và trạng thái trên máy chủ cũng như trong trình duyệt",
       "sections": "Chi tiết bổ sung do các plugin đang chạy thêm vào",
       "logs": "Nhật ký máy chủ từ khi khởi động và các dòng gần đây",
-      "request": "Tên tiêu đề cho thấy có proxy đứng trước Termix",
-      "probes": "Các bài kiểm tra xác nhận Termix và các tệp plugin được tải thành công",
+      "request": "Tên tiêu đề cho thấy có proxy đứng trước Mrfqy Terminal",
+      "probes": "Các bài kiểm tra xác nhận Mrfqy Terminal và các tệp plugin được tải thành công",
       "errors": "Lỗi không được bắt và các yêu cầu tải bị chặn",
       "console": "Các dòng console gần đây từ trang và các plugin",
       "network": "Các yêu cầu gần đây và trạng thái của chúng",

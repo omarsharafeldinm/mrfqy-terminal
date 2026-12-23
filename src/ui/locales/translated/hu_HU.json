@@ -189,7 +189,7 @@
   },
   "onboarding": {
     "stepCounter": "{{current}}. lépés a {{total}}-ból",
-    "stageLabel": "Termix beállítása",
+    "stageLabel": "Mrfqy Terminal beállítása",
     "setupHeading": "Munkaterület beállítása",
     "partialHeading": "Egyes új dolgok beállítása",
     "signOut": "Kijelentkezés",
@@ -210,7 +210,7 @@
     "pluginsChoice_enabled": "Bekapcsolva",
     "pluginsChoice_disabled": "Kikapcsolva",
     "pluginsChoice_remove": "Eltávolítás",
-    "pluginsConsentTitle": "Segítsen a Termix fejlesztésében",
+    "pluginsConsentTitle": "Segítsen a Mrfqy Terminal fejlesztésében",
     "pluginsConsentNote": "Ezt bármikor kikapcsolhatja a Bővítmények fülön.",
     "pluginsApplying": "Választásai alkalmazása",
     "pluginsSomeFailed": "Néhány bővítmény nem módosítható. Ezeket később javíthatja a Bővítmények fülön. Nyomja meg a Tovább gombot a folytatáshoz.",
@@ -232,8 +232,8 @@
     "layoutChangeLaterAdmin": "Az elrendezést bármikor megváltoztathatod a Beállítások > Megjelenés menüpont alatt. További elrendezések később telepíthetők a Bővítmények lapon."
   },
   "desktopTray": {
-    "noticeTitle": "A Termix továbbra is fut",
-    "noticeBody": "Az ablak bezárása után a Termix a tálcán fut tovább. A kilépéshez nyissa meg a tálcán lévő ikon menüjét, és válassza a Kilépés lehetőséget. Ezt a beállításokban letilthatja."
+    "noticeTitle": "A Mrfqy Terminal továbbra is fut",
+    "noticeBody": "Az ablak bezárása után a Mrfqy Terminal a tálcán fut tovább. A kilépéshez nyissa meg a tálcán lévő ikon menüjét, és válassza a Kilépés lehetőséget. Ezt a beállításokban letilthatja."
   },
   "desktopUpdates": {
     "modeAutomatic": "Automatikus",
@@ -244,15 +244,15 @@
     "neverBody": "Ne ellenőrizze a frissítéseket. Kézzel is ellenőrizheti a Beállításokban.",
     "onboardingTitle": "Alkalmazásfrissítések",
     "onboardingBody": "Az asztali alkalmazás mostantól képes önmagát frissíteni. Válassza ki, hogyan szeretné, hogy az új verziók érkezzenek. Ezt később módosíthatja a Beállítások > Frissítések menüpontban.",
-    "onboardingManual": "Az alkalmazás ezt a példányát úgy telepítették, hogy nem tud önmagát frissíteni, így a Termix értesítést küld, ha új verzió jelenik meg, és letöltési linket is mellékel.",
+    "onboardingManual": "Az alkalmazás ezt a példányát úgy telepítették, hogy nem tud önmagát frissíteni, így a Mrfqy Terminal értesítést küld, ha új verzió jelenik meg, és letöltési linket is mellékel.",
     "download": "Letöltés",
     "restart": "Újraindítás most",
     "later": "Később",
-    "available": "A Termix {{version}} verziója elérhető",
+    "available": "A Mrfqy Terminal {{version}} verziója elérhető",
     "manualHint": "Töltse le a kiadási oldalról, és telepítse a jelenlegi helyére.",
-    "ready": "A Termix {{version}} verziója készen áll a telepítésre",
+    "ready": "A Mrfqy Terminal {{version}} verziója készen áll a telepítésre",
     "readyHint": "A következő újraindításkor települ.",
-    "downloading": "Termix {{version}} letöltése",
+    "downloading": "Mrfqy Terminal {{version}} letöltése",
     "downloadProgress": "Letöltési folyamat",
     "downloadedOf": "{{done}} / {{total}}",
     "speed": "{{speed}}/s",
@@ -411,7 +411,7 @@
     "sshPort": "SSH port",
     "authMethod": "Hitelesítési módszer",
     "authenticationMethod": "Hitelesítési módszer",
-    "authenticationMethodDesc": "Válassza ki azt az egy módszert, amelyet a Termix használ ehhez az SSH kapcsolathoz. Egyéb módszerek nem próbálkoznak automatikusan.",
+    "authenticationMethodDesc": "Válassza ki azt az egy módszert, amelyet a Mrfqy Terminal használ ehhez az SSH kapcsolathoz. Egyéb módszerek nem próbálkoznak automatikusan.",
     "storedCredential": "Mentett hitelesítő adat",
     "selectACredential": "Válasszon egy hitelesítő adatot...",
     "keyTypeLabel": "Kulcs típusa",
@@ -427,7 +427,7 @@
     "replaceKey": "Kulcs cseréje",
     "docsLink": "Dokumentáció megtekintése",
     "agentLabel": "SSH Agent",
-    "agentDesc": "Hitelesítés egy a Termix szerveren futó SSH agent segítségével (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Az agentnek futnia kell azon a gépen, ahol a Termix hosztolva van.",
+    "agentDesc": "Hitelesítés egy a Mrfqy Terminal szerveren futó SSH agent segítségével (Bitwarden, 1Password, gpg-agent, KeeAgent, ssh-agent). Az agentnek futnia kell azon a gépen, ahol a Mrfqy Terminal hosztolva van.",
     "agentAuthenticationDesc": "Használjon kulcsokat egy SSH agentből a kapcsolat hitelesítéséhez. Hagyja üresen a socket elérési útját az SSH_AUTH_SOCK használatához.",
     "agentSocketPathLabel": "Agent socket elérési útja",
     "agentSocketPathPlaceholder": "Hagyja üresen az SSH_AUTH_SOCK használatához",
@@ -830,8 +830,8 @@
     "arrangeUnlockedSwitchedToManual": "Kézi rendezésre váltott, hogy a sorrend megmaradjon",
     "dragToRearrange": "Húzd a rendezéshez",
     "arrangeUnlocked": "Húzásos rendezés feloldása",
-    "webUiBindHostUnreachable": "A böngésződ nem éri el a 127.0.0.1 címet a Termix futtatásáért felelős gépen, ezért ez a végpont nem töltődik be. Használj egy olyan címet, amelyet a gép fogad, például 0.0.0.0.",
-    "webUiBindHostSharesSessionCookie": "Ebből a böngészőből az átirányítás ugyanazon a hosztnéven lenne elérhető, mint ahol a Termix fut, így az alagúton átvezetett szolgáltatás megkapná a Termix munkamenetedet. A cookie-k figyelmen kívül hagyják a portot. Ez a végpont nem nyílik meg itt; a Termix asztali alkalmazásból működik, vagy ha a Termix localhoston van megnyitva.",
+    "webUiBindHostUnreachable": "A böngésződ nem éri el a 127.0.0.1 címet a Mrfqy Terminal futtatásáért felelős gépen, ezért ez a végpont nem töltődik be. Használj egy olyan címet, amelyet a gép fogad, például 0.0.0.0.",
+    "webUiBindHostSharesSessionCookie": "Ebből a böngészőből az átirányítás ugyanazon a hosztnéven lenne elérhető, mint ahol a Mrfqy Terminal fut, így az alagúton átvezetett szolgáltatás megkapná a Mrfqy Terminal munkamenetedet. A cookie-k figyelmen kívül hagyják a portot. Ez a végpont nem nyílik meg itt; a Mrfqy Terminal asztali alkalmazásból működik, vagy ha a Mrfqy Terminal localhoston van megnyitva.",
     "webUiErrorLabelRequired": "A(z) {{row}} végpontnak szüksége van egy címkére.",
     "webUiErrorLabelDuplicate": "Minden végpontnak egyedi névvel kell rendelkeznie.",
     "webUiErrorPortRange": "A(z) {{row}} végpontnak szüksége van egy 1 és 65535 közötti portra.",
@@ -857,7 +857,7 @@
     "speedSearchList": "Hosztlista. Írj be valamit, vagy nyomj /-t a kereséshez.",
     "openFromLink": {
       "title": "Megnyitja a(z) {{name}}?",
-      "description": "Egy hivatkozás arra kérte a Termixet, hogy csatlakozzon ehhez a gazdagéphez.",
+      "description": "Egy hivatkozás arra kérte a Mrfqy Terminal, hogy csatlakozzon ehhez a gazdagéphez.",
       "confirm": "Csatlakozás"
     }
   },
@@ -1000,8 +1000,8 @@
     "retrySecondFactorUI": "Ellenőrzési módszerek újratöltése",
     "localDesktopSignedOut": "Helyi asztali munkamenet lezárva",
     "localDesktopUnavailable": "Helyi asztali munkamenet nem elérhető",
-    "localDesktopSignedOutDesc": "Kijelentkezett a helyi asztali munkamenetből. Folytassa helyi módban, hogy újra használhassa az eszköz beépített Termix szerverét.",
-    "localDesktopUnavailableDesc": "A Termix nem tudott elindítani egy helyi asztali munkamenetet. Próbálja meg újra, ahelyett, hogy új fiókot regisztrálna.",
+    "localDesktopSignedOutDesc": "Kijelentkezett a helyi asztali munkamenetből. Folytassa helyi módban, hogy újra használhassa az eszköz beépített Mrfqy Terminal szerverét.",
+    "localDesktopUnavailableDesc": "A Mrfqy Terminal nem tudott elindítani egy helyi asztali munkamenetet. Próbálja meg újra, ahelyett, hogy új fiókot regisztrálna.",
     "continueLocalDesktop": "Folytatás helyi asztallal",
     "retryLocalDesktop": "Helyi asztali munkamenet újrapróbálása"
   },
@@ -1020,8 +1020,8 @@
     "acceptNewKey": "Új kulcs elfogadása és folytatás"
   },
   "errors": {
-    "databaseConnection": "A Termix szerver nem válaszol",
-    "embeddedServerFailed": "A Termix helyi szervert nem sikerült elindítani",
+    "databaseConnection": "A Mrfqy Terminal szerver nem válaszol",
+    "embeddedServerFailed": "A Mrfqy Terminal helyi szervert nem sikerült elindítani",
     "unknownError": "Ismeretlen hiba",
     "syncedHostMissing": "A szinkronizált gazdagép nem létezik a csatolt szerveren",
     "linkedServerUnreachable": "A csatolt szerver nem érhető el",
@@ -1045,14 +1045,14 @@
     "sessionExpiredLogin": "A munkamenet lejárt. Kérjük, jelentkezzen be újra."
   },
   "messages": {
-    "registrationDisabled": "Még nincs Termix-fiókja. Kérjen meg egy rendszergazdát, hogy engedélyezze a külső fiókok automatikus létrehozását.",
+    "registrationDisabled": "Még nincs Mrfqy Terminal-fiókja. Kérjen meg egy rendszergazdát, hogy engedélyezze a külső fiókok automatikus létrehozását.",
     "userNotAllowed": "A fiókja nem jogosult a regisztrációra. Kérjük, lépjen kapcsolatba egy rendszergazdával.",
     "databaseConnectionFailed": "Lehet, hogy még indul, vagy leállt. Ez az oldal folyamatosan próbálkozik, és automatikusan folytatja a munkát, amikor a szerver újra elérhető.",
-    "embeddedServerPortInUse": "A {{port}} portot már egy másik program használja. Ez általában egy Termix Docker-konténer vagy egy előző munkamenetből maradt Termix-folyamat. Zárja be, majd indítsa újra a Termixet.",
-    "embeddedServerPortInUseUnknownPort": "A Termix által szükséges portok egyikét már egy másik program használja. Zárja be azt, ami használja, majd indítsa újra a Termixet.",
-    "embeddedServerOldDatabase": "A helyi adatai a Termix 2.8 vagy régebbi verzióból származnak, és először át kell futniuk a 2.9-es verzió migrációján. Telepítse a Termix 2.9.1 verzióját, nyissa meg egyszer, hogy az adatok átkerüljenek, majd frissítsen újra erre a verzióra.",
-    "embeddedServerCrashed": "A helyi szerver váratlanul leállt. Indítsd újra a Termixet. Ha ez folyamatosan előfordul, az alábbi sorok és a napló mappa megmutatják az okát.",
-    "embeddedServerNativeModule": "A Termix egy része nem egyezik meg az alkalmazás jelenlegi verziójával. Ez akkor fordul elő, ha egy új hordozható alkalmazást egy réginél felülkicsomagolsz. Telepítsd újra a Termixet, vagy csomagold ki a hordozható alkalmazást egy üres mappába.",
+    "embeddedServerPortInUse": "A {{port}} portot már egy másik program használja. Ez általában egy Mrfqy Terminal Docker-konténer vagy egy előző munkamenetből maradt Mrfqy Terminal-folyamat. Zárja be, majd indítsa újra a Mrfqy Terminal.",
+    "embeddedServerPortInUseUnknownPort": "A Mrfqy Terminal által szükséges portok egyikét már egy másik program használja. Zárja be azt, ami használja, majd indítsa újra a Mrfqy Terminal.",
+    "embeddedServerOldDatabase": "A helyi adatai a Mrfqy Terminal 2.8 vagy régebbi verzióból származnak, és először át kell futniuk a 2.9-es verzió migrációján. Telepítse a Mrfqy Terminal 2.9.1 verzióját, nyissa meg egyszer, hogy az adatok átkerüljenek, majd frissítsen újra erre a verzióra.",
+    "embeddedServerCrashed": "A helyi szerver váratlanul leállt. Indítsd újra a Mrfqy Terminal. Ha ez folyamatosan előfordul, az alábbi sorok és a napló mappa megmutatják az okát.",
+    "embeddedServerNativeModule": "A Mrfqy Terminal egy része nem egyezik meg az alkalmazás jelenlegi verziójával. Ez akkor fordul elő, ha egy új hordozható alkalmazást egy réginél felülkicsomagolsz. Telepítsd újra a Mrfqy Terminal, vagy csomagold ki a hordozható alkalmazást egy üres mappába.",
     "embeddedServerLastLines": "A helyi szerver utolsó sorai",
     "embeddedServerOpenLogFolder": "Napló mappa megnyitása",
     "resetCodeSent": "A visszaállítási kód elküldve a Docker naplókba",
@@ -1179,7 +1179,7 @@
         "missing": "Nincs telepített bővítmény, amely ezt az elrendezést biztosítaná.",
         "disabled": "A bővítmény, amely ezt az elrendezést biztosítja, kikapcsolva van.",
         "blocked": "A bővítmény, amely ezt az elrendezést biztosítja, valami szükséges dologra vár.",
-        "incompatible": "A bővítmény, amely ezt az elrendezést biztosítja, nem működik ezzel a Termix-verzióval.",
+        "incompatible": "A bővítmény, amely ezt az elrendezést biztosítja, nem működik ezzel a Mrfqy Terminal-verzióval.",
         "failed": "Az elrendezés indítása sikertelen volt.",
         "crashed": "Az elrendezés kétszer összeomlott az alkalmazás rajzolása közben."
       },
@@ -1200,7 +1200,7 @@
       },
       "process:spawn": {
         "title": "Programok futtatása ezen a gépen",
-        "consequence": "A programok a Termix szerveren futnak, nem a hosztjaidon."
+        "consequence": "A programok a Mrfqy Terminal szerveren futnak, nem a hosztjaidon."
       },
       "users:write": {
         "title": "Felhasználói fiókok létrehozása és módosítása",
@@ -1224,11 +1224,11 @@
       },
       "system:tls": {
         "title": "Tanúsítványok kezelése",
-        "consequence": "Cserélheti a Termix által HTTPS-en keresztül szolgáltatott tanúsítványt, és válaszolhat a tanúsítványkiadók domain ellenőrzéseire."
+        "consequence": "Cserélheti a Mrfqy Terminal által HTTPS-en keresztül szolgáltatott tanúsítványt, és válaszolhat a tanúsítványkiadók domain ellenőrzéseire."
       },
       "device:serial": {
         "title": "Soros és USB eszközök hozzáférése",
-        "consequence": "Megnyithat egy fizikai soros portot azon a gépen, amelyen a Termix fut."
+        "consequence": "Megnyithat egy fizikai soros portot azon a gépen, amelyen a Mrfqy Terminal fut."
       },
       "hosts:export": {
         "title": "Hosztok exportálása titkaikkal együtt",
@@ -1252,11 +1252,11 @@
       },
       "network:sockets": {
         "title": "Saját hálózati kapcsolatok megnyitása",
-        "consequence": "Portokon hallgathat, és közvetlenül bármilyen címhez csatlakozhat, anélkül, hogy a Termix ellenőrizné minden kapcsolatot."
+        "consequence": "Portokon hallgathat, és közvetlenül bármilyen címhez csatlakozhat, anélkül, hogy a Mrfqy Terminal ellenőrizné minden kapcsolatot."
       },
       "network:serve": {
         "title": "Csatlakozások fogadása",
-        "consequence": "Megnyit egy portot a Termix szerveren."
+        "consequence": "Megnyit egy portot a Mrfqy Terminal szerveren."
       },
       "network:broadcast": {
         "title": "Hálózati közvetítések küldése",
@@ -1316,11 +1316,11 @@
       },
       "desktop:window": {
         "title": "Asztali ablakok megnyitása",
-        "consequence": "Csak a Termix asztali alkalmazásban."
+        "consequence": "Csak a Mrfqy Terminal asztali alkalmazásban."
       },
       "desktop:local": {
         "title": "Ezen számítógép használata",
-        "consequence": "Fájlokat olvashat és módosíthat, shellt futtathat és helyi portokat nyithat meg ezen a számítógépen. Csak a Termix asztali alkalmazásban."
+        "consequence": "Fájlokat olvashat és módosíthat, shellt futtathat és helyi portokat nyithat meg ezen a számítógépen. Csak a Mrfqy Terminal asztali alkalmazásban."
       },
       "users:impersonate": {
         "title": "Más felhasználók nevének használata",
@@ -1348,14 +1348,14 @@
       },
       "secrets:own": {
         "title": "Saját titkok tárolása",
-        "consequence": "A Termix titkosítja. A bővítmény sosem tárolja a kulcsot."
+        "consequence": "A Mrfqy Terminal titkosítja. A bővítmény sosem tárolja a kulcsot."
       },
       "config:secrets": {
         "title": "A szerver által tárolt titkok olvasása",
-        "consequence": "Környezeti változók és fájlok a szerveren, kivéve a Termix saját kulcsait."
+        "consequence": "Környezeti változók és fájlok a szerveren, kivéve a Mrfqy Terminal saját kulcsait."
       },
       "settings:read-core": {
-        "title": "Termix-beállítások olvasása",
+        "title": "Mrfqy Terminal-beállítások olvasása",
         "consequence": "Szerverbeállítások, nem a gazdagépeid vagy hitelesítő adataid."
       },
       "plugins:read": {
@@ -1468,7 +1468,7 @@
         "minor": "Saját képernyőket is hozzáad, és saját adatokat tárol, amelyek elkülönülnek a többi bővítményétől.",
         "none": "Nem kér különleges hozzáférést.",
         "uploadTitle": "{{name}} telepítése fájlból",
-        "uploadWarning": "Ezt a fájlt a Termix nyilvántartás nem ellenőrizte vagy aláírta. Csak akkor telepítse, ha maga készítette, vagy megbízik abban, aki készítette."
+        "uploadWarning": "Ezt a fájlt a Mrfqy Terminal nyilvántartás nem ellenőrizte vagy aláírta. Csak akkor telepítse, ha maga készítette, vagy megbízik abban, aki készítette."
       },
       "confirm": {
         "uninstallTitle": "Törli a(z) {{name}} bővítményt?",
@@ -1551,23 +1551,23 @@
       "pinHint": "A {{version}} verziót tartja meg, és kihagyja az összes frissítést, amíg ki nem kapcsolja ezt.",
       "pinnedTo": "Rögzítve a {{version}} verzióra",
       "legacy": {
-        "notice_one": "1 bővítmény egy régebbi Termixhez készült, és addig ki van kapcsolva, amíg nem frissítik: {{names}}.",
-        "notice_other": "{{count}} bővítmény egy régebbi Termixhez készült, és addig ki vannak kapcsolva, amíg nem frissítik őket: {{names}}.",
-        "why": "A bővítmény API 1-hez készültek, amely a szerveren belül futott. A Termix most minden bővítményt saját folyamatban futtat, így mindegyiknek szüksége van egy bővítmény API 2-hez készült verzióra. Frissítsd a hivatalosakat itt, és kérdezd meg a közösségi bővítmény szerzőjét egy új verzióról.",
+        "notice_one": "1 bővítmény egy régebbi Mrfqy Terminal készült, és addig ki van kapcsolva, amíg nem frissítik: {{names}}.",
+        "notice_other": "{{count}} bővítmény egy régebbi Mrfqy Terminal készült, és addig ki vannak kapcsolva, amíg nem frissítik őket: {{names}}.",
+        "why": "A bővítmény API 1-hez készültek, amely a szerveren belül futott. A Mrfqy Terminal most minden bővítményt saját folyamatban futtat, így mindegyiknek szüksége van egy bővítmény API 2-hez készült verzióra. Frissítsd a hivatalosakat itt, és kérdezd meg a közösségi bővítmény szerzőjét egy új verzióról.",
         "guide": "Hogyan lépnek át a bővítmények az API 2-re",
         "update_one": "Frissítés most",
         "update_other": "Összes {{count}} frissítése most"
       },
       "provenance": {
         "verified": "Építés ellenőrizve",
-        "verifiedHint": "Az építés eredetét a Termix regisztrációs kiadási munkafolyamat aláírta, és egyezik ezzel a fájllal. Megnyitja az építést.",
+        "verifiedHint": "Az építés eredetét a Mrfqy Terminal regisztrációs kiadási munkafolyamat aláírta, és egyezik ezzel a fájllal. Megnyitja az építést.",
         "unchecked": "Építés nem ellenőrizve",
         "uncheckedHint": "Az építés eredetét nem lehetett ellenőrizni letöltéskor. A regisztrációs aláírása volt."
       },
       "updateCheck": {
-        "notice_one": "Termix {{version}} elérhető. 1 bővítmény addig ki lesz kapcsolva, amíg nem frissíted: {{names}}.",
-        "notice_other": "Termix {{version}} elérhető. {{count}} bővítmény addig ki lesz kapcsolva, amíg nem frissíted őket: {{names}}.",
-        "needs": "{{name}} (Termix {{range}} szükséges)"
+        "notice_one": "Mrfqy Terminal {{version}} elérhető. 1 bővítmény addig ki lesz kapcsolva, amíg nem frissíted: {{names}}.",
+        "notice_other": "Mrfqy Terminal {{version}} elérhető. {{count}} bővítmény addig ki lesz kapcsolva, amíg nem frissíted őket: {{names}}.",
+        "needs": "{{name}} (Mrfqy Terminal {{range}} szükséges)"
       },
       "version": "Verzió",
       "versionPickHint": "Régebbi kiadás telepítése a legújabb helyett. Addig ezen a verzió marad, amíg fel nem oldja a rögzítést.",
@@ -1591,10 +1591,10 @@
         "security": "Biztonság"
       },
       "installedBadge": "Telepítve",
-      "incompatible": "Újabb Termix verzió szükséges",
+      "incompatible": "Újabb Mrfqy Terminal verzió szükséges",
       "features": "Funkciók",
       "whatItCanDo": "Mit tud",
-      "addsToTermix": "Kiegészíti a Termixet",
+      "addsToTermix": "Kiegészíti a Mrfqy Terminal",
       "addsToTermixHint": "Eltávolításkor ezek mind eltűnnek.",
       "noServerAccess": "Nincs hozzáférése a szervereihez",
       "searchInstalled": "Telepítettek keresése",
@@ -1612,12 +1612,12 @@
         "hostYourOwn": "Saját regisztráció üzemeltetése",
         "add": "Regisztráció hozzáadása",
         "addTitle": "Regisztráció hozzáadása",
-        "addHint": "Illessze be a regisztráció index.json fájljának linkjét. A Termix beolvassa, és megjeleníti azt a kulcsot, amellyel a bővítményeket aláírja. Csak olyan regisztrációkat adjon hozzá, amelyeknek megbízik a tulajdonosában.",
+        "addHint": "Illessze be a regisztráció index.json fájljának linkjét. A Mrfqy Terminal beolvassa, és megjeleníti azt a kulcsot, amellyel a bővítményeket aláírja. Csak olyan regisztrációkat adjon hozzá, amelyeknek megbízik a tulajdonosában.",
         "urlLabel": "Index URL",
         "check": "Ellenőrzés",
         "addConfirm": "Megbízás és hozzáadás",
         "added": "A(z) {{name}} hozzáadva",
-        "customWarning": "Ebből a regisztrációból származó bővítményeket nem ellenőrzi a Termix csapata. Csak a regisztráció tulajdonosa dönt arról, mi kerül bele. Minden letöltést a fenti kulccsal kell aláírni.",
+        "customWarning": "Ebből a regisztrációból származó bővítményeket nem ellenőrzi a Mrfqy Terminal csapata. Csak a regisztráció tulajdonosa dönt arról, mi kerül bele. Minden letöltést a fenti kulccsal kell aláírni.",
         "keyFingerprint": "Kulcs: {{keyId}}",
         "pluginCount_one": "{{count}} bővítmény",
         "pluginCount_other": "{{count}} bővítmény",
@@ -1626,12 +1626,12 @@
         "alwaysOn": "Mindig bekapcsolva",
         "communityHint": "Mások által készített bővítmények. Minden verziót egy személy és automatizált ellenőrzések is átnéznek, mielőtt felkerülne a listára.",
         "communityConfirmTitle": "Bekapcsolja a közösségi bővítményeket?",
-        "communityConfirmBody": "A közösségi bővítményeket nem a Termix csapata, hanem mások készítik. Minden verziót egy személy és automatizált ellenőrzések is átnéznek, mielőtt felkerülne a listára, de előfordulhatnak hibák. Csak olyan bővítményeket telepítsen, amelyeknek megbízik, és ellenőrizze, mire kér engedélyt mindegyik.",
+        "communityConfirmBody": "A közösségi bővítményeket nem a Mrfqy Terminal csapata, hanem mások készítik. Minden verziót egy személy és automatizált ellenőrzések is átnéznek, mielőtt felkerülne a listára, de előfordulhatnak hibák. Csak olyan bővítményeket telepítsen, amelyeknek megbízik, és ellenőrizze, mire kér engedélyt mindegyik.",
         "communityConfirm": "Bekapcsolás",
         "communityBadge": "Közösségi",
         "communityBadgeHint": "A közösségi regisztrációból. Mások által készített, és felvétel előtt ellenőrzött.",
         "customBadge": "Egyedi",
-        "customBadgeHint": "A(z) {{name}}-ből, egy admin által hozzáadott regisztrációból. Nem ellenőrizte a Termix csapata.",
+        "customBadgeHint": "A(z) {{name}}-ből, egy admin által hozzáadott regisztrációból. Nem ellenőrizte a Mrfqy Terminal csapata.",
         "remove": "Eltávolítás",
         "removeTitle": "Eltávolítja a(z) {{name}} elemet?",
         "removeBody": "A benne lévő bővítmények már nem jelennek meg a Böngészés fülön. Később újra hozzáadhatja.",
@@ -1644,9 +1644,9 @@
         "allRegistries": "Összes regisztrációs tároló",
         "browseHint": "Kapcsolja be a közösségi bővítményeket, vagy adja hozzá saját regisztrációs tárolóját a Regisztrációs tárolók fülön.",
         "looksName": "Közösségi elrendezések és témák",
-        "looksHint": "Lehetővé teszi, hogy a nem Termix-származású elrendezések és témák a homokozó kívül fussanak, akárcsak a hivatalosak. Egy elrendezés az egész alkalmazást rajzolja, így láthat és tehet bármit, amit Ön. Csak olyanokat telepítsen, amelyeknek megbízik. Változtatás után töltse újra az oldalt.",
+        "looksHint": "Lehetővé teszi, hogy a nem Mrfqy Terminal-származású elrendezések és témák a homokozó kívül fussanak, akárcsak a hivatalosak. Egy elrendezés az egész alkalmazást rajzolja, így láthat és tehet bármit, amit Ön. Csak olyanokat telepítsen, amelyeknek megbízik. Változtatás után töltse újra az oldalt.",
         "looksConfirmTitle": "Megengedi, hogy a közösségi elrendezések a homokozó kívül fussanak?",
-        "looksConfirmBody": "Egy közösségi elrendezés vagy téma teljes hozzáféréssel fut az oldalon a Termixhez, a bejelentkezett felhasználó jogkörében. Ez kockázatos lehet. Csak akkor kapcsolja be, ha megbízik a telepített elrendezésekben és témákban.",
+        "looksConfirmBody": "Egy közösségi elrendezés vagy téma teljes hozzáféréssel fut az oldalon a Mrfqy Terminal, a bejelentkezett felhasználó jogkörében. Ez kockázatos lehet. Csak akkor kapcsolja be, ha megbízik a telepített elrendezésekben és témákban.",
         "looksConfirm": "Bekapcsolás",
         "looksSaved": "Mentve. Töltse újra az oldalt az alkalmazáshoz."
       },
@@ -1671,7 +1671,7 @@
         "downloadsHint": "Hányszor letöltötték egy kiadást. Ez nem a telepítések számát jelenti."
       },
       "unverified": "Nem ellenőrzött",
-      "unverifiedHint": "Fájlból telepítve. A Termix nem ellenőrizte vagy aláírta.",
+      "unverifiedHint": "Fájlból telepítve. A Mrfqy Terminal nem ellenőrizte vagy aláírta.",
       "reportIssue": "Hiba bejelentése",
       "reportTo": "Bejelentés {{author}} felé",
       "requestFeature": "Funkciókérés",
@@ -1726,17 +1726,17 @@
         "perPage": "{{count}} oldalanként",
         "perPageLabel": "Bővítmények oldalanként"
       },
-      "showUnsupportedHint": "Ezek szerepelnek a listában, de még nincs kiadás, amely ezen a verzión futna. Frissítse a Termixet a telepítéshez.",
-      "unsupported": "Újabb Termix verzió szükséges",
-      "unsupportedHint": "Nincs olyan kiadása ennek a bővítménynek, amely ezen a Termix verzión futna. Frissítse a Termixet a telepítéshez.",
-      "needsTermix": "Termix {{range}} szükséges",
+      "showUnsupportedHint": "Ezek szerepelnek a listában, de még nincs kiadás, amely ezen a verzión futna. Frissítse a Mrfqy Terminal a telepítéshez.",
+      "unsupported": "Újabb Mrfqy Terminal verzió szükséges",
+      "unsupportedHint": "Nincs olyan kiadása ennek a bővítménynek, amely ezen a Mrfqy Terminal verzión futna. Frissítse a Mrfqy Terminal a telepítéshez.",
+      "needsTermix": "Mrfqy Terminal {{range}} szükséges",
       "showUnsupported": "Nem támogatottak megjelenítése ({{count}})",
       "showMore": "Még {{count}} megjelenítése ({{total}} hátralévő)",
       "memory": {
         "summary": "Memória: {{total}} / {{limit}} | bővítmények {{plugins}} | {{running}} fut",
         "summaryContainer": "Memória: {{total}} / {{limit}} | plugin RSS {{plugins}}, a megosztott memória mindegyikben szerepel | {{running}} fut",
         "lowTitle": "Ennek a szervernek alacsony a memóriája",
-        "lowBody": "A Termix és a bővítményei {{total}} / {{limit}} memóriát használnak. Adj több memóriát a szervernek, vagy kapcsold ki a nem használt bővítményeket.",
+        "lowBody": "A Mrfqy Terminal és a bővítményei {{total}} / {{limit}} memóriát használnak. Adj több memóriát a szervernek, vagy kapcsold ki a nem használt bővítményeket.",
         "idle": "Tétlen",
         "idleHint": "Jelenleg nem fut. Indul, amikor valami szükség van rá.",
         "keptOn": "Folyamatosan fut: {{reason}}",
@@ -1746,10 +1746,10 @@
     "firstLoad": {
       "title": "Bővítmények előkészítése",
       "progress": "{{done}} / {{total}}",
-      "hint": "A bővítmények most indulnak el először. Ezután a Termix azonnal megnyílik.",
+      "hint": "A bővítmények most indulnak el először. Ezután a Mrfqy Terminal azonnal megnyílik.",
       "skip": "Folytatás"
     },
-    "framesBlocked": "A bővítmények nem tudják betölteni a fájlaikat. Valószínűleg egy Termix előtt lévő bejelentkezési proxy blokkolja őket.",
+    "framesBlocked": "A bővítmények nem tudják betölteni a fájlaikat. Valószínűleg egy Mrfqy Terminal előtt lévő bejelentkezési proxy blokkolja őket.",
     "framesBlockedHelp": "Hogyan javítható",
     "framesFailed_one": "A(z) {{names}} nem tudott betöltődni, ezért elemei el vannak rejtve",
     "framesFailed_other": "{{count}} bővítmény nem tudott betöltődni, ezért elemeik el vannak rejtve: {{names}}",
@@ -1861,7 +1861,7 @@
     "troubleSigningIn": "Bejelentkezési probléma? Készíts diagnosztikai jelentést",
     "reportTab": "Jelentés",
     "logsTab": "Szervernaplók",
-    "intro": "Ez egy fájlt készít, amely tartalmazza a Termix számára szükséges információkat a hiba megtalálásához: hibák, naplók, bővítményállapotok és a kérések szerverre jutásának módja. Töltsd le, és csatold egy GitHub-hibajelentéshez, vagy küldd el a Discordon.",
+    "intro": "Ez egy fájlt készít, amely tartalmazza a Mrfqy Terminal számára szükséges információkat a hiba megtalálásához: hibák, naplók, bővítményállapotok és a kérések szerverre jutásának módja. Töltsd le, és csatold egy GitHub-hibajelentéshez, vagy küldd el a Discordon.",
     "notAdmin": "A szervernaplók és a szerverrészletek megtekintéséhez rendszergazdai jogosultság szükséges. Ha a probléma a szerveren van, kérdezd meg a rendszergazdát, hogy ő is készítsen jelentést.",
     "signedOut": "Nem vagy bejelentkezve, ezért csak a böngésző részletei vannak benne.",
     "whatHappened": "Mi történt",
@@ -1919,8 +1919,8 @@
       "plugins": "Verziók és állapotok a szerveren és a böngészőben",
       "sections": "A futó bővítmények által hozzáadott extra részletek",
       "logs": "Szervernapló az indítástól kezdve és a legutóbbi sorok",
-      "request": "Fejlécnevek, amelyek a Termix előtt álló proxyt mutatják",
-      "probes": "Tesztek, amelyek ellenőrzik, hogy a Termix és a bővítményfájlok betöltődnek-e",
+      "request": "Fejlécnevek, amelyek a Mrfqy Terminal előtt álló proxyt mutatják",
+      "probes": "Tesztek, amelyek ellenőrzik, hogy a Mrfqy Terminal és a bővítményfájlok betöltődnek-e",
       "errors": "Kezeletlen hibák és blokkolt betöltések",
       "console": "Az oldal és a bővítmények legutóbbi konzolsorai",
       "network": "Legutóbbi kérések és azok állapota",
