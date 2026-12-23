@@ -18,6 +18,7 @@ import {
 /* Modified for Mrfqy Terminal (Apache-2.0) — based on Termix. */
 const DEFAULT_APP_NAME = "Mrfqy Terminal";
 const DEFAULT_TAGLINE = "Your servers in the browser — free.";
+const DEFAULT_LOGO = "/brand/mrfqy-terminal-icon.png";
 const DEFAULT_ICON_HREFS: Record<string, string> = {};
 
 interface BrandingContextValue {
@@ -55,12 +56,21 @@ function applyDocumentBranding(settings: BrandingSettings): void {
   }
 }
 
+/** Screens always show a mark and a line, even before an admin sets any. */
+function withDefaults(settings: BrandingSettings): BrandingSettings {
+  return {
+    appName: settings.appName?.trim() || DEFAULT_APP_NAME,
+    tagline: settings.tagline?.trim() || DEFAULT_TAGLINE,
+    logo: settings.logo || DEFAULT_LOGO,
+  };
+}
+
 export function BrandingProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [branding, setBranding] = useState<BrandingSettings>({
     appName: DEFAULT_APP_NAME,
     tagline: DEFAULT_TAGLINE,
-    logo: "/brand/mrfqy-terminal-icon.png",
+    logo: DEFAULT_LOGO,
   });
 
   useEffect(() => {
@@ -68,7 +78,7 @@ export function BrandingProvider({ children }: { children: ReactNode }) {
     getBranding()
       .then((settings) => {
         if (cancelled) return;
-        setBranding(settings);
+        setBranding(withDefaults(settings));
         applyDocumentBranding(settings);
       })
       .catch(() => {})
@@ -81,7 +91,7 @@ export function BrandingProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const applyBranding = useCallback((settings: BrandingSettings) => {
-    setBranding(settings);
+    setBranding(withDefaults(settings));
     applyDocumentBranding(settings);
   }, []);
 

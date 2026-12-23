@@ -86,30 +86,21 @@ export function describeEnvironment(
     : `Web, ${browserName(userAgent)} on ${os}`;
 }
 
-/** A bug report on the Termix core repo. */
-export function reportCoreIssueUrl(termixVersion?: string): string {
-  return buildIssueUrl(CORE_REPO_URL, {
-    template: "bug_report.yml",
-    fields: {
-      "termix-version": termixVersion,
-      environment: describeEnvironment(),
-    },
-  });
+/**
+ * Mrfqy Terminal: problems are reported to Mrfqy support, which has the
+ * account and server context the upstream tracker would not.
+ */
+export const MRFQY_SUPPORT_URL = "https://mrfqy.com/support";
+
+/** Where "report a problem" goes. */
+export function reportCoreIssueUrl(_version?: string): string {
+  return MRFQY_SUPPORT_URL;
 }
 
-/** Beta feedback on the core repo, listing every plugin running a beta. */
+/** Where feedback on a beta goes. */
 export function reportBetaFeedbackUrl(
-  termixVersion?: string,
-  betaPlugins: Array<{ id: string; version: string }> = [],
+  _version?: string,
+  _betaPlugins: Array<{ id: string; version: string }> = [],
 ): string {
-  return buildIssueUrl(CORE_REPO_URL, {
-    template: "beta_feedback.yml",
-    fields: {
-      "termix-version": termixVersion,
-      environment: describeEnvironment(),
-      "beta-plugins": betaPlugins
-        .map((plugin) => `${plugin.id} ${plugin.version}`)
-        .join("\n"),
-    },
-  });
+  return MRFQY_SUPPORT_URL;
 }

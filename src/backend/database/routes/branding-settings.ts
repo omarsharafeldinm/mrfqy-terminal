@@ -18,7 +18,19 @@ export const BRANDING_KEYS = {
   logo: "branding_logo",
 } as const;
 
-export const BRANDING_DEFAULT_APP_NAME = "Termix";
+export const BRANDING_DEFAULT_APP_NAME = "Mrfqy Terminal";
+export const BRANDING_DEFAULT_TAGLINE = "Your servers in the browser — free.";
+
+/**
+ * The upstream product name is what a plugin or an older install falls back
+ * to when nobody set a name, so it reads as "not set" here.
+ */
+const UPSTREAM_DEFAULT_NAME = "Termix";
+
+function ownName(name: string | null | undefined): string {
+  const trimmed = name?.trim();
+  return trimmed && trimmed !== UPSTREAM_DEFAULT_NAME ? trimmed : BRANDING_DEFAULT_APP_NAME;
+}
 
 interface SettingSource {
   get(key: string): Promise<string | null>;
@@ -38,8 +50,8 @@ export async function resolveBrandingSettings(
     try {
       const provided = await provider();
       return {
-        appName: provided.appName?.trim() || BRANDING_DEFAULT_APP_NAME,
-        tagline: provided.tagline ?? "",
+        appName: ownName(provided.appName),
+        tagline: provided.tagline?.trim() || BRANDING_DEFAULT_TAGLINE,
         logo: provided.logo || null,
       };
     } catch {
@@ -53,8 +65,8 @@ export async function resolveBrandingSettings(
   ]);
 
   return {
-    appName: appName?.trim() || BRANDING_DEFAULT_APP_NAME,
-    tagline: tagline ?? "",
+    appName: ownName(appName),
+    tagline: tagline?.trim() || BRANDING_DEFAULT_TAGLINE,
     logo: logo || null,
   };
 }

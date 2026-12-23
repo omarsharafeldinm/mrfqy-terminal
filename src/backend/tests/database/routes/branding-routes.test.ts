@@ -85,8 +85,8 @@ describe("GET /users/branding", () => {
 
     expect(response.statusCode).toBe(200);
     expect(response.body).toEqual({
-      appName: "Termix",
-      tagline: "",
+      appName: "Mrfqy Terminal",
+      tagline: "Your servers in the browser — free.",
       logo: null,
     });
   });

@@ -400,7 +400,7 @@ export async function findOrProvisionExternalUser(
           provider: identity.provider,
         });
         throw new LoginMethodError(
-          "You have no Termix account yet. Ask an admin to turn on Auto-create external accounts.",
+          "You have no Mrfqy Terminal account yet. Ask an admin to turn on Auto-create external accounts.",
           403,
           "registration_disabled",
         );

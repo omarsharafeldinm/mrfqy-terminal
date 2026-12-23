@@ -5,7 +5,11 @@ vi.mock("../../../utils/logger.js", () => ({
   databaseLogger: { warn: vi.fn(), error: vi.fn(), info: vi.fn() },
 }));
 
-const { BRANDING_DEFAULT_APP_NAME, resolveBrandingSettings } =
+const {
+  BRANDING_DEFAULT_APP_NAME,
+  BRANDING_DEFAULT_TAGLINE,
+  resolveBrandingSettings,
+} =
   await import("../../../database/routes/branding-settings.js");
 
 function settingSource(values: Record<string, string>) {
@@ -17,7 +21,7 @@ describe("resolveBrandingSettings", () => {
     const settings = await resolveBrandingSettings(settingSource({}));
     expect(settings).toEqual({
       appName: BRANDING_DEFAULT_APP_NAME,
-      tagline: "",
+      tagline: BRANDING_DEFAULT_TAGLINE,
       logo: null,
     });
   });
@@ -66,5 +70,12 @@ describe("branding provider", () => {
     } finally {
       registry.clearRegistry();
     }
+  });
+
+  it("treats the upstream default name as not set", async () => {
+    const settings = await resolveBrandingSettings(
+      settingSource({ branding_app_name: "Termix" }),
+    );
+    expect(settings.appName).toBe(BRANDING_DEFAULT_APP_NAME);
   });
 });

@@ -261,7 +261,7 @@ export function createSyncHost(): PluginSyncHost {
             await resolveBrandingSettings(createCurrentSettingsRepository())
           ).appName;
         } catch {
-          return "Termix";
+          return "Mrfqy Terminal";
         }
       },
       version: () => getLocalVersion(),

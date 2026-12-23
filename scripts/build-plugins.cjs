@@ -15,6 +15,7 @@
  * dist/) is copied in place of its pin, or added when it has no pin.
  */
 
+const { brandPlugin } = require("./lib/mrfqy-plugin-brand.cjs");
 const crypto = require("node:crypto");
 const { execFileSync } = require("node:child_process");
 const fs = require("node:fs");
@@ -109,6 +110,7 @@ async function main() {
     }
     const buffer = await fetchArtifactCached(plugin);
     await extractArtifact(buffer, path.join(destination, plugin.id), plugin.id);
+    brandPlugin(path.join(destination, plugin.id));
     console.log(`unpacked ${plugin.id}`);
   });
 

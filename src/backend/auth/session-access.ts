@@ -101,7 +101,7 @@ export function sessionAccessRefusal(
         session.restriction === SECOND_FACTOR_SETUP
           ? "SECOND_FACTOR_SETUP_REQUIRED"
           : "SESSION_RESTRICTED",
-      error: "Set up a second factor before using Termix",
+      error: "Set up a second factor before using Mrfqy Terminal",
     };
   }
   if (session.pluginSession && !allowsPluginSession(path)) {

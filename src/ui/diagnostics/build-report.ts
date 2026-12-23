@@ -223,9 +223,9 @@ export function buildReport(
   });
 
   const head: string[] = [
-    "# Termix diagnostics report",
+    "# Mrfqy Terminal diagnostics report",
     "",
-    `Made ${data.madeAt} | Termix ${data.version ?? "unknown"} | ${data.environment}`,
+    `Made ${data.madeAt} | Mrfqy Terminal ${data.version ?? "unknown"} | ${data.environment}`,
     "",
     `Signed in: ${data.context.signedIn ? "yes" : "no"} | Admin: ${data.context.isAdmin ? "yes" : "no"} | Names and addresses: ${options.mask ? "masked" : "shown"}${focus ? ` | Focus plugin: ${focus}` : ""}`,
     "",
@@ -407,7 +407,7 @@ export function buildReport(
 /** A short version for the GitHub issue body, which has a size limit. */
 export function issueSummary(report: BuiltReport, data: ReportData): string {
   return [
-    `Termix ${data.version ?? "unknown"} | ${data.environment}`,
+    `Mrfqy Terminal ${data.version ?? "unknown"} | ${data.environment}`,
     "",
     "Detected problems:",
     ...report.findings.map((f) => `- [${f.level}] ${f.text}`),
@@ -418,5 +418,5 @@ export function issueSummary(report: BuiltReport, data: ReportData): string {
 
 export function reportFileName(madeAt: string): string {
   const stamp = madeAt.replace(/[:]/g, "-").replace(/\..+$/, "");
-  return `termix-report-${stamp}.md`;
+  return `mrfqy-terminal-report-${stamp}.md`;
 }

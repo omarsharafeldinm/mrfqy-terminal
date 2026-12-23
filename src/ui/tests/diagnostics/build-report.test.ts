@@ -82,7 +82,7 @@ describe("buildReport", () => {
     const report = buildReport(data(), defaultReportOptions());
     const text = report.text;
     for (const heading of [
-      "# Termix diagnostics report",
+      "# Mrfqy Terminal diagnostics report",
       "## Detected problems",
       "## Server",
       "## Plugins on the server",
@@ -133,7 +133,7 @@ describe("buildReport", () => {
     expect(report.text).toContain(
       "## What happened\n\nPlugins page will not open",
     );
-    expect(issueSummary(report, data())).toContain("Termix 26.11.3");
+    expect(issueSummary(report, data())).toContain("Mrfqy Terminal 26.11.3");
   });
 
   it("cuts long logs to fit", () => {
@@ -186,7 +186,7 @@ describe("buildReport", () => {
 
   it("names the file after the time", () => {
     expect(reportFileName("2026-11-20T10:00:00.000Z")).toBe(
-      "termix-report-2026-11-20T10-00-00.md",
+      "mrfqy-terminal-report-2026-11-20T10-00-00.md",
     );
   });
 });

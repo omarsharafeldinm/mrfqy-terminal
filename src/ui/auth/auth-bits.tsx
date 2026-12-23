@@ -22,7 +22,7 @@ export function BrandPanel({
 
       <div className="relative flex items-center gap-3">
         {logo && <img src={logo} alt="" className="size-8 object-contain" />}
-        <span className="font-mono text-lg font-bold uppercase tracking-[0.35em]">
+        <span className="text-xl font-semibold tracking-tight">
           {appName}
         </span>
       </div>
@@ -50,7 +50,7 @@ export function CompactBrand({
   return (
     <div className="flex items-center gap-2.5 lg:hidden">
       {logo && <img src={logo} alt="" className="size-7 object-contain" />}
-      <span className="font-mono text-sm font-bold uppercase tracking-[0.3em]">
+      <span className="text-base font-semibold tracking-tight">
         {appName}
       </span>
     </div>

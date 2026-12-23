@@ -55,6 +55,7 @@ WORKDIR /app
 ARG PLUGIN_PROFILE=standard
 COPY scripts/build-plugins.cjs ./scripts/build-plugins.cjs
 COPY scripts/lib/bundled-plugins.cjs ./scripts/lib/bundled-plugins.cjs
+COPY scripts/lib/mrfqy-plugin-brand.cjs ./scripts/lib/mrfqy-plugin-brand.cjs
 COPY docker/bundled-plugins.json ./docker/bundled-plugins.json
 # Bundled plugin downloads show in the plugin store, so keep them between builds.
 RUN --mount=type=cache,target=/app/node_modules/.cache/termix-bundled-plugins \
