@@ -15,7 +15,9 @@ import {
   nextIconHref,
 } from "./branding-document.ts";
 
-const DEFAULT_APP_NAME = "Termix";
+/* Modified for Mrfqy Terminal (Apache-2.0) — based on Termix. */
+const DEFAULT_APP_NAME = "Mrfqy Terminal";
+const DEFAULT_TAGLINE = "Your servers in the browser — free.";
 const DEFAULT_ICON_HREFS: Record<string, string> = {};
 
 interface BrandingContextValue {
@@ -57,8 +59,8 @@ export function BrandingProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [branding, setBranding] = useState<BrandingSettings>({
     appName: DEFAULT_APP_NAME,
-    tagline: "",
-    logo: null,
+    tagline: DEFAULT_TAGLINE,
+    logo: "/brand/mrfqy-terminal-icon.png",
   });
 
   useEffect(() => {

@@ -1,8 +1,8 @@
 {
-  "name": "Termix",
-  "short_name": "Termix",
-  "description": "Self-hosted, plugin-based server management.",
-  "theme_color": "#09090b",
+  "name": "Mrfqy Terminal",
+  "short_name": "Mrfqy Terminal",
+  "description": "Browser SSH, files, and server stats — free with Mrfqy ID.",
+  "theme_color": "#334155",
   "background_color": "#09090b",
   "display": "standalone",
   "orientation": "any",
