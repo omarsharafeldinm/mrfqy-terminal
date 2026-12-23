@@ -138,6 +138,7 @@ import type { GitHubRelease, AuthenticatedRequest } from "../../types/index.js";
 import { DatabaseSaveTrigger } from "./db/index.js";
 import Database from "better-sqlite3";
 import { fileURLToPath } from "url";
+import { registerMrfqyOpenRoute } from "../mrfqy/open.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -1681,6 +1682,7 @@ app.post("/database/restore", requireAdmin, async (req, res) => {
   }
 });
 
+registerMrfqyOpenRoute(app);
 app.use("/users", userRoutes);
 app.use("/host", hostRoutes);
 app.use("/credentials", credentialsRoutes);

@@ -24,7 +24,10 @@ export const MRFQY_METHOD_ID = "mrfqy";
 const COOKIE = "mrfqy_login";
 const TTL_MS = 10 * 60_000;
 
-type Pending = { nonce: string; verifier: string; at: number };
+type Pending = { nonce: string; verifier: string; at: number; next?: string };
+
+/** Only these paths may be returned to after sign in. */
+export const MRFQY_NEXT_RE = /^\/users\/mrfqy\/open\?t=[A-Za-z0-9_-]{20,100}$/;
 const pending = new Map<string, Pending>();
 
 function sweep() {
@@ -76,6 +79,34 @@ async function signingKey(kid: string) {
   return createPublicKey({ key: jwk as never, format: "jwk" });
 }
 
+type CookieResponse = { cookie?: (name: string, value: string, options: object) => void };
+
+/** Starts a sign in: remembers it for this browser and returns Mrfqy ID's URL. */
+export function authorizeUrl(res: CookieResponse | undefined, next?: string): string {
+  sweep();
+  const state = randomBytes(24).toString("base64url");
+  const nonce = randomBytes(24).toString("base64url");
+  const verifier = randomBytes(32).toString("base64url");
+  pending.set(state, { nonce, verifier, at: Date.now(), next: next && MRFQY_NEXT_RE.test(next) ? next : undefined });
+  res?.cookie?.(COOKIE, state, {
+    httpOnly: true,
+    secure: mrfqyPublicUrl().startsWith("https://"),
+    sameSite: "lax",
+    path: "/",
+    maxAge: TTL_MS,
+  });
+  const url = new URL(`${mrfqyIssuer()}/authorize`);
+  url.searchParams.set("client_id", process.env.MRFQY_OIDC_CLIENT_ID!);
+  url.searchParams.set("redirect_uri", redirectUri());
+  url.searchParams.set("response_type", "code");
+  url.searchParams.set("scope", "openid email profile");
+  url.searchParams.set("state", state);
+  url.searchParams.set("nonce", nonce);
+  url.searchParams.set("code_challenge", createHash("sha256").update(verifier).digest("base64url"));
+  url.searchParams.set("code_challenge_method", "S256");
+  return url.toString();
+}
+
 const mrfqyLoginMethod: LoginMethod = {
   id: MRFQY_METHOD_ID,
   pluginId: "core",
@@ -93,31 +124,8 @@ const mrfqyLoginMethod: LoginMethod = {
   ],
   start: async (request) => {
     if (!mrfqyMode()) throw new LoginMethodError("Mrfqy ID isn't set up on this server", 503);
-    sweep();
-    const state = randomBytes(24).toString("base64url");
-    const nonce = randomBytes(24).toString("base64url");
-    const verifier = randomBytes(32).toString("base64url");
-    pending.set(state, { nonce, verifier, at: Date.now() });
-
-    const res = (request as { res?: { cookie?: (n: string, v: string, o: object) => void } }).res;
-    res?.cookie?.(COOKIE, state, {
-      httpOnly: true,
-      secure: mrfqyPublicUrl().startsWith("https://"),
-      sameSite: "lax",
-      path: "/",
-      maxAge: TTL_MS,
-    });
-
-    const url = new URL(`${mrfqyIssuer()}/authorize`);
-    url.searchParams.set("client_id", process.env.MRFQY_OIDC_CLIENT_ID!);
-    url.searchParams.set("redirect_uri", redirectUri());
-    url.searchParams.set("response_type", "code");
-    url.searchParams.set("scope", "openid email profile");
-    url.searchParams.set("state", state);
-    url.searchParams.set("nonce", nonce);
-    url.searchParams.set("code_challenge", createHash("sha256").update(verifier).digest("base64url"));
-    url.searchParams.set("code_challenge_method", "S256");
-    return { redirectUrl: url.toString() };
+    const res = (request as { res?: CookieResponse }).res;
+    return { redirectUrl: authorizeUrl(res) };
   },
   callback: async (request) => {
     if (!mrfqyMode()) fail("Mrfqy ID isn't set up on this server", "not_configured", 503);
@@ -182,7 +190,7 @@ const mrfqyLoginMethod: LoginMethod = {
       // Usernames are emails, so two people can never end up with the same one.
       name: email,
       isAdmin: claims.mrfqy_admin === true,
-      returnTo: `${mrfqyPublicUrl()}/`,
+      returnTo: `${mrfqyPublicUrl()}${entry!.next ?? "/"}`,
       rememberMe: false,
     };
   },

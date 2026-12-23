@@ -63,7 +63,7 @@ async function snapshot(): Promise<void> {
 }
 
 export function startInventorySync(): void {
-  if (started || !mrfqyMode() || process.env.VITEST) return;
+  if (started || !mrfqyMode()) return;
   started = true;
   const run = () =>
     snapshot().catch((error) =>

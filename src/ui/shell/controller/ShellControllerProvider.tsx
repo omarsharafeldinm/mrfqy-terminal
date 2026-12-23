@@ -12,6 +12,7 @@ import {
 } from "react";
 import { useHostLinks } from "./use-host-links";
 import { useAppViewLink } from "./use-app-view-link";
+import { useMrfqyOpen } from "./use-mrfqy-open";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { isElectron } from "@/lib/electron";
 import {
@@ -273,6 +274,11 @@ export function ShellControllerProvider({
     hostsLoaded: hosts.loaded,
     connectHost: (host) => tabsState.connectHost(host),
     confirmRef,
+  });
+  useMrfqyOpen({
+    hostsRef: hosts.listRef,
+    hostsLoaded: hosts.loaded && tabsState.tabsReady,
+    connectHost: (host) => tabsState.connectHost(host),
   });
   useAppViewLink({
     tabsReady: tabsState.tabsReady,
