@@ -10,6 +10,8 @@ import {
 } from "./connect/keyboard-interactive.js";
 import type { SshConnectHost, SshPromptChannel } from "./connect/types.js";
 import { resolveHostById } from "./host-resolver.js";
+import { assertEgressAllowed, MrfqyPolicyError } from "../mrfqy/egress.js";
+import { mrfqyMode } from "../mrfqy/config.js";
 
 type JumpHostConfig = {
   id: number;
@@ -111,6 +113,12 @@ export async function createJumpHostChain(
     }
 
     const firstHopSocks5Config = getJumpHostSocks5Config(jumpHostConfigs[0]);
+    if (firstHopSocks5Config?.useSocks5 && mrfqyMode()) {
+      throw new MrfqyPolicyError(
+        "Proxies aren't available in Mrfqy Terminal.",
+        "proxy_not_allowed",
+      );
+    }
     if (firstHopSocks5Config?.useSocks5) {
       const firstHop = jumpHostConfigs[0]!;
       proxySocket = await createSocks5Connection(
@@ -157,6 +165,15 @@ export async function createJumpHostChain(
       }
       const connectConfig = built.config;
       connectConfig.readyTimeout = readyTimeoutMs;
+      // Mrfqy Terminal: only the first hop leaves this server; later hops are
+      // reached through the previous one.
+      if (i === 0 && !proxySocket && mrfqyMode()) {
+        connectConfig.host = await assertEgressAllowed({
+          host: String(connectConfig.host ?? jumpHostConfig.ip),
+          port: Number(connectConfig.port ?? jumpHostConfig.port ?? 22),
+          userId,
+        });
+      }
 
       let lastError: Error | null = null;
 

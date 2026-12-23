@@ -1,4 +1,5 @@
 import { registerDeviceAuthRoutes } from "./device-auth-routes.js";
+import { MrfqyPolicyError } from "../../mrfqy/egress.js";
 import {
   CredentialStorageError,
   credentialStorageAllowed,
@@ -516,6 +517,9 @@ router.post(
       pluginEvents.emit(TOPICS.hostCreated, { hostId: createdHost.id, userId });
       notifyStatsHostUpdated(createdHost.id as number, userId, "host_create");
     } catch (err) {
+      if (err instanceof MrfqyPolicyError) {
+        return res.status(err.status).json({ error: err.message, code: err.code });
+      }
       if (err instanceof CredentialStorageError) {
         return sendCredentialStorageOff(res);
       }
@@ -1269,6 +1273,9 @@ router.put(
       res.json(await withProtocolAuth(stripSensitiveFields(resolvedHost)));
       notifyStatsHostUpdated(parseInt(hostId), userId, "host_update");
     } catch (err) {
+      if (err instanceof MrfqyPolicyError) {
+        return res.status(err.status).json({ error: err.message, code: err.code });
+      }
       if (err instanceof CredentialStorageError) {
         return sendCredentialStorageOff(res);
       }

@@ -213,7 +213,12 @@ export class UserRepository {
   ): Promise<{ user: UserRecord; isFirstUser: boolean }> {
     const result = await this.createCheckingIfFirst((isFirstUser) => ({
       ...user,
-      isAdmin: isFirstUser || Boolean(user.isAdmin),
+      // Mrfqy Terminal: admin comes only from Mrfqy (HQ super admins), never
+      // from being the first person to sign in.
+      isAdmin:
+        process.env.MRFQY_OIDC_CLIENT_ID && process.env.MRFQY_OIDC_CLIENT_SECRET
+          ? Boolean(user.isAdmin)
+          : isFirstUser || Boolean(user.isAdmin),
     }));
 
     await this.afterWrite();

@@ -38,6 +38,9 @@ function getHostSocks5Config(host: SshConnectHost): SOCKS5Config | null {
   };
 }
 
+import { assertEgressAllowed, MrfqyPolicyError } from "../../mrfqy/egress.js";
+import { mrfqyMode } from "../../mrfqy/config.js";
+
 class SshTransportError extends Error {
   constructor(
     message: string,
@@ -109,7 +112,9 @@ export async function openSshTransport(
     return { jumpClient: null, via: "provided" };
   }
 
+  // Mrfqy Terminal: knocking sends packets to arbitrary ports; not offered.
   if (
+    !mrfqyMode() &&
     options.portKnock !== false &&
     Array.isArray(host.portKnockSequence) &&
     host.portKnockSequence.length > 0
@@ -149,6 +154,12 @@ export async function openSshTransport(
   }
 
   const proxyConfig = getHostSocks5Config(host);
+  if (proxyConfig && mrfqyMode()) {
+    throw new MrfqyPolicyError(
+      "Proxies aren't available in Mrfqy Terminal. Connect to the server directly or through a jump host.",
+      "proxy_not_allowed",
+    );
+  }
   if (proxyConfig && via === "direct") {
     try {
       const proxySocket = await createSocks5Connection(
@@ -167,6 +178,16 @@ export async function openSshTransport(
         { cause: error },
       );
     }
+  }
+
+  if (via === "direct" && mrfqyMode()) {
+    // Resolve once, check every answer, and dial exactly the checked address.
+    config.host = await assertEgressAllowed({
+      host: String(config.host ?? host.ip),
+      port: Number(config.port ?? host.port ?? 22),
+      userId: host.userId ?? null,
+    });
+    return { jumpClient: null, via };
   }
 
   if (via === "direct" && options.resolveDns !== false) {

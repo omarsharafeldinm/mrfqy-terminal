@@ -23,6 +23,8 @@ export interface HostBulkUpdateState {
   credentialId: number | null;
 }
 
+import { guardHostWrite } from "../../mrfqy/hosts.js";
+
 export class HostRepository {
   constructor(
     private readonly context: DatabaseContext,
@@ -30,6 +32,10 @@ export class HostRepository {
   ) {}
 
   async create(host: NewHostRecord): Promise<HostRecord> {
+    await guardHostWrite(host.userId, host as Record<string, unknown>, {
+      isNew: true,
+      countExisting: async () => (await this.listByUserId(host.userId)).length,
+    });
     const rows = await insertReturning(this.context, hosts, {
       syncId: randomUUID(),
       ...host,
@@ -43,6 +49,10 @@ export class HostRepository {
     host: NewHostRecord | Record<string, unknown>,
   ): Promise<HostRecord> {
     assertSecretsAllowed("ssh_data", host);
+    await guardHostWrite(userId, host as Record<string, unknown>, {
+      isNew: true,
+      countExisting: async () => (await this.listByUserId(userId)).length,
+    });
     const userDataKey = DataCrypto.validateUserAccess(userId);
     const record = { syncId: randomUUID(), ...host } as Record<string, unknown>;
     if (record.id) {
@@ -173,6 +183,7 @@ export class HostRepository {
     hostId: number,
     update: HostUpdate,
   ): Promise<HostRecord | null> {
+    await guardHostWrite(userId, update as Record<string, unknown>, { isNew: false });
     const rows = await updateReturning(
       this.context,
       hosts,
@@ -230,6 +241,7 @@ export class HostRepository {
     hostId: number,
     update: HostUpdate,
   ): Promise<HostRecord | null> {
+    await guardHostWrite(userId, update as Record<string, unknown>, { isNew: false });
     const userDataKey = DataCrypto.validateUserAccess(userId);
     if (!credentialStorageAllowed()) {
       const [stored] = await this.context.drizzle

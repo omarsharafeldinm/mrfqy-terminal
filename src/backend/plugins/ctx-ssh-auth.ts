@@ -156,6 +156,8 @@ function withOverrides(
   return merged as unknown as SshConnectHost;
 }
 
+import { assertSessionSlot } from "../mrfqy/sessions.js";
+
 export function createPluginSsh({ manifest, bag, audit }: Deps): PluginSsh {
   const pluginId = manifest.id;
   const declared = manifest.capabilities;
@@ -331,6 +333,7 @@ export function createPluginSsh({ manifest, bag, audit }: Deps): PluginSsh {
     }
     const { connectHost } = await import("../hosts/connect/connect-host.js");
     try {
+      if (!options?.sock) await assertSessionSlot(pluginId, userId);
       const connection = await connectHost(
         await withOrigin(toConnectHost(host, userId), userId),
         {
@@ -654,6 +657,7 @@ export function createPluginSsh({ manifest, bag, audit }: Deps): PluginSsh {
         await import("../hosts/connect/transport.js");
       let opened: Awaited<ReturnType<typeof openSshTransport>>;
       try {
+        await assertSessionSlot(pluginId, userId);
         opened = await openSshTransport(
           target,
           config as MutableConnectConfig,

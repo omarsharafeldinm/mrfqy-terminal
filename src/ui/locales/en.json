@@ -1003,7 +1003,8 @@
     "localDesktopSignedOutDesc": "You signed out of the local desktop session. Continue locally to use this device's built-in Termix server again.",
     "localDesktopUnavailableDesc": "Termix could not start a local desktop session. Retry it instead of registering a new account.",
     "continueLocalDesktop": "Continue with local desktop",
-    "retryLocalDesktop": "Retry local desktop session"
+    "retryLocalDesktop": "Retry local desktop session",
+    "mrfqyId": "Continue with Mrfqy ID"
   },
   "hostKey": {
     "verifyNewHost": "Verify SSH Host Key",
