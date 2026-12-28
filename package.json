@@ -170,7 +170,7 @@
     "radix-ui": "^1.8.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-i18next": "^17.1.13",
+    "react-i18next": "^18.0.4",
     "reflect-metadata": "^0.2.2",
     "sonner": "^2.0.8",
     "supertest": "^7.3.2",
